@@ -1,0 +1,12254 @@
+{
+ "slots": {
+  "top": [
+   960,
+   130
+  ],
+  "bottom": [
+   960,
+   975
+  ],
+  "left": [
+   380,
+   540
+  ],
+  "right": [
+   1540,
+   540
+  ],
+  "tl": [
+   430,
+   140
+  ],
+  "tr": [
+   1490,
+   140
+  ],
+  "bl": [
+   430,
+   960
+  ],
+  "br": [
+   1490,
+   960
+  ],
+  "center": [
+   960,
+   540
+  ]
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 4.002,
+   "text": "Imagine it's Monday, 7:52 in the morning.",
+   "desc": "Neon wall clock at 7:52, second hand ticking.",
+   "elements": [
+    {
+     "kind": "clock",
+     "mode": "tick",
+     "time": 0.061,
+     "word": "Imagine"
+    },
+    {
+     "kind": "label",
+     "text": "MONDAY",
+     "c": "m",
+     "slot": "top",
+     "time": 0.601,
+     "word": "Monday,"
+    },
+    {
+     "kind": "label",
+     "text": "07:52 AM",
+     "c": "y",
+     "slot": "bottom",
+     "time": 1.822,
+     "word": "7:52"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 0.061,
+     "word": "Imagine"
+    },
+    {
+     "file": "buzz",
+     "time": 0.601,
+     "word": "Monday,"
+    },
+    {
+     "file": "pop",
+     "time": 1.822,
+     "word": "7:52"
+    }
+   ],
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 0.091,
+     "e": 0.411
+    },
+    {
+     "w": "it's",
+     "s": 0.431,
+     "e": 0.571
+    },
+    {
+     "w": "Monday,",
+     "s": 0.631,
+     "e": 1.051
+    },
+    {
+     "w": "7:52",
+     "s": 1.852,
+     "e": 2.592
+    },
+    {
+     "w": "in",
+     "s": 2.612,
+     "e": 2.672
+    },
+    {
+     "w": "the",
+     "s": 2.692,
+     "e": 2.772
+    },
+    {
+     "w": "morning.",
+     "s": 2.812,
+     "e": 3.092
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 4.002,
+   "end": 6.323,
+   "text": "Your bus leaves at eight.",
+   "desc": "A neon bus slides in from the right and parks.",
+   "elements": [
+    {
+     "kind": "bus",
+     "mode": "in",
+     "time": 4.322,
+     "word": "bus"
+    },
+    {
+     "kind": "label",
+     "text": "LEAVES 8:00",
+     "c": "y",
+     "slot": "top",
+     "time": 5.303,
+     "word": "eight."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 4.322,
+     "word": "bus"
+    },
+    {
+     "file": "horn",
+     "time": 5.303,
+     "word": "eight."
+    },
+    {
+     "file": "buzz",
+     "time": 5.303,
+     "word": "eight."
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 4.152,
+     "e": 4.292
+    },
+    {
+     "w": "bus",
+     "s": 4.352,
+     "e": 4.613
+    },
+    {
+     "w": "leaves",
+     "s": 4.893,
+     "e": 5.113
+    },
+    {
+     "w": "at",
+     "s": 5.193,
+     "e": 5.273
+    },
+    {
+     "w": "eight.",
+     "s": 5.333,
+     "e": 5.513
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 6.323,
+   "end": 12.525,
+   "text": "You're standing in the kitchen wearing one sock, phone in one hand, coffee mug in the other.",
+   "desc": "Kitchen outline; you (stickman) appear, then one magenta sock, a phone, then the mug in your hand.",
+   "elements": [
+    {
+     "kind": "kitchen",
+     "time": 6.443,
+     "word": "You're"
+    },
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "time": 6.443,
+     "word": "You're"
+    },
+    {
+     "kind": "sock",
+     "time": 8.104,
+     "word": "sock,"
+    },
+    {
+     "kind": "phone",
+     "time": 9.204,
+     "word": "phone"
+    },
+    {
+     "kind": "handmug",
+     "time": 10.985,
+     "word": "mug"
+    },
+    {
+     "kind": "label",
+     "text": "ONE SOCK",
+     "c": "m",
+     "slot": "br",
+     "time": 8.104,
+     "word": "sock,"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 6.443,
+     "word": "You're"
+    },
+    {
+     "file": "buzz",
+     "time": 7.203,
+     "word": "kitchen"
+    },
+    {
+     "file": "boing",
+     "time": 8.104,
+     "word": "sock,"
+    },
+    {
+     "file": "ding",
+     "time": 9.204,
+     "word": "phone"
+    },
+    {
+     "file": "clink",
+     "time": 10.985,
+     "word": "mug"
+    }
+   ],
+   "words": [
+    {
+     "w": "You're",
+     "s": 6.473,
+     "e": 6.653
+    },
+    {
+     "w": "standing",
+     "s": 6.693,
+     "e": 7.013
+    },
+    {
+     "w": "in",
+     "s": 7.033,
+     "e": 7.093
+    },
+    {
+     "w": "the",
+     "s": 7.133,
+     "e": 7.213
+    },
+    {
+     "w": "kitchen",
+     "s": 7.233,
+     "e": 7.554
+    },
+    {
+     "w": "wearing",
+     "s": 7.574,
+     "e": 7.814
+    },
+    {
+     "w": "one",
+     "s": 7.914,
+     "e": 8.054
+    },
+    {
+     "w": "sock,",
+     "s": 8.134,
+     "e": 8.414
+    },
+    {
+     "w": "phone",
+     "s": 9.234,
+     "e": 9.454
+    },
+    {
+     "w": "in",
+     "s": 9.474,
+     "e": 9.554
+    },
+    {
+     "w": "one",
+     "s": 9.654,
+     "e": 9.734
+    },
+    {
+     "w": "hand,",
+     "s": 9.774,
+     "e": 10.034
+    },
+    {
+     "w": "coffee",
+     "s": 10.715,
+     "e": 10.975
+    },
+    {
+     "w": "mug",
+     "s": 11.015,
+     "e": 11.175
+    },
+    {
+     "w": "in",
+     "s": 11.195,
+     "e": 11.255
+    },
+    {
+     "w": "the",
+     "s": 11.295,
+     "e": 11.375
+    },
+    {
+     "w": "other.",
+     "s": 11.415,
+     "e": 11.615
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 12.525,
+   "end": 14.386,
+   "text": "Not just any mug.",
+   "desc": "Big close-up of the mug, gently floating.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "still",
+     "s": 2.0,
+     "time": 12.645,
+     "word": "Not"
+    },
+    {
+     "kind": "label",
+     "text": "THE MUG",
+     "c": "y",
+     "slot": "top",
+     "time": 13.265,
+     "word": "mug."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "zoom",
+     "time": 12.645,
+     "word": "Not"
+    },
+    {
+     "file": "buzz",
+     "time": 13.265,
+     "word": "mug."
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 12.675,
+     "e": 12.815
+    },
+    {
+     "w": "just",
+     "s": 12.855,
+     "e": 13.035
+    },
+    {
+     "w": "any",
+     "s": 13.095,
+     "e": 13.255
+    },
+    {
+     "w": "mug.",
+     "s": 13.295,
+     "e": 13.515
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 14.386,
+   "end": 18.607,
+   "text": "The one your grandmother gave you, with the chipped handle you pretend not to see.",
+   "desc": "Same mug: a heart lights up for grandma, then the chipped handle flashes magenta.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "still",
+     "s": 2.0,
+     "anim": "float",
+     "time": 14.506,
+     "word": "The"
+    },
+    {
+     "kind": "icon",
+     "name": "heart",
+     "x": 1460,
+     "y": 330,
+     "c": "m",
+     "time": 14.906,
+     "word": "grandmother"
+    },
+    {
+     "kind": "label",
+     "text": "FROM GRANDMA",
+     "c": "m",
+     "slot": "top",
+     "time": 14.906,
+     "word": "grandmother"
+    },
+    {
+     "kind": "chip",
+     "time": 16.466,
+     "word": "chipped"
+    },
+    {
+     "kind": "label",
+     "text": "CHIPPED",
+     "c": "y",
+     "slot": "br",
+     "time": 16.466,
+     "word": "chipped"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 14.906,
+     "word": "grandmother"
+    },
+    {
+     "file": "crack",
+     "vol": 0.4,
+     "time": 16.466,
+     "word": "chipped"
+    },
+    {
+     "file": "buzz",
+     "time": 14.906,
+     "word": "grandmother"
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 14.536,
+     "e": 14.616
+    },
+    {
+     "w": "one",
+     "s": 14.676,
+     "e": 14.756
+    },
+    {
+     "w": "your",
+     "s": 14.776,
+     "e": 14.896
+    },
+    {
+     "w": "grandmother",
+     "s": 14.936,
+     "e": 15.296
+    },
+    {
+     "w": "gave",
+     "s": 15.316,
+     "e": 15.536
+    },
+    {
+     "w": "you,",
+     "s": 15.576,
+     "e": 15.696
+    },
+    {
+     "w": "with",
+     "s": 16.216,
+     "e": 16.356
+    },
+    {
+     "w": "the",
+     "s": 16.376,
+     "e": 16.456
+    },
+    {
+     "w": "chipped",
+     "s": 16.496,
+     "e": 16.757
+    },
+    {
+     "w": "handle",
+     "s": 16.777,
+     "e": 17.057
+    },
+    {
+     "w": "you",
+     "s": 17.097,
+     "e": 17.197
+    },
+    {
+     "w": "pretend",
+     "s": 17.237,
+     "e": 17.497
+    },
+    {
+     "w": "not",
+     "s": 17.537,
+     "e": 17.637
+    },
+    {
+     "w": "to",
+     "s": 17.677,
+     "e": 17.737
+    },
+    {
+     "w": "see.",
+     "s": 17.797,
+     "e": 18.017
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 18.607,
+   "end": 20.408,
+   "text": "You reach for your keys.",
+   "desc": "You reach out; a set of keys appears on the right.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "reach",
+     "x": 820,
+     "time": 18.727,
+     "word": "You"
+    },
+    {
+     "kind": "icon",
+     "name": "keys",
+     "x": 1330,
+     "y": 520,
+     "c": "y",
+     "anim": "swing",
+     "time": 19.327,
+     "word": "keys."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 18.727,
+     "word": "You"
+    },
+    {
+     "file": "jingle",
+     "vol": 0.8,
+     "time": 19.327,
+     "word": "keys."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 18.757,
+     "e": 18.877
+    },
+    {
+     "w": "reach",
+     "s": 18.897,
+     "e": 19.077
+    },
+    {
+     "w": "for",
+     "s": 19.097,
+     "e": 19.157
+    },
+    {
+     "w": "your",
+     "s": 19.197,
+     "e": 19.317
+    },
+    {
+     "w": "keys.",
+     "s": 19.357,
+     "e": 19.678
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 20.408,
+   "end": 22.409,
+   "text": "Your elbow clips the mug.",
+   "desc": "Your elbow bumps the mug at the edge of the counter; it wobbles.",
+   "elements": [
+    {
+     "kind": "counter",
+     "time": 20.528,
+     "word": "Your"
+    },
+    {
+     "kind": "stick",
+     "pose": "reach",
+     "x": 700,
+     "time": 20.528,
+     "word": "Your"
+    },
+    {
+     "kind": "mug",
+     "mode": "wobble",
+     "x": 1180,
+     "y": 560,
+     "s": 0.6,
+     "time": 20.528,
+     "word": "Your"
+    },
+    {
+     "kind": "label",
+     "text": "ELBOW",
+     "c": "y",
+     "slot": "tl",
+     "time": 20.708,
+     "word": "elbow"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 20.528,
+     "word": "Your"
+    },
+    {
+     "file": "clink",
+     "time": 21.028,
+     "word": "clips"
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 20.558,
+     "e": 20.698
+    },
+    {
+     "w": "elbow",
+     "s": 20.738,
+     "e": 21.018
+    },
+    {
+     "w": "clips",
+     "s": 21.058,
+     "e": 21.298
+    },
+    {
+     "w": "the",
+     "s": 21.318,
+     "e": 21.398
+    },
+    {
+     "w": "mug.",
+     "s": 21.438,
+     "e": 21.638
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 22.409,
+   "end": 23.909,
+   "text": "It tips.",
+   "desc": "Close-up: the mug tips over.",
+   "elements": [
+    {
+     "kind": "counter",
+     "time": 22.529,
+     "word": "It"
+    },
+    {
+     "kind": "mug",
+     "mode": "tip",
+     "x": 960,
+     "y": 520,
+     "s": 1.2,
+     "time": 22.669,
+     "word": "tips."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "vol": 0.5,
+     "time": 22.669,
+     "word": "tips."
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "s": 22.559,
+     "e": 22.639
+    },
+    {
+     "w": "tips.",
+     "s": 22.699,
+     "e": 23.019
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 23.909,
+   "end": 25.63,
+   "text": "It slides.",
+   "desc": "The mug slides toward the edge.",
+   "elements": [
+    {
+     "kind": "counter",
+     "time": 24.029,
+     "word": "It"
+    },
+    {
+     "kind": "mug",
+     "mode": "slide",
+     "x": 760,
+     "y": 520,
+     "s": 1.2,
+     "time": 24.169,
+     "word": "slides."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "rustle",
+     "vol": 0.8,
+     "time": 24.169,
+     "word": "slides."
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "s": 24.059,
+     "e": 24.139
+    },
+    {
+     "w": "slides.",
+     "s": 24.199,
+     "e": 24.599
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 25.63,
+   "end": 27.33,
+   "text": "It falls.",
+   "desc": "The mug falls off the edge, spinning, with motion lines.",
+   "elements": [
+    {
+     "kind": "counter",
+     "time": 25.75,
+     "word": "It"
+    },
+    {
+     "kind": "mug",
+     "mode": "fall",
+     "x": 1270,
+     "y": 430,
+     "s": 1.0,
+     "time": 25.91,
+     "word": "falls."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 25.91,
+     "word": "falls."
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "s": 25.78,
+     "e": 25.86
+    },
+    {
+     "w": "falls.",
+     "s": 25.94,
+     "e": 26.26
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 27.33,
+   "end": 31.008,
+   "text": "And a thought goes off in your head like a fire alarm.",
+   "desc": "Your head in profile; a thought bubble, then a ringing fire-alarm bell inside it.",
+   "elements": [
+    {
+     "kind": "head",
+     "time": 27.45,
+     "word": "And"
+    },
+    {
+     "kind": "icon",
+     "name": "thought",
+     "x": 1220,
+     "y": 330,
+     "c": "c",
+     "time": 27.65,
+     "word": "thought"
+    },
+    {
+     "kind": "icon",
+     "name": "bell",
+     "x": 1220,
+     "y": 330,
+     "c": "m",
+     "anim": "shake",
+     "time": 29.611,
+     "word": "alarm."
+    },
+    {
+     "kind": "label",
+     "text": "FIRE ALARM",
+     "c": "m",
+     "slot": "bottom",
+     "time": 29.311,
+     "word": "fire"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 27.65,
+     "word": "thought"
+    },
+    {
+     "file": "alarm",
+     "vol": 0.5,
+     "time": 29.611,
+     "word": "alarm."
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 27.48,
+     "e": 27.56
+    },
+    {
+     "w": "a",
+     "s": 27.6,
+     "e": 27.62
+    },
+    {
+     "w": "thought",
+     "s": 27.68,
+     "e": 27.96
+    },
+    {
+     "w": "goes",
+     "s": 28.02,
+     "e": 28.22
+    },
+    {
+     "w": "off",
+     "s": 28.28,
+     "e": 28.38
+    },
+    {
+     "w": "in",
+     "s": 28.42,
+     "e": 28.48
+    },
+    {
+     "w": "your",
+     "s": 28.5,
+     "e": 28.641
+    },
+    {
+     "w": "head",
+     "s": 28.681,
+     "e": 28.841
+    },
+    {
+     "w": "like",
+     "s": 29.081,
+     "e": 29.221
+    },
+    {
+     "w": "a",
+     "s": 29.261,
+     "e": 29.281
+    },
+    {
+     "w": "fire",
+     "s": 29.341,
+     "e": 29.581
+    },
+    {
+     "w": "alarm.",
+     "s": 29.641,
+     "e": 29.901
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 31.008,
+   "end": 32.449,
+   "text": "Not this one.",
+   "desc": "The mug falling in slow motion; a magenta sign.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "slowfall",
+     "s": 1.3,
+     "time": 31.128,
+     "word": "Not"
+    },
+    {
+     "kind": "label",
+     "text": "NOT THIS ONE",
+     "c": "m",
+     "slot": "top",
+     "size": 90,
+     "time": 31.128,
+     "word": "Not"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 31.128,
+     "word": "Not"
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 31.158,
+     "e": 31.258
+    },
+    {
+     "w": "this",
+     "s": 31.278,
+     "e": 31.418
+    },
+    {
+     "w": "one.",
+     "s": 31.498,
+     "e": 31.618
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 32.449,
+   "end": 33.45,
+   "text": "Please.",
+   "desc": "Closer on the falling mug; 'PLEASE' flickers on.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "slowfall",
+     "s": 1.7,
+     "time": 32.569,
+     "word": "Please."
+    },
+    {
+     "kind": "label",
+     "text": "PLEASE",
+     "c": "m",
+     "slot": "bottom",
+     "size": 100,
+     "time": 32.569,
+     "word": "Please."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 32.569,
+     "word": "Please."
+    },
+    {
+     "file": "thump",
+     "vol": 0.6,
+     "time": 32.569,
+     "word": "Please."
+    }
+   ],
+   "words": [
+    {
+     "w": "Please.",
+     "s": 32.599,
+     "e": 32.839
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 33.45,
+   "end": 35.011,
+   "text": "Just stop.",
+   "desc": "A huge magenta 'STOP' sign slams on.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "STOP",
+     "c": "m",
+     "time": 33.57,
+     "word": "Just"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 33.79,
+     "word": "stop."
+    },
+    {
+     "file": "thump",
+     "vol": 0.7,
+     "time": 33.79,
+     "word": "stop."
+    }
+   ],
+   "words": [
+    {
+     "w": "Just",
+     "s": 33.6,
+     "e": 33.76
+    },
+    {
+     "w": "stop.",
+     "s": 33.82,
+     "e": 34.08
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 35.011,
+   "end": 37.293,
+   "text": "And everything does.",
+   "desc": "Everything freezes: the mug hangs in mid-air, freeze lines around it, the clock's second hand stops.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "frozen",
+     "s": 1.3,
+     "time": 35.131,
+     "word": "And"
+    },
+    {
+     "kind": "freeze",
+     "time": 35.291,
+     "word": "everything"
+    },
+    {
+     "kind": "label",
+     "text": "TIME STOPPED",
+     "c": "m",
+     "slot": "top",
+     "time": 35.672,
+     "word": "does."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 35.291,
+     "word": "everything"
+    },
+    {
+     "file": "buzz",
+     "time": 35.672,
+     "word": "does."
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 35.161,
+     "e": 35.261
+    },
+    {
+     "w": "everything",
+     "s": 35.321,
+     "e": 35.662
+    },
+    {
+     "w": "does.",
+     "s": 35.702,
+     "e": 35.942
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 37.293,
+   "end": 39.054,
+   "text": "Well, hello there.",
+   "desc": "A neon 'HELLO THERE' sign switches on next to the frozen mug (the narrator says hi).",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "frozen",
+     "s": 0.8,
+     "x": 1660,
+     "y": 790,
+     "time": 37.413,
+     "word": "Well,"
+    },
+    {
+     "kind": "big",
+     "text": "HELLO THERE",
+     "c": "y",
+     "size": 130,
+     "time": 37.853,
+     "word": "hello"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 37.853,
+     "word": "hello"
+    }
+   ],
+   "words": [
+    {
+     "w": "Well,",
+     "s": 37.443,
+     "e": 37.603
+    },
+    {
+     "w": "hello",
+     "s": 37.883,
+     "e": 38.103
+    },
+    {
+     "w": "there.",
+     "s": 38.143,
+     "e": 38.344
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 39.054,
+   "end": 40.175,
+   "text": "Don't panic.",
+   "desc": "You in a panic pose, arms up.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "armsup",
+     "time": 39.174,
+     "word": "Don't"
+    },
+    {
+     "kind": "label",
+     "text": "DON'T PANIC",
+     "c": "y",
+     "slot": "top",
+     "time": 39.394,
+     "word": "panic."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "boing",
+     "time": 39.174,
+     "word": "Don't"
+    },
+    {
+     "file": "buzz",
+     "time": 39.394,
+     "word": "panic."
+    }
+   ],
+   "words": [
+    {
+     "w": "Don't",
+     "s": 39.204,
+     "e": 39.364
+    },
+    {
+     "w": "panic.",
+     "s": 39.424,
+     "e": 39.725
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 40.175,
+   "end": 45.399,
+   "text": "You just stopped every clock in the universe, so for once, nobody here is in a hurry.",
+   "desc": "A grid of six clocks, all frozen; stars appear behind for 'universe'; a sign says no hurry.",
+   "elements": [
+    {
+     "kind": "clockgrid",
+     "time": 41.376,
+     "word": "clock"
+    },
+    {
+     "kind": "stars",
+     "time": 41.776,
+     "word": "universe,"
+    },
+    {
+     "kind": "label",
+     "text": "NO HURRY",
+     "c": "y",
+     "slot": "bottom",
+     "time": 44.418,
+     "word": "hurry."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 41.376,
+     "word": "clock"
+    },
+    {
+     "file": "sparkle",
+     "vol": 0.6,
+     "time": 41.776,
+     "word": "universe,"
+    },
+    {
+     "file": "buzz",
+     "time": 44.418,
+     "word": "hurry."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 40.325,
+     "e": 40.425
+    },
+    {
+     "w": "just",
+     "s": 40.465,
+     "e": 40.625
+    },
+    {
+     "w": "stopped",
+     "s": 40.725,
+     "e": 41.126
+    },
+    {
+     "w": "every",
+     "s": 41.186,
+     "e": 41.366
+    },
+    {
+     "w": "clock",
+     "s": 41.406,
+     "e": 41.586
+    },
+    {
+     "w": "in",
+     "s": 41.626,
+     "e": 41.686
+    },
+    {
+     "w": "the",
+     "s": 41.706,
+     "e": 41.766
+    },
+    {
+     "w": "universe,",
+     "s": 41.806,
+     "e": 42.227
+    },
+    {
+     "w": "so",
+     "s": 42.567,
+     "e": 42.707
+    },
+    {
+     "w": "for",
+     "s": 42.727,
+     "e": 42.847
+    },
+    {
+     "w": "once,",
+     "s": 42.947,
+     "e": 43.127
+    },
+    {
+     "w": "nobody",
+     "s": 43.648,
+     "e": 43.928
+    },
+    {
+     "w": "here",
+     "s": 43.968,
+     "e": 44.108
+    },
+    {
+     "w": "is",
+     "s": 44.168,
+     "e": 44.248
+    },
+    {
+     "w": "in",
+     "s": 44.288,
+     "e": 44.348
+    },
+    {
+     "w": "a",
+     "s": 44.368,
+     "e": 44.408
+    },
+    {
+     "w": "hurry.",
+     "s": 44.448,
+     "e": 44.728
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 45.399,
+   "end": 50.303,
+   "text": "Movies have shown this moment a hundred times, so let's check what you think you know.",
+   "desc": "A film clapperboard, '\u00d7100', then a big question mark.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "clapper",
+     "x": 640,
+     "y": 520,
+     "c": "c",
+     "anim": "clap",
+     "time": 45.519,
+     "word": "Movies"
+    },
+    {
+     "kind": "label",
+     "text": "\u00d7 100",
+     "c": "y",
+     "slot": "tr",
+     "time": 47.0,
+     "word": "hundred"
+    },
+    {
+     "kind": "icon",
+     "name": "qmark",
+     "x": 1320,
+     "y": 540,
+     "c": "m",
+     "time": 48.561,
+     "word": "check"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "click",
+     "time": 45.519,
+     "word": "Movies"
+    },
+    {
+     "file": "ding",
+     "time": 47.0,
+     "word": "hundred"
+    },
+    {
+     "file": "pop",
+     "time": 48.561,
+     "word": "check"
+    }
+   ],
+   "words": [
+    {
+     "w": "Movies",
+     "s": 45.549,
+     "e": 45.849
+    },
+    {
+     "w": "have",
+     "s": 45.869,
+     "e": 46.009
+    },
+    {
+     "w": "shown",
+     "s": 46.049,
+     "e": 46.29
+    },
+    {
+     "w": "this",
+     "s": 46.33,
+     "e": 46.49
+    },
+    {
+     "w": "moment",
+     "s": 46.55,
+     "e": 46.85
+    },
+    {
+     "w": "a",
+     "s": 46.95,
+     "e": 46.99
+    },
+    {
+     "w": "hundred",
+     "s": 47.03,
+     "e": 47.33
+    },
+    {
+     "w": "times,",
+     "s": 47.37,
+     "e": 47.731
+    },
+    {
+     "w": "so",
+     "s": 48.291,
+     "e": 48.371
+    },
+    {
+     "w": "let's",
+     "s": 48.411,
+     "e": 48.571
+    },
+    {
+     "w": "check",
+     "s": 48.591,
+     "e": 48.772
+    },
+    {
+     "w": "what",
+     "s": 48.792,
+     "e": 48.892
+    },
+    {
+     "w": "you",
+     "s": 48.932,
+     "e": 49.032
+    },
+    {
+     "w": "think",
+     "s": 49.052,
+     "e": 49.212
+    },
+    {
+     "w": "you",
+     "s": 49.232,
+     "e": 49.332
+    },
+    {
+     "w": "know.",
+     "s": 49.372,
+     "e": 49.552
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 50.303,
+   "end": 51.704,
+   "text": "Three quick questions.",
+   "desc": "Three question marks pop in one by one with a big '3'.",
+   "elements": [
+    {
+     "kind": "qmarks",
+     "time": 50.423,
+     "word": "Three"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 50.423,
+     "word": "Three"
+    },
+    {
+     "file": "pop",
+     "time": 50.663,
+     "word": "quick"
+    },
+    {
+     "file": "pop",
+     "time": 50.863,
+     "word": "questions."
+    }
+   ],
+   "words": [
+    {
+     "w": "Three",
+     "s": 50.453,
+     "e": 50.653
+    },
+    {
+     "w": "quick",
+     "s": 50.693,
+     "e": 50.853
+    },
+    {
+     "w": "questions.",
+     "s": 50.893,
+     "e": 51.293
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 51.704,
+   "end": 53.445,
+   "text": "True or false.",
+   "desc": "Two neon signs: TRUE (cyan) and FALSE (magenta).",
+   "elements": [
+    {
+     "kind": "tf",
+     "show": "true",
+     "time": 51.824,
+     "word": "True"
+    },
+    {
+     "kind": "tf",
+     "show": "false",
+     "time": 52.204,
+     "word": "false."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 51.824,
+     "word": "True"
+    },
+    {
+     "file": "buzz",
+     "time": 52.204,
+     "word": "false."
+    }
+   ],
+   "words": [
+    {
+     "w": "True",
+     "s": 51.854,
+     "e": 52.034
+    },
+    {
+     "w": "or",
+     "s": 52.094,
+     "e": 52.194
+    },
+    {
+     "w": "false.",
+     "s": 52.234,
+     "e": 52.474
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "start": 53.445,
+   "end": 54.706,
+   "text": "Number one.",
+   "desc": "Quiz card '#1'.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "#1",
+     "c": "y",
+     "time": 53.565,
+     "word": "Number"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 53.565,
+     "word": "Number"
+    }
+   ],
+   "words": [
+    {
+     "w": "Number",
+     "s": 53.595,
+     "e": 53.835
+    },
+    {
+     "w": "one.",
+     "s": 53.936,
+     "e": 54.076
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "start": 54.706,
+   "end": 62.713,
+   "text": "When time stops, you get to walk around a frozen, perfectly lit world, like a museum full of statues.",
+   "desc": "You walk through a museum of frozen stickman statues on plinths; a lamp glows 'perfectly lit'.",
+   "elements": [
+    {
+     "kind": "statues",
+     "time": 54.826,
+     "word": "When"
+    },
+    {
+     "kind": "stick",
+     "pose": "walk",
+     "x": 330,
+     "anim": "walk",
+     "time": 56.868,
+     "word": "walk"
+    },
+    {
+     "kind": "icon",
+     "name": "lamp",
+     "x": 960,
+     "y": 200,
+     "c": "y",
+     "time": 58.97,
+     "word": "lit"
+    },
+    {
+     "kind": "label",
+     "text": "FROZEN WORLD?",
+     "c": "y",
+     "slot": "bottom",
+     "time": 57.428,
+     "word": "frozen,"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 54.826,
+     "word": "When"
+    },
+    {
+     "file": "pop",
+     "time": 56.868,
+     "word": "walk"
+    },
+    {
+     "file": "buzz",
+     "time": 58.97,
+     "word": "lit"
+    },
+    {
+     "file": "pop",
+     "time": 61.111,
+     "word": "statues."
+    }
+   ],
+   "words": [
+    {
+     "w": "When",
+     "s": 54.856,
+     "e": 54.996
+    },
+    {
+     "w": "time",
+     "s": 55.056,
+     "e": 55.277
+    },
+    {
+     "w": "stops,",
+     "s": 55.337,
+     "e": 55.677
+    },
+    {
+     "w": "you",
+     "s": 56.538,
+     "e": 56.658
+    },
+    {
+     "w": "get",
+     "s": 56.678,
+     "e": 56.778
+    },
+    {
+     "w": "to",
+     "s": 56.818,
+     "e": 56.878
+    },
+    {
+     "w": "walk",
+     "s": 56.898,
+     "e": 57.078
+    },
+    {
+     "w": "around",
+     "s": 57.118,
+     "e": 57.318
+    },
+    {
+     "w": "a",
+     "s": 57.378,
+     "e": 57.418
+    },
+    {
+     "w": "frozen,",
+     "s": 57.458,
+     "e": 57.859
+    },
+    {
+     "w": "perfectly",
+     "s": 58.419,
+     "e": 58.92
+    },
+    {
+     "w": "lit",
+     "s": 59.0,
+     "e": 59.16
+    },
+    {
+     "w": "world,",
+     "s": 59.22,
+     "e": 59.5
+    },
+    {
+     "w": "like",
+     "s": 60.281,
+     "e": 60.401
+    },
+    {
+     "w": "a",
+     "s": 60.441,
+     "e": 60.461
+    },
+    {
+     "w": "museum",
+     "s": 60.501,
+     "e": 60.861
+    },
+    {
+     "w": "full",
+     "s": 60.881,
+     "e": 61.021
+    },
+    {
+     "w": "of",
+     "s": 61.041,
+     "e": 61.101
+    },
+    {
+     "w": "statues.",
+     "s": 61.141,
+     "e": 61.622
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 62.713,
+   "end": 63.894,
+   "text": "False.",
+   "desc": "Huge magenta FALSE with a cross.",
+   "elements": [
+    {
+     "kind": "tf",
+     "show": "false",
+     "big": true,
+     "time": 62.833,
+     "word": "False."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "time": 62.833,
+     "word": "False."
+    },
+    {
+     "file": "buzz",
+     "time": 62.833,
+     "word": "False."
+    }
+   ],
+   "words": [
+    {
+     "w": "False.",
+     "s": 62.863,
+     "e": 63.143
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "start": 63.894,
+   "end": 65.495,
+   "text": "You won't see a thing.",
+   "desc": "A big eye; it goes dark at 'thing'.",
+   "elements": [
+    {
+     "kind": "eye",
+     "time": 64.014,
+     "word": "You"
+    },
+    {
+     "kind": "dark",
+     "time": 64.534,
+     "word": "thing."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 64.014,
+     "word": "You"
+    },
+    {
+     "file": "powerdown",
+     "time": 64.534,
+     "word": "thing."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 64.044,
+     "e": 64.124
+    },
+    {
+     "w": "won't",
+     "s": 64.164,
+     "e": 64.284
+    },
+    {
+     "w": "see",
+     "s": 64.324,
+     "e": 64.464
+    },
+    {
+     "w": "a",
+     "s": 64.504,
+     "e": 64.524
+    },
+    {
+     "w": "thing.",
+     "s": 64.564,
+     "e": 64.744
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "start": 65.495,
+   "end": 68.458,
+   "text": "Seeing isn't something your eyes do to the world.",
+   "desc": "The eye on the left shoots arrows at a house on the right, then the arrows get crossed out.",
+   "elements": [
+    {
+     "kind": "eye",
+     "x": 520,
+     "s": 0.7,
+     "time": 65.615,
+     "word": "Seeing"
+    },
+    {
+     "kind": "icon",
+     "name": "house",
+     "x": 1420,
+     "y": 560,
+     "c": "c",
+     "time": 67.296,
+     "word": "world."
+    },
+    {
+     "kind": "arrows",
+     "dir": "out",
+     "time": 66.656,
+     "word": "eyes"
+    },
+    {
+     "kind": "cross",
+     "x": 960,
+     "y": 540,
+     "time": 67.296,
+     "word": "world."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 65.615,
+     "word": "Seeing"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.5,
+     "time": 66.656,
+     "word": "eyes"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.6,
+     "time": 67.296,
+     "word": "world."
+    }
+   ],
+   "words": [
+    {
+     "w": "Seeing",
+     "s": 65.645,
+     "e": 65.865
+    },
+    {
+     "w": "isn't",
+     "s": 65.925,
+     "e": 66.105
+    },
+    {
+     "w": "something",
+     "s": 66.166,
+     "e": 66.446
+    },
+    {
+     "w": "your",
+     "s": 66.466,
+     "e": 66.626
+    },
+    {
+     "w": "eyes",
+     "s": 66.686,
+     "e": 66.846
+    },
+    {
+     "w": "do",
+     "s": 66.906,
+     "e": 67.046
+    },
+    {
+     "w": "to",
+     "s": 67.086,
+     "e": 67.166
+    },
+    {
+     "w": "the",
+     "s": 67.206,
+     "e": 67.286
+    },
+    {
+     "w": "world.",
+     "s": 67.326,
+     "e": 67.587
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "start": 68.458,
+   "end": 70.9,
+   "text": "It's something light does to your eyes.",
+   "desc": "Now a sun on the left sends light rays into the eye on the right.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 420,
+     "y": 520,
+     "c": "y",
+     "anim": "spin",
+     "time": 68.678,
+     "word": "something"
+    },
+    {
+     "kind": "eye",
+     "x": 1450,
+     "s": 0.7,
+     "time": 69.839,
+     "word": "eyes."
+    },
+    {
+     "kind": "beam",
+     "x1": 560,
+     "y1": 520,
+     "x2": 1300,
+     "y2": 520,
+     "mode": "travel",
+     "time": 69.018,
+     "word": "light"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 68.678,
+     "word": "something"
+    },
+    {
+     "file": "whoosh",
+     "time": 69.018,
+     "word": "light"
+    },
+    {
+     "file": "ding",
+     "time": 69.839,
+     "word": "eyes."
+    }
+   ],
+   "words": [
+    {
+     "w": "It's",
+     "s": 68.608,
+     "e": 68.688
+    },
+    {
+     "w": "something",
+     "s": 68.708,
+     "e": 68.988
+    },
+    {
+     "w": "light",
+     "s": 69.048,
+     "e": 69.268
+    },
+    {
+     "w": "does",
+     "s": 69.308,
+     "e": 69.508
+    },
+    {
+     "w": "to",
+     "s": 69.528,
+     "e": 69.588
+    },
+    {
+     "w": "your",
+     "s": 69.628,
+     "e": 69.768
+    },
+    {
+     "w": "eyes.",
+     "s": 69.869,
+     "e": 70.029
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "start": 70.9,
+   "end": 73.362,
+   "text": "And light just stopped too.",
+   "desc": "The light rays stop dead in mid-air.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 420,
+     "y": 520,
+     "c": "y",
+     "time": 71.02,
+     "word": "And"
+    },
+    {
+     "kind": "eye",
+     "x": 1450,
+     "s": 0.7,
+     "time": 71.02,
+     "word": "And"
+    },
+    {
+     "kind": "photons",
+     "mode": "stopping",
+     "x1": 560,
+     "x2": 1300,
+     "y": 520,
+     "stopAt": "stopped",
+     "time": 71.02,
+     "word": "And"
+    },
+    {
+     "kind": "label",
+     "text": "LIGHT STOPPED",
+     "c": "m",
+     "slot": "top",
+     "time": 71.58,
+     "word": "stopped"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 71.58,
+     "word": "stopped"
+    },
+    {
+     "file": "buzz",
+     "time": 71.58,
+     "word": "stopped"
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 71.05,
+     "e": 71.15
+    },
+    {
+     "w": "light",
+     "s": 71.19,
+     "e": 71.39
+    },
+    {
+     "w": "just",
+     "s": 71.43,
+     "e": 71.59
+    },
+    {
+     "w": "stopped",
+     "s": 71.61,
+     "e": 71.87
+    },
+    {
+     "w": "too.",
+     "s": 71.91,
+     "e": 72.11
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "start": 73.362,
+   "end": 75.216,
+   "text": "Number two.",
+   "desc": "Quiz card '#2'.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "#2",
+     "c": "y",
+     "time": 73.482,
+     "word": "Number"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 73.482,
+     "word": "Number"
+    }
+   ],
+   "words": [
+    {
+     "w": "Number",
+     "s": 73.512,
+     "e": 73.772
+    },
+    {
+     "w": "two.",
+     "s": 73.812,
+     "e": 74.012
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "start": 75.216,
+   "end": 77.877,
+   "text": "At least it would be peaceful and quiet.",
+   "desc": "A speaker with sound waves; the waves fade to quiet.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "speaker",
+     "x": 960,
+     "y": 520,
+     "c": "c",
+     "time": 75.336,
+     "word": "At"
+    },
+    {
+     "kind": "waves",
+     "x": 1100,
+     "y": 520,
+     "fade": "quiet",
+     "time": 75.336,
+     "word": "At"
+    },
+    {
+     "kind": "label",
+     "text": "QUIET?",
+     "c": "y",
+     "slot": "top",
+     "time": 76.577,
+     "word": "quiet."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 75.336,
+     "word": "At"
+    },
+    {
+     "file": "buzz",
+     "time": 76.577,
+     "word": "quiet."
+    }
+   ],
+   "words": [
+    {
+     "w": "At",
+     "s": 75.366,
+     "e": 75.406
+    },
+    {
+     "w": "least",
+     "s": 75.446,
+     "e": 75.606
+    },
+    {
+     "w": "it",
+     "s": 75.646,
+     "e": 75.706
+    },
+    {
+     "w": "would",
+     "s": 75.726,
+     "e": 75.886
+    },
+    {
+     "w": "be",
+     "s": 75.946,
+     "e": 76.066
+    },
+    {
+     "w": "peaceful",
+     "s": 76.106,
+     "e": 76.447
+    },
+    {
+     "w": "and",
+     "s": 76.467,
+     "e": 76.567
+    },
+    {
+     "w": "quiet.",
+     "s": 76.607,
+     "e": 76.927
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "start": 77.877,
+   "end": 80.238,
+   "text": "True, but not peaceful.",
+   "desc": "TRUE sign, then 'NOT PEACEFUL' in magenta.",
+   "elements": [
+    {
+     "kind": "tf",
+     "show": "true",
+     "time": 77.997,
+     "word": "True,"
+    },
+    {
+     "kind": "label",
+     "text": "NOT PEACEFUL",
+     "c": "m",
+     "slot": "bottom",
+     "size": 80,
+     "time": 78.717,
+     "word": "not"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 77.997,
+     "word": "True,"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 78.717,
+     "word": "not"
+    }
+   ],
+   "words": [
+    {
+     "w": "True,",
+     "s": 78.027,
+     "e": 78.287
+    },
+    {
+     "w": "but",
+     "s": 78.607,
+     "e": 78.707
+    },
+    {
+     "w": "not",
+     "s": 78.747,
+     "e": 78.868
+    },
+    {
+     "w": "peaceful.",
+     "s": 78.928,
+     "e": 79.348
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "start": 80.238,
+   "end": 84.94,
+   "text": "Sound is air molecules bumping into each other, passing a push down the line.",
+   "desc": "A row of air molecules; a push passes down the line like dominoes.",
+   "elements": [
+    {
+     "kind": "molecules",
+     "mode": "chain",
+     "time": 80.358,
+     "word": "Sound"
+    },
+    {
+     "kind": "label",
+     "text": "SOUND",
+     "c": "y",
+     "slot": "top",
+     "time": 80.358,
+     "word": "Sound"
+    },
+    {
+     "kind": "label",
+     "text": "PUSH",
+     "c": "m",
+     "slot": "bottom",
+     "time": 83.459,
+     "word": "push"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 80.358,
+     "word": "Sound"
+    },
+    {
+     "file": "pop",
+     "time": 80.978,
+     "word": "molecules"
+    },
+    {
+     "file": "tick",
+     "vol": 0.5,
+     "time": 81.459,
+     "word": "bumping"
+    },
+    {
+     "file": "tick",
+     "vol": 0.5,
+     "time": 83.459,
+     "word": "push"
+    },
+    {
+     "file": "tick",
+     "vol": 0.5,
+     "time": 83.98,
+     "word": "line."
+    }
+   ],
+   "words": [
+    {
+     "w": "Sound",
+     "s": 80.388,
+     "e": 80.628
+    },
+    {
+     "w": "is",
+     "s": 80.688,
+     "e": 80.768
+    },
+    {
+     "w": "air",
+     "s": 80.868,
+     "e": 80.968
+    },
+    {
+     "w": "molecules",
+     "s": 81.008,
+     "e": 81.429
+    },
+    {
+     "w": "bumping",
+     "s": 81.489,
+     "e": 81.809
+    },
+    {
+     "w": "into",
+     "s": 81.849,
+     "e": 82.069
+    },
+    {
+     "w": "each",
+     "s": 82.109,
+     "e": 82.229
+    },
+    {
+     "w": "other,",
+     "s": 82.289,
+     "e": 82.489
+    },
+    {
+     "w": "passing",
+     "s": 83.069,
+     "e": 83.369
+    },
+    {
+     "w": "a",
+     "s": 83.389,
+     "e": 83.469
+    },
+    {
+     "w": "push",
+     "s": 83.489,
+     "e": 83.71
+    },
+    {
+     "w": "down",
+     "s": 83.75,
+     "e": 83.89
+    },
+    {
+     "w": "the",
+     "s": 83.91,
+     "e": 83.99
+    },
+    {
+     "w": "line.",
+     "s": 84.01,
+     "e": 84.25
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "start": 84.94,
+   "end": 87.981,
+   "text": "Frozen molecules don't pass anything on.",
+   "desc": "Same row, frozen: the push stops at the first molecule.",
+   "elements": [
+    {
+     "kind": "molecules",
+     "mode": "chainfrozen",
+     "time": 85.06,
+     "word": "Frozen"
+    },
+    {
+     "kind": "cross",
+     "x": 1300,
+     "y": 540,
+     "s": 0.6,
+     "time": 86.221,
+     "word": "anything"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 85.06,
+     "word": "Frozen"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 86.221,
+     "word": "anything"
+    }
+   ],
+   "words": [
+    {
+     "w": "Frozen",
+     "s": 85.09,
+     "e": 85.39
+    },
+    {
+     "w": "molecules",
+     "s": 85.43,
+     "e": 85.79
+    },
+    {
+     "w": "don't",
+     "s": 85.81,
+     "e": 85.971
+    },
+    {
+     "w": "pass",
+     "s": 86.011,
+     "e": 86.191
+    },
+    {
+     "w": "anything",
+     "s": 86.251,
+     "e": 86.511
+    },
+    {
+     "w": "on.",
+     "s": 86.611,
+     "e": 86.711
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "start": 87.981,
+   "end": 89.402,
+   "text": "Number three.",
+   "desc": "Quiz card '#3'.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "#3",
+     "c": "y",
+     "time": 88.101,
+     "word": "Number"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 88.101,
+     "word": "Number"
+    }
+   ],
+   "words": [
+    {
+     "w": "Number",
+     "s": 88.131,
+     "e": 88.372
+    },
+    {
+     "w": "three.",
+     "s": 88.392,
+     "e": 88.672
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "start": 89.402,
+   "end": 93.184,
+   "text": "Somewhere in the universe, time is already stopped.",
+   "desc": "Deep starfield; far away, one tiny clock glows magenta and stopped.",
+   "elements": [
+    {
+     "kind": "stars",
+     "time": 89.522,
+     "word": "Somewhere"
+    },
+    {
+     "kind": "clock",
+     "mode": "stopped",
+     "x": 1300,
+     "y": 400,
+     "s": 0.45,
+     "c": "m",
+     "time": 91.923,
+     "word": "stopped."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "vol": 0.6,
+     "time": 90.022,
+     "word": "universe,"
+    },
+    {
+     "file": "freeze",
+     "time": 91.923,
+     "word": "stopped."
+    }
+   ],
+   "words": [
+    {
+     "w": "Somewhere",
+     "s": 89.552,
+     "e": 89.832
+    },
+    {
+     "w": "in",
+     "s": 89.852,
+     "e": 89.912
+    },
+    {
+     "w": "the",
+     "s": 89.932,
+     "e": 89.992
+    },
+    {
+     "w": "universe,",
+     "s": 90.052,
+     "e": 90.512
+    },
+    {
+     "w": "time",
+     "s": 91.253,
+     "e": 91.453
+    },
+    {
+     "w": "is",
+     "s": 91.513,
+     "e": 91.593
+    },
+    {
+     "w": "already",
+     "s": 91.613,
+     "e": 91.893
+    },
+    {
+     "w": "stopped.",
+     "s": 91.953,
+     "e": 92.293
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "start": 93.184,
+   "end": 95.044,
+   "text": "True or false?",
+   "desc": "TRUE and FALSE signs flicker, a '?' between them.",
+   "elements": [
+    {
+     "kind": "tf",
+     "show": "both",
+     "time": 93.304,
+     "word": "True"
+    },
+    {
+     "kind": "icon",
+     "name": "qmark",
+     "x": 960,
+     "y": 540,
+     "c": "y",
+     "s": 0.7,
+     "time": 93.624,
+     "word": "false?"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 93.304,
+     "word": "True"
+    },
+    {
+     "file": "buzz",
+     "time": 93.624,
+     "word": "false?"
+    }
+   ],
+   "words": [
+    {
+     "w": "True",
+     "s": 93.334,
+     "e": 93.494
+    },
+    {
+     "w": "or",
+     "s": 93.514,
+     "e": 93.594
+    },
+    {
+     "w": "false?",
+     "s": 93.654,
+     "e": 93.934
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "start": 95.044,
+   "end": 98.906,
+   "text": "The answer is sort of true, and it's the strangest fact in this video.",
+   "desc": "A yellow 'SORT OF TRUE' sign, then 'STRANGEST FACT' sparkles in magenta.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "SORT OF TRUE",
+     "c": "y",
+     "size": 120,
+     "time": 95.625,
+     "word": "sort"
+    },
+    {
+     "kind": "label",
+     "text": "STRANGEST FACT",
+     "c": "m",
+     "slot": "bottom",
+     "time": 96.685,
+     "word": "strangest"
+    },
+    {
+     "kind": "icon",
+     "name": "star",
+     "x": 1600,
+     "y": 520,
+     "c": "m",
+     "s": 0.5,
+     "anim": "pulse",
+     "time": 97.625,
+     "word": "video."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 95.625,
+     "word": "sort"
+    },
+    {
+     "file": "sparkle",
+     "time": 96.685,
+     "word": "strangest"
+    },
+    {
+     "file": "pop",
+     "time": 97.625,
+     "word": "video."
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 95.194,
+     "e": 95.274
+    },
+    {
+     "w": "answer",
+     "s": 95.314,
+     "e": 95.555
+    },
+    {
+     "w": "is",
+     "s": 95.575,
+     "e": 95.615
+    },
+    {
+     "w": "sort",
+     "s": 95.655,
+     "e": 95.795
+    },
+    {
+     "w": "of",
+     "s": 95.815,
+     "e": 95.875
+    },
+    {
+     "w": "true,",
+     "s": 95.915,
+     "e": 96.155
+    },
+    {
+     "w": "and",
+     "s": 96.315,
+     "e": 96.395
+    },
+    {
+     "w": "it's",
+     "s": 96.435,
+     "e": 96.555
+    },
+    {
+     "w": "the",
+     "s": 96.595,
+     "e": 96.695
+    },
+    {
+     "w": "strangest",
+     "s": 96.715,
+     "e": 97.115
+    },
+    {
+     "w": "fact",
+     "s": 97.155,
+     "e": 97.395
+    },
+    {
+     "w": "in",
+     "s": 97.435,
+     "e": 97.475
+    },
+    {
+     "w": "this",
+     "s": 97.515,
+     "e": 97.615
+    },
+    {
+     "w": "video.",
+     "s": 97.655,
+     "e": 98.016
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "start": 98.906,
+   "end": 100.207,
+   "text": "Hold on to it.",
+   "desc": "You hold a glowing star (the secret) close.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "hold",
+     "time": 99.026,
+     "word": "Hold"
+    },
+    {
+     "kind": "icon",
+     "name": "star",
+     "x": 960,
+     "y": 548,
+     "c": "m",
+     "anim": "pulse",
+     "s": 0.32,
+     "time": 99.026,
+     "word": "Hold"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 99.026,
+     "word": "Hold"
+    },
+    {
+     "file": "sparkle",
+     "vol": 0.4,
+     "time": 99.026,
+     "word": "Hold"
+    }
+   ],
+   "words": [
+    {
+     "w": "Hold",
+     "s": 99.056,
+     "e": 99.196
+    },
+    {
+     "w": "on",
+     "s": 99.256,
+     "e": 99.336
+    },
+    {
+     "w": "to",
+     "s": 99.376,
+     "e": 99.496
+    },
+    {
+     "w": "it.",
+     "s": 99.536,
+     "e": 99.616
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "start": 100.207,
+   "end": 102.407,
+   "text": "We're coming back for it at the very end.",
+   "desc": "A glowing arrow loops ahead to a sign that says 'THE END'.",
+   "elements": [
+    {
+     "kind": "looparrow",
+     "time": 100.327,
+     "word": "We're"
+    },
+    {
+     "kind": "label",
+     "text": "THE END",
+     "c": "m",
+     "slot": "right",
+     "time": 101.567,
+     "word": "end."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 100.487,
+     "word": "coming"
+    },
+    {
+     "file": "buzz",
+     "time": 101.567,
+     "word": "end."
+    }
+   ],
+   "words": [
+    {
+     "w": "We're",
+     "s": 100.357,
+     "e": 100.497
+    },
+    {
+     "w": "coming",
+     "s": 100.517,
+     "e": 100.717
+    },
+    {
+     "w": "back",
+     "s": 100.737,
+     "e": 100.877
+    },
+    {
+     "w": "for",
+     "s": 100.917,
+     "e": 101.037
+    },
+    {
+     "w": "it",
+     "s": 101.057,
+     "e": 101.097
+    },
+    {
+     "w": "at",
+     "s": 101.137,
+     "e": 101.177
+    },
+    {
+     "w": "the",
+     "s": 101.217,
+     "e": 101.297
+    },
+    {
+     "w": "very",
+     "s": 101.317,
+     "e": 101.517
+    },
+    {
+     "w": "end.",
+     "s": 101.597,
+     "e": 101.757
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "start": 102.407,
+   "end": 104.738,
+   "text": "So, let's talk about light.",
+   "desc": "A big glowing light bulb switches on.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "bulb",
+     "x": 960,
+     "y": 500,
+     "c": "y",
+     "s": 1.6,
+     "anim": "pulse",
+     "time": 102.527,
+     "word": "So,"
+    },
+    {
+     "kind": "label",
+     "text": "LIGHT",
+     "c": "y",
+     "slot": "bottom",
+     "time": 103.388,
+     "word": "light."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "click",
+     "time": 102.527,
+     "word": "So,"
+    },
+    {
+     "file": "buzz",
+     "time": 103.388,
+     "word": "light."
+    }
+   ],
+   "words": [
+    {
+     "w": "So,",
+     "s": 102.557,
+     "e": 102.678
+    },
+    {
+     "w": "let's",
+     "s": 102.718,
+     "e": 102.898
+    },
+    {
+     "w": "talk",
+     "s": 102.958,
+     "e": 103.138
+    },
+    {
+     "w": "about",
+     "s": 103.158,
+     "e": 103.358
+    },
+    {
+     "w": "light.",
+     "s": 103.418,
+     "e": 103.638
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "start": 104.738,
+   "end": 106.96,
+   "text": "It's the fastest thing there is.",
+   "desc": "A beam of light streaks across the screen.",
+   "elements": [
+    {
+     "kind": "beam",
+     "x1": -100,
+     "y1": 560,
+     "x2": 2020,
+     "y2": 560,
+     "mode": "streak",
+     "time": 104.858,
+     "word": "It's"
+    },
+    {
+     "kind": "label",
+     "text": "FASTEST",
+     "c": "m",
+     "slot": "top",
+     "time": 105.178,
+     "word": "fastest"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 105.178,
+     "word": "fastest"
+    },
+    {
+     "file": "buzz",
+     "time": 105.178,
+     "word": "fastest"
+    }
+   ],
+   "words": [
+    {
+     "w": "It's",
+     "s": 104.888,
+     "e": 105.008
+    },
+    {
+     "w": "the",
+     "s": 105.048,
+     "e": 105.148
+    },
+    {
+     "w": "fastest",
+     "s": 105.208,
+     "e": 105.649
+    },
+    {
+     "w": "thing",
+     "s": 105.669,
+     "e": 105.809
+    },
+    {
+     "w": "there",
+     "s": 105.849,
+     "e": 106.009
+    },
+    {
+     "w": "is.",
+     "s": 106.069,
+     "e": 106.189
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "start": 106.96,
+   "end": 111.043,
+   "text": "It covers about three hundred thousand kilometers every second.",
+   "desc": "A speed readout: 300,000 km every second, beam streaking repeatedly.",
+   "elements": [
+    {
+     "kind": "beam",
+     "x1": -100,
+     "y1": 770,
+     "x2": 2020,
+     "y2": 770,
+     "mode": "streakloop",
+     "time": 107.08,
+     "word": "It"
+    },
+    {
+     "kind": "big",
+     "text": "300,000 KM",
+     "c": "y",
+     "size": 150,
+     "time": 107.76,
+     "word": "three"
+    },
+    {
+     "kind": "label",
+     "text": "EVERY SECOND",
+     "c": "c",
+     "slot": "bottom",
+     "time": 109.822,
+     "word": "second."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "ding",
+     "time": 107.76,
+     "word": "three"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.5,
+     "time": 107.2,
+     "word": "covers"
+    },
+    {
+     "file": "tick",
+     "time": 109.822,
+     "word": "second."
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "s": 107.11,
+     "e": 107.17
+    },
+    {
+     "w": "covers",
+     "s": 107.23,
+     "e": 107.51
+    },
+    {
+     "w": "about",
+     "s": 107.57,
+     "e": 107.77
+    },
+    {
+     "w": "three",
+     "s": 107.79,
+     "e": 108.16
+    },
+    {
+     "w": "hundred",
+     "s": 108.16,
+     "e": 108.531
+    },
+    {
+     "w": "thousand",
+     "s": 108.531,
+     "e": 108.901
+    },
+    {
+     "w": "kilometers",
+     "s": 108.901,
+     "e": 109.271
+    },
+    {
+     "w": "every",
+     "s": 109.591,
+     "e": 109.792
+    },
+    {
+     "w": "second.",
+     "s": 109.852,
+     "e": 110.192
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "start": 111.043,
+   "end": 115.986,
+   "text": "That's seven and a half laps around the Earth before you finish saying one.",
+   "desc": "Earth with a dot of light racing around it, a lap counter, then you saying 'one'.",
+   "elements": [
+    {
+     "kind": "earth",
+     "time": 111.163,
+     "word": "That's"
+    },
+    {
+     "kind": "label",
+     "text": "7.5 LAPS",
+     "c": "y",
+     "slot": "tr",
+     "time": 111.423,
+     "word": "seven"
+    },
+    {
+     "kind": "stick",
+     "pose": "talk",
+     "x": 330,
+     "s": 0.8,
+     "time": 114.125,
+     "word": "finish"
+    },
+    {
+     "kind": "label",
+     "text": "ONE!",
+     "c": "c",
+     "slot": "bl",
+     "time": 114.765,
+     "word": "one."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 112.123,
+     "word": "laps"
+    },
+    {
+     "file": "pop",
+     "time": 111.423,
+     "word": "seven"
+    },
+    {
+     "file": "pop",
+     "time": 114.765,
+     "word": "one."
+    }
+   ],
+   "words": [
+    {
+     "w": "That's",
+     "s": 111.193,
+     "e": 111.393
+    },
+    {
+     "w": "seven",
+     "s": 111.453,
+     "e": 111.693
+    },
+    {
+     "w": "and",
+     "s": 111.733,
+     "e": 111.813
+    },
+    {
+     "w": "a",
+     "s": 111.853,
+     "e": 111.873
+    },
+    {
+     "w": "half",
+     "s": 111.933,
+     "e": 112.093
+    },
+    {
+     "w": "laps",
+     "s": 112.153,
+     "e": 112.373
+    },
+    {
+     "w": "around",
+     "s": 112.413,
+     "e": 112.614
+    },
+    {
+     "w": "the",
+     "s": 112.654,
+     "e": 112.734
+    },
+    {
+     "w": "Earth",
+     "s": 112.814,
+     "e": 112.994
+    },
+    {
+     "w": "before",
+     "s": 113.634,
+     "e": 113.975
+    },
+    {
+     "w": "you",
+     "s": 113.995,
+     "e": 114.135
+    },
+    {
+     "w": "finish",
+     "s": 114.155,
+     "e": 114.395
+    },
+    {
+     "w": "saying",
+     "s": 114.435,
+     "e": 114.675
+    },
+    {
+     "w": "one.",
+     "s": 114.795,
+     "e": 114.895
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "start": 115.986,
+   "end": 120.91,
+   "text": "The sunlight on your face this morning left the Sun about eight minutes ago.",
+   "desc": "The sun on the left, your face on the right; a light beam travels between them; '8 MINUTES'.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 330,
+     "y": 520,
+     "c": "y",
+     "anim": "spin",
+     "time": 116.106,
+     "word": "The"
+    },
+    {
+     "kind": "head",
+     "x": 1550,
+     "s": 0.7,
+     "time": 116.927,
+     "word": "face"
+    },
+    {
+     "kind": "beam",
+     "x1": 470,
+     "y1": 520,
+     "x2": 1420,
+     "y2": 520,
+     "mode": "travel",
+     "time": 118.328,
+     "word": "left"
+    },
+    {
+     "kind": "label",
+     "text": "8 MINUTES",
+     "c": "y",
+     "slot": "top",
+     "time": 119.308,
+     "word": "eight"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 116.266,
+     "word": "sunlight"
+    },
+    {
+     "file": "whoosh",
+     "time": 118.328,
+     "word": "left"
+    },
+    {
+     "file": "ding",
+     "time": 119.308,
+     "word": "eight"
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 116.136,
+     "e": 116.256
+    },
+    {
+     "w": "sunlight",
+     "s": 116.296,
+     "e": 116.636
+    },
+    {
+     "w": "on",
+     "s": 116.676,
+     "e": 116.736
+    },
+    {
+     "w": "your",
+     "s": 116.777,
+     "e": 116.917
+    },
+    {
+     "w": "face",
+     "s": 116.957,
+     "e": 117.177
+    },
+    {
+     "w": "this",
+     "s": 117.217,
+     "e": 117.337
+    },
+    {
+     "w": "morning",
+     "s": 117.397,
+     "e": 117.657
+    },
+    {
+     "w": "left",
+     "s": 118.358,
+     "e": 118.518
+    },
+    {
+     "w": "the",
+     "s": 118.558,
+     "e": 118.658
+    },
+    {
+     "w": "Sun",
+     "s": 118.678,
+     "e": 118.898
+    },
+    {
+     "w": "about",
+     "s": 119.138,
+     "e": 119.318
+    },
+    {
+     "w": "eight",
+     "s": 119.338,
+     "e": 119.478
+    },
+    {
+     "w": "minutes",
+     "s": 119.498,
+     "e": 119.759
+    },
+    {
+     "w": "ago.",
+     "s": 119.799,
+     "e": 120.039
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "start": 120.91,
+   "end": 123.531,
+   "text": "Your eye is a catcher's mitt for that light.",
+   "desc": "A big eye with a baseball mitt next to it.",
+   "elements": [
+    {
+     "kind": "eye",
+     "x": 700,
+     "s": 0.8,
+     "time": 121.03,
+     "word": "Your"
+    },
+    {
+     "kind": "icon",
+     "name": "mitt",
+     "x": 1350,
+     "y": 540,
+     "c": "y",
+     "time": 122.01,
+     "word": "mitt"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 121.03,
+     "word": "Your"
+    },
+    {
+     "file": "pop",
+     "time": 122.01,
+     "word": "mitt"
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 121.06,
+     "e": 121.22
+    },
+    {
+     "w": "eye",
+     "s": 121.32,
+     "e": 121.4
+    },
+    {
+     "w": "is",
+     "s": 121.44,
+     "e": 121.5
+    },
+    {
+     "w": "a",
+     "s": 121.56,
+     "e": 121.62
+    },
+    {
+     "w": "catcher's",
+     "s": 121.64,
+     "e": 122.0
+    },
+    {
+     "w": "mitt",
+     "s": 122.04,
+     "e": 122.22
+    },
+    {
+     "w": "for",
+     "s": 122.24,
+     "e": 122.34
+    },
+    {
+     "w": "that",
+     "s": 122.361,
+     "e": 122.501
+    },
+    {
+     "w": "light.",
+     "s": 122.561,
+     "e": 122.801
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "start": 123.531,
+   "end": 132.838,
+   "text": "At the back of it sit around a hundred million rod cells, and they're so sensitive that one of them can react to a single particle of light.",
+   "desc": "Inside the eye: rows of rod cells; '100 MILLION'; one particle of light hits one rod, which lights magenta.",
+   "elements": [
+    {
+     "kind": "rods",
+     "time": 123.651,
+     "word": "At"
+    },
+    {
+     "kind": "label",
+     "text": "100 MILLION",
+     "c": "y",
+     "slot": "top",
+     "time": 125.583,
+     "word": "hundred"
+    },
+    {
+     "kind": "label",
+     "text": "ROD CELLS",
+     "c": "c",
+     "slot": "bl",
+     "time": 126.013,
+     "word": "rod"
+    },
+    {
+     "kind": "photonhit",
+     "time": 130.777,
+     "word": "single"
+    },
+    {
+     "kind": "label",
+     "text": "1 PARTICLE",
+     "c": "m",
+     "slot": "br",
+     "time": 130.777,
+     "word": "single"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 123.852,
+     "word": "back"
+    },
+    {
+     "file": "ding",
+     "time": 125.583,
+     "word": "hundred"
+    },
+    {
+     "file": "buzz",
+     "time": 126.013,
+     "word": "rod"
+    },
+    {
+     "file": "sparkle",
+     "vol": 0.4,
+     "time": 128.075,
+     "word": "sensitive"
+    },
+    {
+     "file": "ding",
+     "time": 130.777,
+     "word": "single"
+    }
+   ],
+   "words": [
+    {
+     "w": "At",
+     "s": 123.681,
+     "e": 123.741
+    },
+    {
+     "w": "the",
+     "s": 123.782,
+     "e": 123.862
+    },
+    {
+     "w": "back",
+     "s": 123.882,
+     "e": 124.062
+    },
+    {
+     "w": "of",
+     "s": 124.102,
+     "e": 124.142
+    },
+    {
+     "w": "it",
+     "s": 124.202,
+     "e": 124.282
+    },
+    {
+     "w": "sit",
+     "s": 124.902,
+     "e": 125.082
+    },
+    {
+     "w": "around",
+     "s": 125.122,
+     "e": 125.363
+    },
+    {
+     "w": "a",
+     "s": 125.483,
+     "e": 125.613
+    },
+    {
+     "w": "hundred",
+     "s": 125.613,
+     "e": 125.743
+    },
+    {
+     "w": "million",
+     "s": 125.763,
+     "e": 126.003
+    },
+    {
+     "w": "rod",
+     "s": 126.043,
+     "e": 126.203
+    },
+    {
+     "w": "cells,",
+     "s": 126.243,
+     "e": 126.543
+    },
+    {
+     "w": "and",
+     "s": 127.564,
+     "e": 127.644
+    },
+    {
+     "w": "they're",
+     "s": 127.664,
+     "e": 127.844
+    },
+    {
+     "w": "so",
+     "s": 127.864,
+     "e": 128.025
+    },
+    {
+     "w": "sensitive",
+     "s": 128.105,
+     "e": 128.625
+    },
+    {
+     "w": "that",
+     "s": 129.125,
+     "e": 129.245
+    },
+    {
+     "w": "one",
+     "s": 129.325,
+     "e": 129.406
+    },
+    {
+     "w": "of",
+     "s": 129.426,
+     "e": 129.466
+    },
+    {
+     "w": "them",
+     "s": 129.506,
+     "e": 129.646
+    },
+    {
+     "w": "can",
+     "s": 130.106,
+     "e": 130.226
+    },
+    {
+     "w": "react",
+     "s": 130.266,
+     "e": 130.586
+    },
+    {
+     "w": "to",
+     "s": 130.606,
+     "e": 130.666
+    },
+    {
+     "w": "a",
+     "s": 130.706,
+     "e": 130.746
+    },
+    {
+     "w": "single",
+     "s": 130.807,
+     "e": 131.087
+    },
+    {
+     "w": "particle",
+     "s": 131.147,
+     "e": 131.567
+    },
+    {
+     "w": "of",
+     "s": 131.587,
+     "e": 131.647
+    },
+    {
+     "w": "light.",
+     "s": 131.727,
+     "e": 131.947
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "start": 132.838,
+   "end": 136.199,
+   "text": "But a mitt only works if the ball is moving.",
+   "desc": "The mitt on the right; a ball flies into it.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "mitt",
+     "x": 1400,
+     "y": 540,
+     "c": "y",
+     "time": 132.958,
+     "word": "But"
+    },
+    {
+     "kind": "ball",
+     "time": 134.258,
+     "word": "ball"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 132.958,
+     "word": "But"
+    },
+    {
+     "file": "whoosh",
+     "time": 134.659,
+     "word": "moving."
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "s": 132.988,
+     "e": 133.068
+    },
+    {
+     "w": "a",
+     "s": 133.128,
+     "e": 133.238
+    },
+    {
+     "w": "mitt",
+     "s": 133.238,
+     "e": 133.348
+    },
+    {
+     "w": "only",
+     "s": 133.468,
+     "e": 133.628
+    },
+    {
+     "w": "works",
+     "s": 133.668,
+     "e": 133.988
+    },
+    {
+     "w": "if",
+     "s": 134.068,
+     "e": 134.148
+    },
+    {
+     "w": "the",
+     "s": 134.168,
+     "e": 134.268
+    },
+    {
+     "w": "ball",
+     "s": 134.288,
+     "e": 134.488
+    },
+    {
+     "w": "is",
+     "s": 134.549,
+     "e": 134.629
+    },
+    {
+     "w": "moving.",
+     "s": 134.689,
+     "e": 134.989
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "start": 136.199,
+   "end": 144.902,
+   "text": "The moment you stopped time, every particle of light in your kitchen froze in mid-air, a few centimeters from your face.",
+   "desc": "Your face in profile; glowing particles of light hang frozen a few centimeters in front of it.",
+   "elements": [
+    {
+     "kind": "head",
+     "x": 1350,
+     "time": 136.319,
+     "word": "The"
+    },
+    {
+     "kind": "photons",
+     "mode": "frozenfield",
+     "x1": 300,
+     "x2": 1180,
+     "y": 520,
+     "time": 138.06,
+     "word": "every"
+    },
+    {
+     "kind": "label",
+     "text": "FROZEN LIGHT",
+     "c": "m",
+     "slot": "top",
+     "time": 139.8,
+     "word": "froze"
+    },
+    {
+     "kind": "label",
+     "text": "A FEW CM",
+     "c": "y",
+     "slot": "bl",
+     "time": 141.921,
+     "word": "few"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 136.439,
+     "word": "moment"
+    },
+    {
+     "file": "pop",
+     "time": 138.3,
+     "word": "particle"
+    },
+    {
+     "file": "freeze",
+     "time": 139.8,
+     "word": "froze"
+    },
+    {
+     "file": "buzz",
+     "time": 141.921,
+     "word": "few"
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 136.349,
+     "e": 136.449
+    },
+    {
+     "w": "moment",
+     "s": 136.469,
+     "e": 136.669
+    },
+    {
+     "w": "you",
+     "s": 136.709,
+     "e": 136.809
+    },
+    {
+     "w": "stopped",
+     "s": 136.829,
+     "e": 137.069
+    },
+    {
+     "w": "time,",
+     "s": 137.109,
+     "e": 137.429
+    },
+    {
+     "w": "every",
+     "s": 138.09,
+     "e": 138.29
+    },
+    {
+     "w": "particle",
+     "s": 138.33,
+     "e": 138.75
+    },
+    {
+     "w": "of",
+     "s": 138.77,
+     "e": 138.83
+    },
+    {
+     "w": "light",
+     "s": 138.89,
+     "e": 139.07
+    },
+    {
+     "w": "in",
+     "s": 139.11,
+     "e": 139.17
+    },
+    {
+     "w": "your",
+     "s": 139.21,
+     "e": 139.33
+    },
+    {
+     "w": "kitchen",
+     "s": 139.37,
+     "e": 139.71
+    },
+    {
+     "w": "froze",
+     "s": 139.83,
+     "e": 140.13
+    },
+    {
+     "w": "in",
+     "s": 140.19,
+     "e": 140.25
+    },
+    {
+     "w": "mid-air,",
+     "s": 140.29,
+     "e": 140.67
+    },
+    {
+     "w": "a",
+     "s": 141.871,
+     "e": 141.911
+    },
+    {
+     "w": "few",
+     "s": 141.951,
+     "e": 142.111
+    },
+    {
+     "w": "centimeters",
+     "s": 142.171,
+     "e": 142.731
+    },
+    {
+     "w": "from",
+     "s": 142.751,
+     "e": 142.891
+    },
+    {
+     "w": "your",
+     "s": 142.911,
+     "e": 143.051
+    },
+    {
+     "w": "face.",
+     "s": 143.091,
+     "e": 143.391
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "start": 144.902,
+   "end": 148.583,
+   "text": "Your eye holds a faint afterimage for a moment.",
+   "desc": "The kitchen as a faint ghost image, fading.",
+   "elements": [
+    {
+     "kind": "kitchen",
+     "ghost": true,
+     "anim": "fade",
+     "time": 145.022,
+     "word": "Your"
+    },
+    {
+     "kind": "label",
+     "text": "AFTERIMAGE",
+     "c": "y",
+     "slot": "top",
+     "time": 146.182,
+     "word": "afterimage"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "zoom",
+     "vol": 0.5,
+     "time": 146.182,
+     "word": "afterimage"
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 145.052,
+     "e": 145.212
+    },
+    {
+     "w": "eye",
+     "s": 145.292,
+     "e": 145.392
+    },
+    {
+     "w": "holds",
+     "s": 145.432,
+     "e": 145.632
+    },
+    {
+     "w": "a",
+     "s": 145.692,
+     "e": 145.732
+    },
+    {
+     "w": "faint",
+     "s": 145.792,
+     "e": 146.012
+    },
+    {
+     "w": "afterimage",
+     "s": 146.212,
+     "e": 146.672
+    },
+    {
+     "w": "for",
+     "s": 146.712,
+     "e": 146.812
+    },
+    {
+     "w": "a",
+     "s": 146.852,
+     "e": 146.872
+    },
+    {
+     "w": "moment.",
+     "s": 146.912,
+     "e": 147.172
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "start": 148.583,
+   "end": 151.044,
+   "text": "Then the kitchen is gone.",
+   "desc": "The kitchen outline flickers out completely.",
+   "elements": [
+    {
+     "kind": "kitchen",
+     "flickerOut": "gone",
+     "time": 148.703,
+     "word": "Then"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "powerdown",
+     "time": 149.383,
+     "word": "gone."
+    }
+   ],
+   "words": [
+    {
+     "w": "Then",
+     "s": 148.733,
+     "e": 148.853
+    },
+    {
+     "w": "the",
+     "s": 148.873,
+     "e": 148.953
+    },
+    {
+     "w": "kitchen",
+     "s": 148.973,
+     "e": 149.253
+    },
+    {
+     "w": "is",
+     "s": 149.293,
+     "e": 149.373
+    },
+    {
+     "w": "gone.",
+     "s": 149.413,
+     "e": 149.613
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "start": 151.044,
+   "end": 152.484,
+   "text": "Not dim.",
+   "desc": "Darkness; a small sign 'NOT DIM'.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "NOT DIM",
+     "c": "y",
+     "slot": "center",
+     "size": 70,
+     "time": 151.164,
+     "word": "Not"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 151.164,
+     "word": "Not"
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 151.194,
+     "e": 151.334
+    },
+    {
+     "w": "dim.",
+     "s": 151.394,
+     "e": 151.614
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "start": 152.484,
+   "end": 154.325,
+   "text": "Gone.",
+   "desc": "Black; 'GONE' flickers and dies.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "GONE",
+     "c": "m",
+     "size": 110,
+     "flickerOut": true,
+     "time": 152.604,
+     "word": "Gone."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "powerdown",
+     "vol": 0.6,
+     "time": 152.604,
+     "word": "Gone."
+    }
+   ],
+   "words": [
+    {
+     "w": "Gone.",
+     "s": 152.634,
+     "e": 152.814
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "start": 154.325,
+   "end": 158.646,
+   "text": "Now, one ground rule, because this is a what-if and not a law of physics.",
+   "desc": "Sign: 'GROUND RULE', then 'WHAT IF' in magenta.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "GROUND RULE",
+     "c": "y",
+     "slot": "top",
+     "size": 90,
+     "time": 155.085,
+     "word": "ground"
+    },
+    {
+     "kind": "big",
+     "text": "WHAT IF",
+     "c": "m",
+     "size": 140,
+     "time": 156.745,
+     "word": "what-if"
+    },
+    {
+     "kind": "label",
+     "text": "NOT PHYSICS",
+     "c": "c",
+     "slot": "bottom",
+     "time": 157.686,
+     "word": "physics."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 155.085,
+     "word": "ground"
+    },
+    {
+     "file": "buzz",
+     "time": 156.745,
+     "word": "what-if"
+    },
+    {
+     "file": "pop",
+     "time": 157.686,
+     "word": "physics."
+    }
+   ],
+   "words": [
+    {
+     "w": "Now,",
+     "s": 154.475,
+     "e": 154.615
+    },
+    {
+     "w": "one",
+     "s": 154.935,
+     "e": 155.075
+    },
+    {
+     "w": "ground",
+     "s": 155.115,
+     "e": 155.335
+    },
+    {
+     "w": "rule,",
+     "s": 155.355,
+     "e": 155.555
+    },
+    {
+     "w": "because",
+     "s": 156.035,
+     "e": 156.295
+    },
+    {
+     "w": "this",
+     "s": 156.335,
+     "e": 156.495
+    },
+    {
+     "w": "is",
+     "s": 156.575,
+     "e": 156.655
+    },
+    {
+     "w": "a",
+     "s": 156.695,
+     "e": 156.755
+    },
+    {
+     "w": "what-if",
+     "s": 156.775,
+     "e": 157.075
+    },
+    {
+     "w": "and",
+     "s": 157.115,
+     "e": 157.216
+    },
+    {
+     "w": "not",
+     "s": 157.236,
+     "e": 157.336
+    },
+    {
+     "w": "a",
+     "s": 157.356,
+     "e": 157.376
+    },
+    {
+     "w": "law",
+     "s": 157.436,
+     "e": 157.596
+    },
+    {
+     "w": "of",
+     "s": 157.616,
+     "e": 157.676
+    },
+    {
+     "w": "physics.",
+     "s": 157.716,
+     "e": 158.056
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "start": 158.646,
+   "end": 163.257,
+   "text": "You can push frozen things, but they never move by themselves.",
+   "desc": "You push a frozen cube; it slides, then stays put.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "push",
+     "x": 620,
+     "time": 158.766,
+     "word": "You"
+    },
+    {
+     "kind": "block",
+     "mode": "push",
+     "time": 159.046,
+     "word": "push"
+    },
+    {
+     "kind": "label",
+     "text": "FROZEN",
+     "c": "c",
+     "slot": "tr",
+     "time": 159.266,
+     "word": "frozen"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 158.766,
+     "word": "You"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.6,
+     "time": 159.046,
+     "word": "push"
+    },
+    {
+     "file": "thump",
+     "vol": 0.5,
+     "time": 160.827,
+     "word": "never"
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 158.796,
+     "e": 158.896
+    },
+    {
+     "w": "can",
+     "s": 158.936,
+     "e": 159.036
+    },
+    {
+     "w": "push",
+     "s": 159.076,
+     "e": 159.256
+    },
+    {
+     "w": "frozen",
+     "s": 159.296,
+     "e": 159.656
+    },
+    {
+     "w": "things,",
+     "s": 159.696,
+     "e": 159.956
+    },
+    {
+     "w": "but",
+     "s": 160.597,
+     "e": 160.677
+    },
+    {
+     "w": "they",
+     "s": 160.697,
+     "e": 160.817
+    },
+    {
+     "w": "never",
+     "s": 160.857,
+     "e": 161.017
+    },
+    {
+     "w": "move",
+     "s": 161.057,
+     "e": 161.217
+    },
+    {
+     "w": "by",
+     "s": 161.237,
+     "e": 161.337
+    },
+    {
+     "w": "themselves.",
+     "s": 161.377,
+     "e": 161.837
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "start": 163.257,
+   "end": 164.878,
+   "text": "Push them, they move.",
+   "desc": "Push: the cube moves.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "push",
+     "x": 620,
+     "time": 163.377,
+     "word": "Push"
+    },
+    {
+     "kind": "block",
+     "mode": "push",
+     "time": 163.937,
+     "word": "move."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "vol": 0.6,
+     "time": 163.937,
+     "word": "move."
+    }
+   ],
+   "words": [
+    {
+     "w": "Push",
+     "s": 163.407,
+     "e": 163.607
+    },
+    {
+     "w": "them,",
+     "s": 163.627,
+     "e": 163.787
+    },
+    {
+     "w": "they",
+     "s": 163.807,
+     "e": 163.927
+    },
+    {
+     "w": "move.",
+     "s": 163.967,
+     "e": 164.147
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "start": 164.878,
+   "end": 166.979,
+   "text": "Let go, they stop dead.",
+   "desc": "You let go: the cube stops dead.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "x": 560,
+     "time": 164.998,
+     "word": "Let"
+    },
+    {
+     "kind": "block",
+     "mode": "stopdead",
+     "time": 165.718,
+     "word": "stop"
+    },
+    {
+     "kind": "label",
+     "text": "STOP DEAD",
+     "c": "m",
+     "slot": "top",
+     "time": 165.718,
+     "word": "stop"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "thump",
+     "vol": 0.6,
+     "time": 165.718,
+     "word": "stop"
+    }
+   ],
+   "words": [
+    {
+     "w": "Let",
+     "s": 165.028,
+     "e": 165.168
+    },
+    {
+     "w": "go,",
+     "s": 165.188,
+     "e": 165.368
+    },
+    {
+     "w": "they",
+     "s": 165.588,
+     "e": 165.728
+    },
+    {
+     "w": "stop",
+     "s": 165.748,
+     "e": 165.948
+    },
+    {
+     "w": "dead.",
+     "s": 165.988,
+     "e": 166.168
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "start": 166.979,
+   "end": 170.861,
+   "text": "Remember that rule, because it's about to cost you.",
+   "desc": "The rule sign glows, then a magenta price tag 'COST'.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "THE RULE",
+     "c": "y",
+     "slot": "top",
+     "time": 167.099,
+     "word": "Remember"
+    },
+    {
+     "kind": "icon",
+     "name": "tag",
+     "x": 960,
+     "y": 560,
+     "c": "m",
+     "anim": "swing",
+     "s": 1.6,
+     "time": 169.12,
+     "word": "cost"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 167.099,
+     "word": "Remember"
+    },
+    {
+     "file": "ding",
+     "time": 169.12,
+     "word": "cost"
+    }
+   ],
+   "words": [
+    {
+     "w": "Remember",
+     "s": 167.129,
+     "e": 167.409
+    },
+    {
+     "w": "that",
+     "s": 167.429,
+     "e": 167.569
+    },
+    {
+     "w": "rule,",
+     "s": 167.609,
+     "e": 167.809
+    },
+    {
+     "w": "because",
+     "s": 168.409,
+     "e": 168.61
+    },
+    {
+     "w": "it's",
+     "s": 168.65,
+     "e": 168.77
+    },
+    {
+     "w": "about",
+     "s": 168.81,
+     "e": 169.01
+    },
+    {
+     "w": "to",
+     "s": 169.03,
+     "e": 169.11
+    },
+    {
+     "w": "cost",
+     "s": 169.15,
+     "e": 169.41
+    },
+    {
+     "w": "you.",
+     "s": 169.45,
+     "e": 169.61
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "start": 170.861,
+   "end": 173.002,
+   "text": "Let's go second by second.",
+   "desc": "A neon stopwatch appears.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "00",
+     "time": 170.981,
+     "word": "Let's"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 171.421,
+     "word": "second"
+    },
+    {
+     "file": "tick",
+     "time": 171.921,
+     "word": "second."
+    }
+   ],
+   "words": [
+    {
+     "w": "Let's",
+     "s": 171.011,
+     "e": 171.191
+    },
+    {
+     "w": "go",
+     "s": 171.231,
+     "e": 171.351
+    },
+    {
+     "w": "second",
+     "s": 171.451,
+     "e": 171.731
+    },
+    {
+     "w": "by",
+     "s": 171.751,
+     "e": 171.871
+    },
+    {
+     "w": "second.",
+     "s": 171.951,
+     "e": 172.311
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "start": 173.002,
+   "end": 174.743,
+   "text": "Second zero.",
+   "desc": "Stopwatch shows a big '0'.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "0",
+     "time": 173.122,
+     "word": "Second"
+    },
+    {
+     "kind": "label",
+     "text": "SECOND ZERO",
+     "c": "y",
+     "slot": "top",
+     "time": 173.422,
+     "word": "zero."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 173.122,
+     "word": "Second"
+    },
+    {
+     "file": "buzz",
+     "time": 173.422,
+     "word": "zero."
+    }
+   ],
+   "words": [
+    {
+     "w": "Second",
+     "s": 173.152,
+     "e": 173.432
+    },
+    {
+     "w": "zero.",
+     "s": 173.452,
+     "e": 173.792
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "start": 174.743,
+   "end": 176.503,
+   "text": "Darkness.",
+   "desc": "Total darkness; one faint word.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "DARKNESS",
+     "c": "c",
+     "slot": "center",
+     "size": 60,
+     "time": 174.863,
+     "word": "Darkness."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "powerdown",
+     "vol": 0.5,
+     "time": 174.863,
+     "word": "Darkness."
+    }
+   ],
+   "words": [
+    {
+     "w": "Darkness.",
+     "s": 174.893,
+     "e": 175.373
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "start": 176.503,
+   "end": 180.105,
+   "text": "Not bedroom-at-night darkness, where your eyes slowly adjust.",
+   "desc": "A bedroom window with a dim moon; an eye's pupil slowly widens.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "window",
+     "x": 600,
+     "y": 480,
+     "c": "c",
+     "dim": true,
+     "time": 176.623,
+     "word": "Not"
+    },
+    {
+     "kind": "eye",
+     "x": 1350,
+     "s": 0.6,
+     "pupil": "widen",
+     "anim": "widen",
+     "time": 178.624,
+     "word": "eyes"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "vol": 0.5,
+     "time": 176.623,
+     "word": "Not"
+    },
+    {
+     "file": "pop",
+     "vol": 0.5,
+     "time": 179.165,
+     "word": "adjust."
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 176.653,
+     "e": 176.773
+    },
+    {
+     "w": "bedroom-at-night",
+     "s": 176.894,
+     "e": 177.534
+    },
+    {
+     "w": "darkness,",
+     "s": 177.574,
+     "e": 178.054
+    },
+    {
+     "w": "where",
+     "s": 178.334,
+     "e": 178.454
+    },
+    {
+     "w": "your",
+     "s": 178.474,
+     "e": 178.594
+    },
+    {
+     "w": "eyes",
+     "s": 178.654,
+     "e": 178.834
+    },
+    {
+     "w": "slowly",
+     "s": 178.874,
+     "e": 179.155
+    },
+    {
+     "w": "adjust.",
+     "s": 179.195,
+     "e": 179.635
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "start": 180.105,
+   "end": 181.986,
+   "text": "There's nothing to adjust to.",
+   "desc": "The pupil stays wide; a magenta cross over it.",
+   "elements": [
+    {
+     "kind": "eye",
+     "s": 0.8,
+     "pupil": "wide",
+     "time": 180.225,
+     "word": "There's"
+    },
+    {
+     "kind": "cross",
+     "s": 0.8,
+     "time": 180.445,
+     "word": "nothing"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 180.445,
+     "word": "nothing"
+    }
+   ],
+   "words": [
+    {
+     "w": "There's",
+     "s": 180.255,
+     "e": 180.435
+    },
+    {
+     "w": "nothing",
+     "s": 180.475,
+     "e": 180.675
+    },
+    {
+     "w": "to",
+     "s": 180.695,
+     "e": 180.775
+    },
+    {
+     "w": "adjust",
+     "s": 180.815,
+     "e": 181.116
+    },
+    {
+     "w": "to.",
+     "s": 181.156,
+     "e": 181.336
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "start": 181.986,
+   "end": 185.068,
+   "text": "Zero light, everywhere, all at once.",
+   "desc": "Black: '0 LIGHT' then 'EVERYWHERE'.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "0 LIGHT",
+     "c": "y",
+     "slot": "center",
+     "size": 110,
+     "time": 182.106,
+     "word": "Zero"
+    },
+    {
+     "kind": "label",
+     "text": "EVERYWHERE",
+     "c": "c",
+     "slot": "bottom",
+     "size": 60,
+     "time": 182.846,
+     "word": "everywhere,"
+    },
+    {
+     "kind": "label",
+     "text": "ALL AT ONCE",
+     "c": "m",
+     "slot": "top",
+     "size": 60,
+     "time": 183.367,
+     "word": "all"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 182.106,
+     "word": "Zero"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 182.846,
+     "word": "everywhere,"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 183.367,
+     "word": "all"
+    }
+   ],
+   "words": [
+    {
+     "w": "Zero",
+     "s": 182.136,
+     "e": 182.416
+    },
+    {
+     "w": "light,",
+     "s": 182.456,
+     "e": 182.656
+    },
+    {
+     "w": "everywhere,",
+     "s": 182.876,
+     "e": 183.257
+    },
+    {
+     "w": "all",
+     "s": 183.397,
+     "e": 183.517
+    },
+    {
+     "w": "at",
+     "s": 183.537,
+     "e": 183.597
+    },
+    {
+     "w": "once.",
+     "s": 183.697,
+     "e": 183.877
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "start": 185.068,
+   "end": 186.968,
+   "text": "Second one.",
+   "desc": "Stopwatch '1'.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "1",
+     "time": 185.188,
+     "word": "Second"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 185.188,
+     "word": "Second"
+    },
+    {
+     "file": "tick",
+     "time": 185.528,
+     "word": "one."
+    }
+   ],
+   "words": [
+    {
+     "w": "Second",
+     "s": 185.218,
+     "e": 185.498
+    },
+    {
+     "w": "one.",
+     "s": 185.558,
+     "e": 185.658
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "start": 186.968,
+   "end": 188.889,
+   "text": "Silence.",
+   "desc": "Black with a crossed-out speaker. (Deliberately no sound.)",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "speaker",
+     "x": 960,
+     "y": 540,
+     "c": "c",
+     "cross": true,
+     "time": 187.088,
+     "word": "Silence."
+    }
+   ],
+   "sfx": [],
+   "words": [
+    {
+     "w": "Silence.",
+     "s": 187.118,
+     "e": 187.519
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "start": 188.889,
+   "end": 191.385,
+   "text": "Then a soft thumping.",
+   "desc": "A heart outline starts to pulse.",
+   "elements": [
+    {
+     "kind": "heart",
+     "time": 189.009,
+     "word": "Then"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "thump",
+     "time": 189.83,
+     "word": "thumping."
+    }
+   ],
+   "words": [
+    {
+     "w": "Then",
+     "s": 189.039,
+     "e": 189.159
+    },
+    {
+     "w": "a",
+     "s": 189.199,
+     "e": 189.239
+    },
+    {
+     "w": "soft",
+     "s": 189.28,
+     "e": 189.5
+    },
+    {
+     "w": "thumping.",
+     "s": 189.86,
+     "e": 190.24
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "start": 191.385,
+   "end": 195.387,
+   "text": "That's your own heart, heard through the bones of your skull.",
+   "desc": "Head outline with the pulsing heart inside the skull; waves ripple through it.",
+   "elements": [
+    {
+     "kind": "head",
+     "x": 960,
+     "s": 1.2,
+     "time": 191.505,
+     "word": "That's"
+    },
+    {
+     "kind": "heart",
+     "x": 930,
+     "y": 520,
+     "s": 0.42,
+     "time": 192.025,
+     "word": "heart,"
+    },
+    {
+     "kind": "label",
+     "text": "YOUR HEART",
+     "c": "m",
+     "slot": "bl",
+     "time": 192.025,
+     "word": "heart,"
+    },
+    {
+     "kind": "label",
+     "text": "SKULL",
+     "c": "c",
+     "slot": "br",
+     "time": 194.247,
+     "word": "skull."
+    }
+   ],
+   "sfx": [],
+   "words": [
+    {
+     "w": "That's",
+     "s": 191.535,
+     "e": 191.715
+    },
+    {
+     "w": "your",
+     "s": 191.735,
+     "e": 191.855
+    },
+    {
+     "w": "own",
+     "s": 191.895,
+     "e": 192.015
+    },
+    {
+     "w": "heart,",
+     "s": 192.055,
+     "e": 192.315
+    },
+    {
+     "w": "heard",
+     "s": 193.236,
+     "e": 193.396
+    },
+    {
+     "w": "through",
+     "s": 193.436,
+     "e": 193.616
+    },
+    {
+     "w": "the",
+     "s": 193.636,
+     "e": 193.696
+    },
+    {
+     "w": "bones",
+     "s": 193.736,
+     "e": 193.976
+    },
+    {
+     "w": "of",
+     "s": 194.017,
+     "e": 194.057
+    },
+    {
+     "w": "your",
+     "s": 194.097,
+     "e": 194.237
+    },
+    {
+     "w": "skull.",
+     "s": 194.277,
+     "e": 194.537
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "start": 195.387,
+   "end": 199.11,
+   "text": "Right now, it's the only clock in the universe still running.",
+   "desc": "The heart in the middle, beating; grey stopped clocks all around it.",
+   "elements": [
+    {
+     "kind": "heart",
+     "time": 195.507,
+     "word": "Right"
+    },
+    {
+     "kind": "clockgrid",
+     "dim": true,
+     "time": 196.388,
+     "word": "clock"
+    },
+    {
+     "kind": "label",
+     "text": "ONLY CLOCK",
+     "c": "m",
+     "slot": "top",
+     "time": 196.188,
+     "word": "only"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 196.188,
+     "word": "only"
+    }
+   ],
+   "words": [
+    {
+     "w": "Right",
+     "s": 195.537,
+     "e": 195.698
+    },
+    {
+     "w": "now,",
+     "s": 195.738,
+     "e": 195.878
+    },
+    {
+     "w": "it's",
+     "s": 195.958,
+     "e": 196.058
+    },
+    {
+     "w": "the",
+     "s": 196.098,
+     "e": 196.158
+    },
+    {
+     "w": "only",
+     "s": 196.218,
+     "e": 196.358
+    },
+    {
+     "w": "clock",
+     "s": 196.418,
+     "e": 196.618
+    },
+    {
+     "w": "in",
+     "s": 196.658,
+     "e": 196.698
+    },
+    {
+     "w": "the",
+     "s": 196.718,
+     "e": 196.778
+    },
+    {
+     "w": "universe",
+     "s": 196.838,
+     "e": 197.198
+    },
+    {
+     "w": "still",
+     "s": 197.238,
+     "e": 197.439
+    },
+    {
+     "w": "running.",
+     "s": 197.479,
+     "e": 197.699
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "start": 199.11,
+   "end": 200.591,
+   "text": "Second three.",
+   "desc": "Stopwatch '3'.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "3",
+     "time": 199.23,
+     "word": "Second"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 199.23,
+     "word": "Second"
+    },
+    {
+     "file": "tick",
+     "time": 199.57,
+     "word": "three."
+    }
+   ],
+   "words": [
+    {
+     "w": "Second",
+     "s": 199.26,
+     "e": 199.54
+    },
+    {
+     "w": "three.",
+     "s": 199.6,
+     "e": 199.86
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "start": 200.591,
+   "end": 204.213,
+   "text": "You go to take a breath, and nothing comes in.",
+   "desc": "You with your lungs drawn on your chest; you try to inhale but nothing flows in.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "time": 200.711,
+     "word": "You"
+    },
+    {
+     "kind": "lungs",
+     "x": 960,
+     "y": 575,
+     "s": 0.33,
+     "mode": "tryinhale",
+     "time": 201.431,
+     "word": "breath,"
+    },
+    {
+     "kind": "label",
+     "text": "NO AIR",
+     "c": "m",
+     "slot": "top",
+     "time": 202.412,
+     "word": "nothing"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 200.711,
+     "word": "You"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.4,
+     "time": 201.431,
+     "word": "breath,"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 202.412,
+     "word": "nothing"
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 200.741,
+     "e": 200.861
+    },
+    {
+     "w": "go",
+     "s": 200.901,
+     "e": 201.021
+    },
+    {
+     "w": "to",
+     "s": 201.061,
+     "e": 201.141
+    },
+    {
+     "w": "take",
+     "s": 201.181,
+     "e": 201.361
+    },
+    {
+     "w": "a",
+     "s": 201.381,
+     "e": 201.421
+    },
+    {
+     "w": "breath,",
+     "s": 201.461,
+     "e": 201.741
+    },
+    {
+     "w": "and",
+     "s": 202.261,
+     "e": 202.362
+    },
+    {
+     "w": "nothing",
+     "s": 202.442,
+     "e": 202.702
+    },
+    {
+     "w": "comes",
+     "s": 202.742,
+     "e": 202.962
+    },
+    {
+     "w": "in.",
+     "s": 203.062,
+     "e": 203.162
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "start": 204.213,
+   "end": 205.493,
+   "text": "Here's why.",
+   "desc": "A yellow 'WHY?' sign.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "WHY?",
+     "c": "y",
+     "time": 204.333,
+     "word": "Here's"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 204.333,
+     "word": "Here's"
+    }
+   ],
+   "words": [
+    {
+     "w": "Here's",
+     "s": 204.363,
+     "e": 204.583
+    },
+    {
+     "w": "why.",
+     "s": 204.643,
+     "e": 204.863
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "start": 205.493,
+   "end": 208.355,
+   "text": "Breathing in doesn't actually pull air into you.",
+   "desc": "Lungs with 'pull' arrows pointing in, then crossed out.",
+   "elements": [
+    {
+     "kind": "lungs",
+     "mode": "still",
+     "time": 205.613,
+     "word": "Breathing"
+    },
+    {
+     "kind": "arrows",
+     "dir": "in",
+     "time": 206.934,
+     "word": "pull"
+    },
+    {
+     "kind": "cross",
+     "s": 0.7,
+     "time": 206.934,
+     "word": "pull"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 205.613,
+     "word": "Breathing"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 206.934,
+     "word": "pull"
+    }
+   ],
+   "words": [
+    {
+     "w": "Breathing",
+     "s": 205.643,
+     "e": 205.944
+    },
+    {
+     "w": "in",
+     "s": 206.004,
+     "e": 206.144
+    },
+    {
+     "w": "doesn't",
+     "s": 206.264,
+     "e": 206.524
+    },
+    {
+     "w": "actually",
+     "s": 206.604,
+     "e": 206.904
+    },
+    {
+     "w": "pull",
+     "s": 206.964,
+     "e": 207.164
+    },
+    {
+     "w": "air",
+     "s": 207.264,
+     "e": 207.385
+    },
+    {
+     "w": "into",
+     "s": 207.425,
+     "e": 207.645
+    },
+    {
+     "w": "you.",
+     "s": 207.685,
+     "e": 207.825
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "start": 208.355,
+   "end": 217.601,
+   "text": "Your lungs just make room, and the air outside rushes in on its own, because air molecules are always flying around at about five hundred meters a second.",
+   "desc": "Lungs expand; molecules outside zoom in on their own; speed readout '500 M/S'.",
+   "elements": [
+    {
+     "kind": "lungs",
+     "mode": "expand",
+     "time": 208.475,
+     "word": "Your"
+    },
+    {
+     "kind": "molecules",
+     "mode": "rush",
+     "time": 210.937,
+     "word": "rushes"
+    },
+    {
+     "kind": "label",
+     "text": "MAKE ROOM",
+     "c": "c",
+     "slot": "bottom",
+     "time": 209.376,
+     "word": "room,"
+    },
+    {
+     "kind": "label",
+     "text": "500 M/S",
+     "c": "y",
+     "slot": "top",
+     "time": 215.599,
+     "word": "five"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 209.376,
+     "word": "room,"
+    },
+    {
+     "file": "whoosh",
+     "time": 210.937,
+     "word": "rushes"
+    },
+    {
+     "file": "pop",
+     "time": 213.258,
+     "word": "molecules"
+    },
+    {
+     "file": "ding",
+     "time": 215.599,
+     "word": "five"
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 208.505,
+     "e": 208.625
+    },
+    {
+     "w": "lungs",
+     "s": 208.665,
+     "e": 208.925
+    },
+    {
+     "w": "just",
+     "s": 208.985,
+     "e": 209.126
+    },
+    {
+     "w": "make",
+     "s": 209.166,
+     "e": 209.326
+    },
+    {
+     "w": "room,",
+     "s": 209.406,
+     "e": 209.626
+    },
+    {
+     "w": "and",
+     "s": 209.866,
+     "e": 209.946
+    },
+    {
+     "w": "the",
+     "s": 209.966,
+     "e": 210.046
+    },
+    {
+     "w": "air",
+     "s": 210.146,
+     "e": 210.246
+    },
+    {
+     "w": "outside",
+     "s": 210.326,
+     "e": 210.767
+    },
+    {
+     "w": "rushes",
+     "s": 210.967,
+     "e": 211.287
+    },
+    {
+     "w": "in",
+     "s": 211.367,
+     "e": 211.467
+    },
+    {
+     "w": "on",
+     "s": 211.727,
+     "e": 211.787
+    },
+    {
+     "w": "its",
+     "s": 211.827,
+     "e": 211.927
+    },
+    {
+     "w": "own,",
+     "s": 212.047,
+     "e": 212.147
+    },
+    {
+     "w": "because",
+     "s": 212.768,
+     "e": 212.988
+    },
+    {
+     "w": "air",
+     "s": 213.108,
+     "e": 213.228
+    },
+    {
+     "w": "molecules",
+     "s": 213.288,
+     "e": 213.728
+    },
+    {
+     "w": "are",
+     "s": 213.788,
+     "e": 213.888
+    },
+    {
+     "w": "always",
+     "s": 213.948,
+     "e": 214.209
+    },
+    {
+     "w": "flying",
+     "s": 214.289,
+     "e": 214.529
+    },
+    {
+     "w": "around",
+     "s": 214.569,
+     "e": 214.869
+    },
+    {
+     "w": "at",
+     "s": 215.129,
+     "e": 215.189
+    },
+    {
+     "w": "about",
+     "s": 215.229,
+     "e": 215.449
+    },
+    {
+     "w": "five",
+     "s": 215.629,
+     "e": 215.856
+    },
+    {
+     "w": "hundred",
+     "s": 215.856,
+     "e": 216.083
+    },
+    {
+     "w": "meters",
+     "s": 216.083,
+     "e": 216.31
+    },
+    {
+     "w": "a",
+     "s": 216.37,
+     "e": 216.41
+    },
+    {
+     "w": "second.",
+     "s": 216.45,
+     "e": 216.79
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "start": 217.601,
+   "end": 219.842,
+   "text": "That's faster than a passenger jet.",
+   "desc": "A jet flies across slowly while a molecule zips past it.",
+   "elements": [
+    {
+     "kind": "jet",
+     "time": 217.721,
+     "word": "That's"
+    },
+    {
+     "kind": "label",
+     "text": "FASTER",
+     "c": "m",
+     "slot": "top",
+     "time": 217.981,
+     "word": "faster"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 217.981,
+     "word": "faster"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.5,
+     "time": 219.001,
+     "word": "jet."
+    }
+   ],
+   "words": [
+    {
+     "w": "That's",
+     "s": 217.751,
+     "e": 217.971
+    },
+    {
+     "w": "faster",
+     "s": 218.011,
+     "e": 218.331
+    },
+    {
+     "w": "than",
+     "s": 218.351,
+     "e": 218.471
+    },
+    {
+     "w": "a",
+     "s": 218.511,
+     "e": 218.551
+    },
+    {
+     "w": "passenger",
+     "s": 218.591,
+     "e": 218.991
+    },
+    {
+     "w": "jet.",
+     "s": 219.031,
+     "e": 219.252
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "start": 219.842,
+   "end": 222.443,
+   "text": "Frozen molecules don't rush anywhere.",
+   "desc": "Molecules outside the lungs hang frozen.",
+   "elements": [
+    {
+     "kind": "lungs",
+     "mode": "still",
+     "time": 219.962,
+     "word": "Frozen"
+    },
+    {
+     "kind": "molecules",
+     "mode": "frozen",
+     "time": 219.962,
+     "word": "Frozen"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 219.962,
+     "word": "Frozen"
+    }
+   ],
+   "words": [
+    {
+     "w": "Frozen",
+     "s": 219.992,
+     "e": 220.272
+    },
+    {
+     "w": "molecules",
+     "s": 220.292,
+     "e": 220.672
+    },
+    {
+     "w": "don't",
+     "s": 220.692,
+     "e": 220.852
+    },
+    {
+     "w": "rush",
+     "s": 220.912,
+     "e": 221.092
+    },
+    {
+     "w": "anywhere.",
+     "s": 221.372,
+     "e": 221.732
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "start": 222.443,
+   "end": 226.344,
+   "text": "Your lungs make room, and the room stays empty.",
+   "desc": "Lungs expand, but stay empty inside; 'EMPTY' sign.",
+   "elements": [
+    {
+     "kind": "lungs",
+     "mode": "expand",
+     "time": 222.563,
+     "word": "Your"
+    },
+    {
+     "kind": "label",
+     "text": "EMPTY",
+     "c": "m",
+     "slot": "top",
+     "time": 224.823,
+     "word": "empty."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 223.203,
+     "word": "room,"
+    },
+    {
+     "file": "buzz",
+     "time": 224.823,
+     "word": "empty."
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 222.593,
+     "e": 222.733
+    },
+    {
+     "w": "lungs",
+     "s": 222.753,
+     "e": 222.953
+    },
+    {
+     "w": "make",
+     "s": 223.013,
+     "e": 223.173
+    },
+    {
+     "w": "room,",
+     "s": 223.233,
+     "e": 223.433
+    },
+    {
+     "w": "and",
+     "s": 224.113,
+     "e": 224.193
+    },
+    {
+     "w": "the",
+     "s": 224.213,
+     "e": 224.273
+    },
+    {
+     "w": "room",
+     "s": 224.313,
+     "e": 224.493
+    },
+    {
+     "w": "stays",
+     "s": 224.533,
+     "e": 224.793
+    },
+    {
+     "w": "empty.",
+     "s": 224.853,
+     "e": 225.173
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "start": 226.344,
+   "end": 228.064,
+   "text": "Second five.",
+   "desc": "Stopwatch '5'.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "5",
+     "time": 226.464,
+     "word": "Second"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 226.464,
+     "word": "Second"
+    },
+    {
+     "file": "tick",
+     "time": 226.784,
+     "word": "five."
+    }
+   ],
+   "words": [
+    {
+     "w": "Second",
+     "s": 226.494,
+     "e": 226.754
+    },
+    {
+     "w": "five.",
+     "s": 226.814,
+     "e": 227.134
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "start": 228.064,
+   "end": 229.944,
+   "text": "Something stranger.",
+   "desc": "You with a question mark above your head.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "shrug",
+     "time": 228.184,
+     "word": "Something"
+    },
+    {
+     "kind": "icon",
+     "name": "qmark",
+     "x": 960,
+     "y": 230,
+     "c": "y",
+     "s": 0.6,
+     "time": 228.544,
+     "word": "stranger."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "boing",
+     "time": 228.544,
+     "word": "stranger."
+    }
+   ],
+   "words": [
+    {
+     "w": "Something",
+     "s": 228.214,
+     "e": 228.534
+    },
+    {
+     "w": "stranger.",
+     "s": 228.574,
+     "e": 229.054
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "start": 229.944,
+   "end": 232.185,
+   "text": "Your skin starts to tingle.",
+   "desc": "Close-up of your arm; tiny sparks tingle along it.",
+   "elements": [
+    {
+     "kind": "arm",
+     "time": 230.064,
+     "word": "Your"
+    },
+    {
+     "kind": "sparks",
+     "time": 231.065,
+     "word": "tingle."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "vol": 0.5,
+     "time": 231.065,
+     "word": "tingle."
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 230.094,
+     "e": 230.235
+    },
+    {
+     "w": "skin",
+     "s": 230.275,
+     "e": 230.555
+    },
+    {
+     "w": "starts",
+     "s": 230.615,
+     "e": 230.895
+    },
+    {
+     "w": "to",
+     "s": 230.955,
+     "e": 231.055
+    },
+    {
+     "w": "tingle.",
+     "s": 231.095,
+     "e": 231.435
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "start": 232.185,
+   "end": 234.446,
+   "text": "Your ears feel odd.",
+   "desc": "An ear with wobbly lines.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "ear",
+     "x": 960,
+     "y": 540,
+     "c": "c",
+     "anim": "wobble",
+     "time": 232.305,
+     "word": "Your"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "boing",
+     "vol": 0.5,
+     "time": 232.545,
+     "word": "ears"
+    },
+    {
+     "file": "pop",
+     "time": 233.245,
+     "word": "odd."
+    }
+   ],
+   "words": [
+    {
+     "w": "Your",
+     "s": 232.335,
+     "e": 232.475
+    },
+    {
+     "w": "ears",
+     "s": 232.575,
+     "e": 232.775
+    },
+    {
+     "w": "feel",
+     "s": 232.875,
+     "e": 233.115
+    },
+    {
+     "w": "odd.",
+     "s": 233.275,
+     "e": 233.435
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "start": 234.446,
+   "end": 240.887,
+   "text": "Normally, the air presses on every square centimeter of your body with the weight of about one kilogram.",
+   "desc": "A square centimeter of skin with a 1 kg weight pressing on it.",
+   "elements": [
+    {
+     "kind": "square",
+     "time": 234.566,
+     "word": "Normally,"
+    },
+    {
+     "kind": "icon",
+     "name": "weight",
+     "x": 960,
+     "y": 380,
+     "c": "y",
+     "anim": "press",
+     "time": 237.286,
+     "word": "body"
+    },
+    {
+     "kind": "label",
+     "text": "1 KG",
+     "c": "y",
+     "slot": "top",
+     "time": 239.247,
+     "word": "kilogram."
+    },
+    {
+     "kind": "label",
+     "text": "PER CM\u00b2",
+     "c": "c",
+     "slot": "bl",
+     "time": 236.226,
+     "word": "square"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 236.226,
+     "word": "square"
+    },
+    {
+     "file": "thump",
+     "vol": 0.6,
+     "time": 239.247,
+     "word": "kilogram."
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 234.566,
+     "word": "Normally,"
+    }
+   ],
+   "words": [
+    {
+     "w": "Normally,",
+     "s": 234.596,
+     "e": 234.916
+    },
+    {
+     "w": "the",
+     "s": 235.016,
+     "e": 235.116
+    },
+    {
+     "w": "air",
+     "s": 235.216,
+     "e": 235.336
+    },
+    {
+     "w": "presses",
+     "s": 235.396,
+     "e": 235.756
+    },
+    {
+     "w": "on",
+     "s": 235.836,
+     "e": 235.916
+    },
+    {
+     "w": "every",
+     "s": 236.016,
+     "e": 236.196
+    },
+    {
+     "w": "square",
+     "s": 236.256,
+     "e": 236.476
+    },
+    {
+     "w": "centimeter",
+     "s": 236.536,
+     "e": 237.036
+    },
+    {
+     "w": "of",
+     "s": 237.076,
+     "e": 237.116
+    },
+    {
+     "w": "your",
+     "s": 237.156,
+     "e": 237.276
+    },
+    {
+     "w": "body",
+     "s": 237.316,
+     "e": 237.576
+    },
+    {
+     "w": "with",
+     "s": 238.116,
+     "e": 238.236
+    },
+    {
+     "w": "the",
+     "s": 238.296,
+     "e": 238.336
+    },
+    {
+     "w": "weight",
+     "s": 238.356,
+     "e": 238.577
+    },
+    {
+     "w": "of",
+     "s": 238.657,
+     "e": 238.697
+    },
+    {
+     "w": "about",
+     "s": 238.757,
+     "e": 238.977
+    },
+    {
+     "w": "one",
+     "s": 239.097,
+     "e": 239.217
+    },
+    {
+     "w": "kilogram.",
+     "s": 239.277,
+     "e": 239.737
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "start": 240.887,
+   "end": 246.209,
+   "text": "That push comes from countless molecules smashing into you every instant.",
+   "desc": "Countless molecules bombard a skin surface from all sides.",
+   "elements": [
+    {
+     "kind": "molecules",
+     "mode": "bombard",
+     "time": 241.007,
+     "word": "That"
+    },
+    {
+     "kind": "label",
+     "text": "COUNTLESS",
+     "c": "y",
+     "slot": "top",
+     "time": 241.988,
+     "word": "countless"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "vol": 0.4,
+     "time": 242.408,
+     "word": "molecules"
+    },
+    {
+     "file": "tick",
+     "vol": 0.4,
+     "time": 243.128,
+     "word": "smashing"
+    },
+    {
+     "file": "tick",
+     "vol": 0.4,
+     "time": 244.709,
+     "word": "instant."
+    },
+    {
+     "file": "pop",
+     "time": 241.988,
+     "word": "countless"
+    }
+   ],
+   "words": [
+    {
+     "w": "That",
+     "s": 241.037,
+     "e": 241.177
+    },
+    {
+     "w": "push",
+     "s": 241.257,
+     "e": 241.517
+    },
+    {
+     "w": "comes",
+     "s": 241.577,
+     "e": 241.757
+    },
+    {
+     "w": "from",
+     "s": 241.797,
+     "e": 241.938
+    },
+    {
+     "w": "countless",
+     "s": 242.018,
+     "e": 242.398
+    },
+    {
+     "w": "molecules",
+     "s": 242.438,
+     "e": 242.918
+    },
+    {
+     "w": "smashing",
+     "s": 243.158,
+     "e": 243.518
+    },
+    {
+     "w": "into",
+     "s": 243.558,
+     "e": 243.758
+    },
+    {
+     "w": "you",
+     "s": 243.798,
+     "e": 243.938
+    },
+    {
+     "w": "every",
+     "s": 244.498,
+     "e": 244.679
+    },
+    {
+     "w": "instant.",
+     "s": 244.739,
+     "e": 245.139
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "start": 246.209,
+   "end": 249.05,
+   "text": "Frozen molecules don't smash into anything.",
+   "desc": "The same molecules, frozen in place; nothing hits.",
+   "elements": [
+    {
+     "kind": "molecules",
+     "mode": "bombardfrozen",
+     "time": 246.329,
+     "word": "Frozen"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 246.329,
+     "word": "Frozen"
+    }
+   ],
+   "words": [
+    {
+     "w": "Frozen",
+     "s": 246.359,
+     "e": 246.659
+    },
+    {
+     "w": "molecules",
+     "s": 246.679,
+     "e": 247.059
+    },
+    {
+     "w": "don't",
+     "s": 247.079,
+     "e": 247.239
+    },
+    {
+     "w": "smash",
+     "s": 247.279,
+     "e": 247.52
+    },
+    {
+     "w": "into",
+     "s": 247.56,
+     "e": 247.72
+    },
+    {
+     "w": "anything.",
+     "s": 247.8,
+     "e": 248.14
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "start": 249.05,
+   "end": 254.252,
+   "text": "So as far as your body can tell, you just stepped into outer space.",
+   "desc": "You float among stars, as if in space.",
+   "elements": [
+    {
+     "kind": "stars",
+     "time": 249.17,
+     "word": "So"
+    },
+    {
+     "kind": "stick",
+     "pose": "float",
+     "anim": "float",
+     "time": 249.79,
+     "word": "body"
+    },
+    {
+     "kind": "label",
+     "text": "OUTER SPACE",
+     "c": "y",
+     "slot": "top",
+     "time": 252.752,
+     "word": "space."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 252.752,
+     "word": "space."
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.5,
+     "time": 251.811,
+     "word": "stepped"
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "s": 249.2,
+     "e": 249.3
+    },
+    {
+     "w": "as",
+     "s": 249.32,
+     "e": 249.38
+    },
+    {
+     "w": "far",
+     "s": 249.4,
+     "e": 249.56
+    },
+    {
+     "w": "as",
+     "s": 249.6,
+     "e": 249.64
+    },
+    {
+     "w": "your",
+     "s": 249.68,
+     "e": 249.8
+    },
+    {
+     "w": "body",
+     "s": 249.82,
+     "e": 250.021
+    },
+    {
+     "w": "can",
+     "s": 250.061,
+     "e": 250.181
+    },
+    {
+     "w": "tell,",
+     "s": 250.241,
+     "e": 250.481
+    },
+    {
+     "w": "you",
+     "s": 251.441,
+     "e": 251.581
+    },
+    {
+     "w": "just",
+     "s": 251.601,
+     "e": 251.761
+    },
+    {
+     "w": "stepped",
+     "s": 251.841,
+     "e": 252.241
+    },
+    {
+     "w": "into",
+     "s": 252.281,
+     "e": 252.461
+    },
+    {
+     "w": "outer",
+     "s": 252.541,
+     "e": 252.742
+    },
+    {
+     "w": "space.",
+     "s": 252.782,
+     "e": 253.122
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "start": 254.252,
+   "end": 256.293,
+   "text": "Without a spacesuit.",
+   "desc": "A space helmet, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "helmet",
+     "x": 960,
+     "y": 520,
+     "c": "c",
+     "time": 254.372,
+     "word": "Without"
+    },
+    {
+     "kind": "cross",
+     "time": 254.792,
+     "word": "spacesuit."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "vol": 0.6,
+     "time": 254.792,
+     "word": "spacesuit."
+    }
+   ],
+   "words": [
+    {
+     "w": "Without",
+     "s": 254.402,
+     "e": 254.702
+    },
+    {
+     "w": "a",
+     "s": 254.742,
+     "e": 254.762
+    },
+    {
+     "w": "spacesuit.",
+     "s": 254.822,
+     "e": 255.322
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "start": 256.293,
+   "end": 259.854,
+   "text": "And this next part has happened to a real person.",
+   "desc": "A 'REAL STORY' sign.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "REAL STORY",
+     "c": "y",
+     "size": 130,
+     "anim": "pulse",
+     "time": 257.773,
+     "word": "real"
+    },
+    {
+     "kind": "icon",
+     "name": "star",
+     "x": 1550,
+     "y": 300,
+     "c": "m",
+     "s": 0.4,
+     "time": 258.013,
+     "word": "person."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 257.773,
+     "word": "real"
+    },
+    {
+     "file": "pop",
+     "time": 258.013,
+     "word": "person."
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 256.443,
+     "e": 256.523
+    },
+    {
+     "w": "this",
+     "s": 256.563,
+     "e": 256.703
+    },
+    {
+     "w": "next",
+     "s": 256.763,
+     "e": 256.943
+    },
+    {
+     "w": "part",
+     "s": 256.983,
+     "e": 257.143
+    },
+    {
+     "w": "has",
+     "s": 257.183,
+     "e": 257.283
+    },
+    {
+     "w": "happened",
+     "s": 257.323,
+     "e": 257.563
+    },
+    {
+     "w": "to",
+     "s": 257.583,
+     "e": 257.683
+    },
+    {
+     "w": "a",
+     "s": 257.723,
+     "e": 257.743
+    },
+    {
+     "w": "real",
+     "s": 257.803,
+     "e": 257.983
+    },
+    {
+     "w": "person.",
+     "s": 258.043,
+     "e": 259.904
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "start": 259.854,
+   "end": 268.777,
+   "text": "In 1966, a NASA test subject named Jim LeBlanc was inside a vacuum chamber when a hose on his spacesuit came loose.",
+   "desc": "'1966'; a vacuum chamber with a suited test subject; his hose pops loose with sparks.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "1966",
+     "c": "y",
+     "slot": "tl",
+     "size": 90,
+     "time": 260.354,
+     "word": "1966,"
+    },
+    {
+     "kind": "label",
+     "text": "NASA",
+     "c": "c",
+     "slot": "tr",
+     "time": 261.095,
+     "word": "NASA"
+    },
+    {
+     "kind": "icon",
+     "name": "helmet",
+     "x": 1500,
+     "y": 560,
+     "c": "c",
+     "s": 0.6,
+     "time": 261.675,
+     "word": "subject"
+    },
+    {
+     "kind": "chamber",
+     "time": 263.896,
+     "word": "inside"
+    },
+    {
+     "kind": "label",
+     "text": "JIM LEBLANC",
+     "c": "c",
+     "slot": "bl",
+     "time": 262.535,
+     "word": "LeBlanc"
+    },
+    {
+     "kind": "hose",
+     "looseAt": "loose",
+     "time": 265.876,
+     "word": "hose"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 260.354,
+     "word": "1966,"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 261.095,
+     "word": "NASA"
+    },
+    {
+     "file": "pop",
+     "time": 263.896,
+     "word": "inside"
+    },
+    {
+     "file": "pop",
+     "time": 262.535,
+     "word": "LeBlanc"
+    },
+    {
+     "file": "pop",
+     "vol": 0.4,
+     "time": 265.876,
+     "word": "hose"
+    },
+    {
+     "file": "hiss",
+     "vol": 0.6,
+     "time": 267.117,
+     "word": "loose."
+    }
+   ],
+   "words": [
+    {
+     "w": "In",
+     "s": 260.004,
+     "e": 260.284
+    },
+    {
+     "w": "1966,",
+     "s": 260.384,
+     "e": 260.985
+    },
+    {
+     "w": "a",
+     "s": 261.025,
+     "e": 261.065
+    },
+    {
+     "w": "NASA",
+     "s": 261.125,
+     "e": 261.405
+    },
+    {
+     "w": "test",
+     "s": 261.445,
+     "e": 261.685
+    },
+    {
+     "w": "subject",
+     "s": 261.705,
+     "e": 262.085
+    },
+    {
+     "w": "named",
+     "s": 262.125,
+     "e": 262.325
+    },
+    {
+     "w": "Jim",
+     "s": 262.365,
+     "e": 262.525
+    },
+    {
+     "w": "LeBlanc",
+     "s": 262.565,
+     "e": 263.005
+    },
+    {
+     "w": "was",
+     "s": 263.766,
+     "e": 263.886
+    },
+    {
+     "w": "inside",
+     "s": 263.926,
+     "e": 264.246
+    },
+    {
+     "w": "a",
+     "s": 264.286,
+     "e": 264.326
+    },
+    {
+     "w": "vacuum",
+     "s": 264.386,
+     "e": 264.746
+    },
+    {
+     "w": "chamber",
+     "s": 264.766,
+     "e": 265.126
+    },
+    {
+     "w": "when",
+     "s": 265.666,
+     "e": 265.786
+    },
+    {
+     "w": "a",
+     "s": 265.826,
+     "e": 265.866
+    },
+    {
+     "w": "hose",
+     "s": 265.906,
+     "e": 266.146
+    },
+    {
+     "w": "on",
+     "s": 266.186,
+     "e": 266.247
+    },
+    {
+     "w": "his",
+     "s": 266.267,
+     "e": 266.367
+    },
+    {
+     "w": "spacesuit",
+     "s": 266.407,
+     "e": 266.867
+    },
+    {
+     "w": "came",
+     "s": 266.907,
+     "e": 267.107
+    },
+    {
+     "w": "loose.",
+     "s": 267.147,
+     "e": 267.387
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "start": 268.777,
+   "end": 271.778,
+   "text": "He stayed conscious for about fourteen seconds.",
+   "desc": "A timer counts up from 0 to 14 seconds.",
+   "elements": [
+    {
+     "kind": "timer",
+     "to": 14,
+     "time": 268.897,
+     "word": "He"
+    },
+    {
+     "kind": "label",
+     "text": "CONSCIOUS",
+     "c": "c",
+     "slot": "top",
+     "time": 269.257,
+     "word": "conscious"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 268.997,
+     "word": "stayed"
+    },
+    {
+     "file": "tick",
+     "time": 269.257,
+     "word": "conscious"
+    },
+    {
+     "file": "ding",
+     "time": 269.977,
+     "word": "fourteen"
+    }
+   ],
+   "words": [
+    {
+     "w": "He",
+     "s": 268.927,
+     "e": 268.987
+    },
+    {
+     "w": "stayed",
+     "s": 269.027,
+     "e": 269.227
+    },
+    {
+     "w": "conscious",
+     "s": 269.287,
+     "e": 269.607
+    },
+    {
+     "w": "for",
+     "s": 269.627,
+     "e": 269.707
+    },
+    {
+     "w": "about",
+     "s": 269.747,
+     "e": 269.947
+    },
+    {
+     "w": "fourteen",
+     "s": 270.007,
+     "e": 270.368
+    },
+    {
+     "w": "seconds.",
+     "s": 270.408,
+     "e": 270.808
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "start": 271.778,
+   "end": 277.72,
+   "text": "His last memory before passing out was the saliva on his tongue starting to bubble.",
+   "desc": "A tongue with bubbles rising off it.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "tongue",
+     "x": 960,
+     "y": 600,
+     "c": "m",
+     "time": 271.898,
+     "word": "His"
+    },
+    {
+     "kind": "bubbles",
+     "time": 275.959,
+     "word": "bubble."
+    },
+    {
+     "kind": "label",
+     "text": "LAST MEMORY",
+     "c": "y",
+     "slot": "top",
+     "time": 272.318,
+     "word": "memory"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 271.898,
+     "word": "His"
+    },
+    {
+     "file": "buzz",
+     "time": 272.318,
+     "word": "memory"
+    },
+    {
+     "file": "bubble",
+     "time": 275.959,
+     "word": "bubble."
+    }
+   ],
+   "words": [
+    {
+     "w": "His",
+     "s": 271.928,
+     "e": 272.048
+    },
+    {
+     "w": "last",
+     "s": 272.088,
+     "e": 272.288
+    },
+    {
+     "w": "memory",
+     "s": 272.348,
+     "e": 272.588
+    },
+    {
+     "w": "before",
+     "s": 272.628,
+     "e": 272.888
+    },
+    {
+     "w": "passing",
+     "s": 272.948,
+     "e": 273.249
+    },
+    {
+     "w": "out",
+     "s": 273.329,
+     "e": 273.429
+    },
+    {
+     "w": "was",
+     "s": 273.829,
+     "e": 273.949
+    },
+    {
+     "w": "the",
+     "s": 273.989,
+     "e": 274.069
+    },
+    {
+     "w": "saliva",
+     "s": 274.109,
+     "e": 274.429
+    },
+    {
+     "w": "on",
+     "s": 274.469,
+     "e": 274.529
+    },
+    {
+     "w": "his",
+     "s": 274.569,
+     "e": 274.689
+    },
+    {
+     "w": "tongue",
+     "s": 274.749,
+     "e": 274.989
+    },
+    {
+     "w": "starting",
+     "s": 275.509,
+     "e": 275.849
+    },
+    {
+     "w": "to",
+     "s": 275.869,
+     "e": 275.949
+    },
+    {
+     "w": "bubble.",
+     "s": 275.989,
+     "e": 276.27
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "start": 277.72,
+   "end": 283.302,
+   "text": "Because without air pressure, water boils at body temperature.",
+   "desc": "A thermometer at 37 \u00b0C next to water that boils.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "thermo",
+     "x": 700,
+     "y": 540,
+     "c": "y",
+     "time": 277.84,
+     "word": "Because"
+    },
+    {
+     "kind": "label",
+     "text": "37 \u00b0C",
+     "c": "y",
+     "slot": "left",
+     "time": 281.061,
+     "word": "body"
+    },
+    {
+     "kind": "pot",
+     "time": 279.621,
+     "word": "water"
+    },
+    {
+     "kind": "bubbles",
+     "x": 1250,
+     "y": 500,
+     "time": 279.961,
+     "word": "boils"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 277.84,
+     "word": "Because"
+    },
+    {
+     "file": "bubble",
+     "time": 279.961,
+     "word": "boils"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 281.061,
+     "word": "body"
+    }
+   ],
+   "words": [
+    {
+     "w": "Because",
+     "s": 277.87,
+     "e": 278.09
+    },
+    {
+     "w": "without",
+     "s": 278.11,
+     "e": 278.37
+    },
+    {
+     "w": "air",
+     "s": 278.47,
+     "e": 278.57
+    },
+    {
+     "w": "pressure,",
+     "s": 278.63,
+     "e": 278.971
+    },
+    {
+     "w": "water",
+     "s": 279.651,
+     "e": 279.951
+    },
+    {
+     "w": "boils",
+     "s": 279.991,
+     "e": 280.331
+    },
+    {
+     "w": "at",
+     "s": 280.971,
+     "e": 281.031
+    },
+    {
+     "w": "body",
+     "s": 281.091,
+     "e": 281.351
+    },
+    {
+     "w": "temperature.",
+     "s": 281.391,
+     "e": 281.852
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "start": 283.302,
+   "end": 287.483,
+   "text": "His team pumped the air back in fast, and he recovered.",
+   "desc": "Air flows back into the chamber; the subject stands up OK.",
+   "elements": [
+    {
+     "kind": "chamber",
+     "time": 283.422,
+     "word": "His"
+    },
+    {
+     "kind": "molecules",
+     "mode": "rushchamber",
+     "time": 283.822,
+     "word": "pumped"
+    },
+    {
+     "kind": "label",
+     "text": "RECOVERED",
+     "c": "y",
+     "slot": "top",
+     "time": 285.583,
+     "word": "recovered."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 283.822,
+     "word": "pumped"
+    },
+    {
+     "file": "sparkle",
+     "time": 285.583,
+     "word": "recovered."
+    }
+   ],
+   "words": [
+    {
+     "w": "His",
+     "s": 283.452,
+     "e": 283.572
+    },
+    {
+     "w": "team",
+     "s": 283.592,
+     "e": 283.812
+    },
+    {
+     "w": "pumped",
+     "s": 283.852,
+     "e": 284.052
+    },
+    {
+     "w": "the",
+     "s": 284.072,
+     "e": 284.132
+    },
+    {
+     "w": "air",
+     "s": 284.172,
+     "e": 284.272
+    },
+    {
+     "w": "back",
+     "s": 284.312,
+     "e": 284.472
+    },
+    {
+     "w": "in",
+     "s": 284.512,
+     "e": 284.612
+    },
+    {
+     "w": "fast,",
+     "s": 284.693,
+     "e": 285.073
+    },
+    {
+     "w": "and",
+     "s": 285.393,
+     "e": 285.473
+    },
+    {
+     "w": "he",
+     "s": 285.493,
+     "e": 285.553
+    },
+    {
+     "w": "recovered.",
+     "s": 285.613,
+     "e": 286.033
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "start": 287.483,
+   "end": 289.405,
+   "text": "Second fourteen.",
+   "desc": "Stopwatch '14'.",
+   "elements": [
+    {
+     "kind": "stopwatch",
+     "n": "14",
+     "time": 287.603,
+     "word": "Second"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 287.603,
+     "word": "Second"
+    },
+    {
+     "file": "buzz",
+     "time": 287.903,
+     "word": "fourteen."
+    }
+   ],
+   "words": [
+    {
+     "w": "Second",
+     "s": 287.633,
+     "e": 287.913
+    },
+    {
+     "w": "fourteen.",
+     "s": 287.933,
+     "e": 288.394
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "start": 289.405,
+   "end": 291.847,
+   "text": "That's roughly your countdown too.",
+   "desc": "A big magenta countdown from 14.",
+   "elements": [
+    {
+     "kind": "timer",
+     "frm": 14,
+     "to": 11,
+     "c": "m",
+     "time": 289.525,
+     "word": "That's"
+    },
+    {
+     "kind": "label",
+     "text": "YOUR COUNTDOWN",
+     "c": "m",
+     "slot": "top",
+     "time": 290.165,
+     "word": "countdown"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 289.525,
+     "word": "That's"
+    },
+    {
+     "file": "tick",
+     "time": 290.165,
+     "word": "countdown"
+    }
+   ],
+   "words": [
+    {
+     "w": "That's",
+     "s": 289.555,
+     "e": 289.715
+    },
+    {
+     "w": "roughly",
+     "s": 289.755,
+     "e": 289.995
+    },
+    {
+     "w": "your",
+     "s": 290.015,
+     "e": 290.135
+    },
+    {
+     "w": "countdown",
+     "s": 290.195,
+     "e": 290.636
+    },
+    {
+     "w": "too.",
+     "s": 290.696,
+     "e": 290.936
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "start": 291.847,
+   "end": 293.568,
+   "text": "Not a free afternoon.",
+   "desc": "A sun lounger, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "lounger",
+     "x": 960,
+     "y": 560,
+     "c": "c",
+     "time": 291.967,
+     "word": "Not"
+    },
+    {
+     "kind": "cross",
+     "time": 292.447,
+     "word": "afternoon."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 292.447,
+     "word": "afternoon."
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 291.997,
+     "e": 292.117
+    },
+    {
+     "w": "a",
+     "s": 292.137,
+     "e": 292.177
+    },
+    {
+     "w": "free",
+     "s": 292.237,
+     "e": 292.417
+    },
+    {
+     "w": "afternoon.",
+     "s": 292.477,
+     "e": 292.878
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "start": 293.568,
+   "end": 296.07,
+   "text": "Not the perfect bank heist.",
+   "desc": "A bank vault, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "vault",
+     "x": 960,
+     "y": 540,
+     "c": "y",
+     "time": 293.688,
+     "word": "Not"
+    },
+    {
+     "kind": "cross",
+     "time": 294.649,
+     "word": "heist."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 294.649,
+     "word": "heist."
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 293.718,
+     "e": 293.818
+    },
+    {
+     "w": "the",
+     "s": 293.858,
+     "e": 293.958
+    },
+    {
+     "w": "perfect",
+     "s": 293.999,
+     "e": 294.379
+    },
+    {
+     "w": "bank",
+     "s": 294.419,
+     "e": 294.639
+    },
+    {
+     "w": "heist.",
+     "s": 294.679,
+     "e": 294.999
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "start": 296.07,
+   "end": 302.976,
+   "text": "About fourteen seconds before your own superpower knocks you out, in the dark, in the silence, in a kitchen you can't see.",
+   "desc": "You with a magenta lightning bolt (your power); you slump; the screen darkens in three steps.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "time": 296.19,
+     "word": "About"
+    },
+    {
+     "kind": "label",
+     "text": "14 SECONDS",
+     "c": "y",
+     "slot": "top",
+     "time": 296.511,
+     "word": "fourteen"
+    },
+    {
+     "kind": "icon",
+     "name": "bolt",
+     "x": 1250,
+     "y": 360,
+     "c": "m",
+     "anim": "pulse",
+     "time": 297.732,
+     "word": "superpower"
+    },
+    {
+     "kind": "slump",
+     "time": 298.252,
+     "word": "knocks"
+    },
+    {
+     "kind": "dark",
+     "level": 0.45,
+     "time": 299.353,
+     "word": "dark,"
+    },
+    {
+     "kind": "dark",
+     "level": 0.7,
+     "time": 300.594,
+     "word": "silence,"
+    },
+    {
+     "kind": "dark",
+     "level": 0.88,
+     "time": 301.195,
+     "word": "kitchen"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 297.732,
+     "word": "superpower"
+    },
+    {
+     "file": "powerdown",
+     "time": 298.252,
+     "word": "knocks"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.3,
+     "time": 299.353,
+     "word": "dark,"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.3,
+     "time": 301.195,
+     "word": "kitchen"
+    }
+   ],
+   "words": [
+    {
+     "w": "About",
+     "s": 296.22,
+     "e": 296.421
+    },
+    {
+     "w": "fourteen",
+     "s": 296.541,
+     "e": 296.801
+    },
+    {
+     "w": "seconds",
+     "s": 296.861,
+     "e": 297.141
+    },
+    {
+     "w": "before",
+     "s": 297.181,
+     "e": 297.421
+    },
+    {
+     "w": "your",
+     "s": 297.441,
+     "e": 297.562
+    },
+    {
+     "w": "own",
+     "s": 297.602,
+     "e": 297.702
+    },
+    {
+     "w": "superpower",
+     "s": 297.762,
+     "e": 298.262
+    },
+    {
+     "w": "knocks",
+     "s": 298.282,
+     "e": 298.482
+    },
+    {
+     "w": "you",
+     "s": 298.502,
+     "e": 298.602
+    },
+    {
+     "w": "out,",
+     "s": 298.663,
+     "e": 298.803
+    },
+    {
+     "w": "in",
+     "s": 299.163,
+     "e": 299.223
+    },
+    {
+     "w": "the",
+     "s": 299.263,
+     "e": 299.343
+    },
+    {
+     "w": "dark,",
+     "s": 299.383,
+     "e": 299.703
+    },
+    {
+     "w": "in",
+     "s": 300.404,
+     "e": 300.484
+    },
+    {
+     "w": "the",
+     "s": 300.504,
+     "e": 300.564
+    },
+    {
+     "w": "silence,",
+     "s": 300.624,
+     "e": 301.005
+    },
+    {
+     "w": "in",
+     "s": 301.045,
+     "e": 301.085
+    },
+    {
+     "w": "a",
+     "s": 301.165,
+     "e": 301.185
+    },
+    {
+     "w": "kitchen",
+     "s": 301.225,
+     "e": 301.505
+    },
+    {
+     "w": "you",
+     "s": 301.545,
+     "e": 301.625
+    },
+    {
+     "w": "can't",
+     "s": 301.665,
+     "e": 301.865
+    },
+    {
+     "w": "see.",
+     "s": 301.925,
+     "e": 302.145
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "start": 302.976,
+   "end": 304.958,
+   "text": "So you do the only smart thing.",
+   "desc": "You with a light bulb idea.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "time": 303.096,
+     "word": "So"
+    },
+    {
+     "kind": "icon",
+     "name": "bulb",
+     "x": 960,
+     "y": 200,
+     "c": "y",
+     "s": 0.6,
+     "anim": "pulse",
+     "time": 303.817,
+     "word": "smart"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "ding",
+     "time": 303.817,
+     "word": "smart"
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "s": 303.126,
+     "e": 303.226
+    },
+    {
+     "w": "you",
+     "s": 303.246,
+     "e": 303.347
+    },
+    {
+     "w": "do",
+     "s": 303.387,
+     "e": 303.467
+    },
+    {
+     "w": "the",
+     "s": 303.507,
+     "e": 303.587
+    },
+    {
+     "w": "only",
+     "s": 303.627,
+     "e": 303.787
+    },
+    {
+     "w": "smart",
+     "s": 303.847,
+     "e": 304.107
+    },
+    {
+     "w": "thing.",
+     "s": 304.147,
+     "e": 304.347
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "start": 304.958,
+   "end": 306.499,
+   "text": "You let go.",
+   "desc": "A neon switch flips.",
+   "elements": [
+    {
+     "kind": "switch",
+     "time": 305.378,
+     "word": "go."
+    },
+    {
+     "kind": "label",
+     "text": "LET GO",
+     "c": "y",
+     "slot": "top",
+     "time": 305.378,
+     "word": "go."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "click",
+     "time": 305.378,
+     "word": "go."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 305.108,
+     "e": 305.208
+    },
+    {
+     "w": "let",
+     "s": 305.248,
+     "e": 305.368
+    },
+    {
+     "w": "go.",
+     "s": 305.408,
+     "e": 305.628
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "start": 306.499,
+   "end": 308.601,
+   "text": "Time starts again.",
+   "desc": "The clock's second hand starts again; light flashes back.",
+   "elements": [
+    {
+     "kind": "clock",
+     "mode": "tick",
+     "time": 306.619,
+     "word": "Time"
+    },
+    {
+     "kind": "flash",
+     "time": 306.86,
+     "word": "starts"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 306.86,
+     "word": "starts"
+    },
+    {
+     "file": "tick",
+     "time": 307.22,
+     "word": "again."
+    }
+   ],
+   "words": [
+    {
+     "w": "Time",
+     "s": 306.649,
+     "e": 306.849
+    },
+    {
+     "w": "starts",
+     "s": 306.89,
+     "e": 307.19
+    },
+    {
+     "w": "again.",
+     "s": 307.25,
+     "e": 307.49
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "start": 308.601,
+   "end": 311.453,
+   "text": "So, what does stopping time actually feel like?",
+   "desc": "You with a big question mark: what does it feel like?",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "shrug",
+     "time": 308.721,
+     "word": "So,"
+    },
+    {
+     "kind": "label",
+     "text": "FEEL LIKE?",
+     "c": "y",
+     "slot": "top",
+     "time": 310.122,
+     "word": "feel"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 308.721,
+     "word": "So,"
+    },
+    {
+     "file": "buzz",
+     "time": 310.122,
+     "word": "feel"
+    }
+   ],
+   "words": [
+    {
+     "w": "So,",
+     "s": 308.751,
+     "e": 308.871
+    },
+    {
+     "w": "what",
+     "s": 308.911,
+     "e": 309.051
+    },
+    {
+     "w": "does",
+     "s": 309.071,
+     "e": 309.191
+    },
+    {
+     "w": "stopping",
+     "s": 309.232,
+     "e": 309.512
+    },
+    {
+     "w": "time",
+     "s": 309.552,
+     "e": 309.752
+    },
+    {
+     "w": "actually",
+     "s": 309.812,
+     "e": 310.092
+    },
+    {
+     "w": "feel",
+     "s": 310.152,
+     "e": 310.373
+    },
+    {
+     "w": "like?",
+     "s": 310.413,
+     "e": 310.593
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "start": 311.453,
+   "end": 313.754,
+   "text": "It's not the cool slow-motion scene.",
+   "desc": "A film frame with slow-motion trails, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "film",
+     "x": 960,
+     "y": 540,
+     "c": "c",
+     "time": 311.573,
+     "word": "It's"
+    },
+    {
+     "kind": "cross",
+     "time": 312.233,
+     "word": "slow-motion"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 311.573,
+     "word": "It's"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 312.233,
+     "word": "slow-motion"
+    }
+   ],
+   "words": [
+    {
+     "w": "It's",
+     "s": 311.603,
+     "e": 311.703
+    },
+    {
+     "w": "not",
+     "s": 311.743,
+     "e": 311.863
+    },
+    {
+     "w": "the",
+     "s": 311.883,
+     "e": 311.983
+    },
+    {
+     "w": "cool",
+     "s": 312.003,
+     "e": 312.223
+    },
+    {
+     "w": "slow-motion",
+     "s": 312.263,
+     "e": 312.824
+    },
+    {
+     "w": "scene.",
+     "s": 312.864,
+     "e": 313.124
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "start": 313.754,
+   "end": 317.897,
+   "text": "It's being switched off from the outside while you're still switched on inside.",
+   "desc": "Your outline goes dark outside while a light stays on inside your chest; an OFF/ON switch.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "outerDim": "off",
+     "time": 313.874,
+     "word": "It's"
+    },
+    {
+     "kind": "icon",
+     "name": "glow",
+     "x": 960,
+     "y": 520,
+     "c": "m",
+     "anim": "pulse",
+     "s": 0.4,
+     "time": 316.836,
+     "word": "inside."
+    },
+    {
+     "kind": "label",
+     "text": "OFF",
+     "c": "c",
+     "slot": "tl",
+     "time": 314.555,
+     "word": "off"
+    },
+    {
+     "kind": "label",
+     "text": "ON",
+     "c": "m",
+     "slot": "tr",
+     "time": 316.676,
+     "word": "on"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "click",
+     "time": 314.555,
+     "word": "off"
+    },
+    {
+     "file": "click",
+     "time": 316.676,
+     "word": "on"
+    }
+   ],
+   "words": [
+    {
+     "w": "It's",
+     "s": 313.904,
+     "e": 314.004
+    },
+    {
+     "w": "being",
+     "s": 314.024,
+     "e": 314.205
+    },
+    {
+     "w": "switched",
+     "s": 314.265,
+     "e": 314.545
+    },
+    {
+     "w": "off",
+     "s": 314.585,
+     "e": 314.685
+    },
+    {
+     "w": "from",
+     "s": 314.705,
+     "e": 314.805
+    },
+    {
+     "w": "the",
+     "s": 314.845,
+     "e": 314.905
+    },
+    {
+     "w": "outside",
+     "s": 314.965,
+     "e": 315.425
+    },
+    {
+     "w": "while",
+     "s": 315.866,
+     "e": 315.986
+    },
+    {
+     "w": "you're",
+     "s": 316.006,
+     "e": 316.146
+    },
+    {
+     "w": "still",
+     "s": 316.166,
+     "e": 316.366
+    },
+    {
+     "w": "switched",
+     "s": 316.386,
+     "e": 316.646
+    },
+    {
+     "w": "on",
+     "s": 316.706,
+     "e": 316.786
+    },
+    {
+     "w": "inside.",
+     "s": 316.866,
+     "e": 317.306
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "start": 317.897,
+   "end": 318.697,
+   "text": "No light.",
+   "desc": "Light bulb, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "bulb",
+     "x": 960,
+     "y": 520,
+     "c": "y",
+     "cross": true,
+     "time": 318.017,
+     "word": "No"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 318.197,
+     "word": "light."
+    }
+   ],
+   "words": [
+    {
+     "w": "No",
+     "s": 318.047,
+     "e": 318.187
+    },
+    {
+     "w": "light.",
+     "s": 318.227,
+     "e": 318.447
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "start": 318.697,
+   "end": 319.698,
+   "text": "No sound.",
+   "desc": "Speaker, crossed out.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "speaker",
+     "x": 960,
+     "y": 520,
+     "c": "c",
+     "cross": true,
+     "time": 318.817,
+     "word": "No"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 319.018,
+     "word": "sound."
+    }
+   ],
+   "words": [
+    {
+     "w": "No",
+     "s": 318.847,
+     "e": 318.967
+    },
+    {
+     "w": "sound.",
+     "s": 319.048,
+     "e": 319.368
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "start": 319.698,
+   "end": 320.939,
+   "text": "No air.",
+   "desc": "Lungs, crossed out.",
+   "elements": [
+    {
+     "kind": "lungs",
+     "mode": "still",
+     "cross": true,
+     "time": 319.818,
+     "word": "No"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 320.058,
+     "word": "air."
+    }
+   ],
+   "words": [
+    {
+     "w": "No",
+     "s": 319.848,
+     "e": 319.968
+    },
+    {
+     "w": "air.",
+     "s": 320.088,
+     "e": 320.208
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "start": 320.939,
+   "end": 327.515,
+   "text": "Just you, your heartbeat, and a panic that grows in total darkness.",
+   "desc": "You alone; your heart pulses; panic lines grow; darkness closes in around you.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "armsup",
+     "time": 321.059,
+     "word": "Just"
+    },
+    {
+     "kind": "heart",
+     "x": 960,
+     "y": 460,
+     "s": 0.3,
+     "time": 323.18,
+     "word": "heartbeat,"
+    },
+    {
+     "kind": "panic",
+     "time": 324.341,
+     "word": "panic"
+    },
+    {
+     "kind": "dark",
+     "level": 0.6,
+     "vignette": true,
+     "time": 325.802,
+     "word": "darkness."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 321.059,
+     "word": "Just"
+    },
+    {
+     "file": "thump",
+     "time": 323.18,
+     "word": "heartbeat,"
+    },
+    {
+     "file": "alarm",
+     "vol": 0.25,
+     "time": 324.341,
+     "word": "panic"
+    },
+    {
+     "file": "powerdown",
+     "vol": 0.4,
+     "time": 325.802,
+     "word": "darkness."
+    }
+   ],
+   "words": [
+    {
+     "w": "Just",
+     "s": 321.089,
+     "e": 321.309
+    },
+    {
+     "w": "you,",
+     "s": 322.089,
+     "e": 322.269
+    },
+    {
+     "w": "your",
+     "s": 323.03,
+     "e": 323.17
+    },
+    {
+     "w": "heartbeat,",
+     "s": 323.21,
+     "e": 323.69
+    },
+    {
+     "w": "and",
+     "s": 324.131,
+     "e": 324.231
+    },
+    {
+     "w": "a",
+     "s": 324.271,
+     "e": 324.311
+    },
+    {
+     "w": "panic",
+     "s": 324.371,
+     "e": 324.691
+    },
+    {
+     "w": "that",
+     "s": 324.731,
+     "e": 324.871
+    },
+    {
+     "w": "grows",
+     "s": 324.911,
+     "e": 325.231
+    },
+    {
+     "w": "in",
+     "s": 325.311,
+     "e": 325.391
+    },
+    {
+     "w": "total",
+     "s": 325.471,
+     "e": 325.792
+    },
+    {
+     "w": "darkness.",
+     "s": 325.832,
+     "e": 326.272
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "start": 327.515,
+   "end": 329.337,
+   "text": "And here's the part that stings.",
+   "desc": "'THE STING' sign with a sharp spike.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "THE STING",
+     "c": "m",
+     "size": 130,
+     "time": 328.456,
+     "word": "stings."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 328.456,
+     "word": "stings."
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 327.665,
+     "e": 327.745
+    },
+    {
+     "w": "here's",
+     "s": 327.785,
+     "e": 327.965
+    },
+    {
+     "w": "the",
+     "s": 327.985,
+     "e": 328.065
+    },
+    {
+     "w": "part",
+     "s": 328.106,
+     "e": 328.286
+    },
+    {
+     "w": "that",
+     "s": 328.306,
+     "e": 328.446
+    },
+    {
+     "w": "stings.",
+     "s": 328.486,
+     "e": 328.826
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "start": 329.337,
+   "end": 331.479,
+   "text": "Nobody saw any of it.",
+   "desc": "A crowd of frozen stickmen facing away; nobody noticed.",
+   "elements": [
+    {
+     "kind": "crowd",
+     "time": 329.457,
+     "word": "Nobody"
+    },
+    {
+     "kind": "label",
+     "text": "NOBODY SAW",
+     "c": "y",
+     "slot": "top",
+     "time": 329.938,
+     "word": "saw"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 329.457,
+     "word": "Nobody"
+    },
+    {
+     "file": "buzz",
+     "time": 329.938,
+     "word": "saw"
+    }
+   ],
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 329.487,
+     "e": 329.907
+    },
+    {
+     "w": "saw",
+     "s": 329.968,
+     "e": 330.148
+    },
+    {
+     "w": "any",
+     "s": 330.228,
+     "e": 330.368
+    },
+    {
+     "w": "of",
+     "s": 330.428,
+     "e": 330.488
+    },
+    {
+     "w": "it.",
+     "s": 330.568,
+     "e": 330.648
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "start": 331.479,
+   "end": 335.624,
+   "text": "For every other person on Earth, zero seconds passed.",
+   "desc": "The Earth covered in tiny people dots; '0 SECONDS'.",
+   "elements": [
+    {
+     "kind": "earth",
+     "people": true,
+     "time": 331.599,
+     "word": "For"
+    },
+    {
+     "kind": "label",
+     "text": "0 SECONDS",
+     "c": "y",
+     "slot": "top",
+     "time": 333.702,
+     "word": "zero"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 332.24,
+     "word": "person"
+    },
+    {
+     "file": "ding",
+     "time": 333.702,
+     "word": "zero"
+    }
+   ],
+   "words": [
+    {
+     "w": "For",
+     "s": 331.629,
+     "e": 331.729
+    },
+    {
+     "w": "every",
+     "s": 331.81,
+     "e": 331.99
+    },
+    {
+     "w": "other",
+     "s": 332.03,
+     "e": 332.21
+    },
+    {
+     "w": "person",
+     "s": 332.27,
+     "e": 332.61
+    },
+    {
+     "w": "on",
+     "s": 332.65,
+     "e": 332.731
+    },
+    {
+     "w": "Earth,",
+     "s": 332.791,
+     "e": 333.011
+    },
+    {
+     "w": "zero",
+     "s": 333.732,
+     "e": 334.112
+    },
+    {
+     "w": "seconds",
+     "s": 334.172,
+     "e": 334.533
+    },
+    {
+     "w": "passed.",
+     "s": 334.613,
+     "e": 334.953
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "start": 335.624,
+   "end": 342.291,
+   "text": "You just had the most incredible experience in human history, and the only proof is that you're out of breath in your kitchen.",
+   "desc": "A golden trophy, then you bent over, panting, in your kitchen; 'ONLY PROOF'.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "trophy",
+     "x": 1450,
+     "y": 580,
+     "c": "y",
+     "anim": "pulse",
+     "time": 336.685,
+     "word": "incredible"
+    },
+    {
+     "kind": "stick",
+     "pose": "pant",
+     "x": 760,
+     "time": 335.744,
+     "word": "You"
+    },
+    {
+     "kind": "kitchen",
+     "time": 341.39,
+     "word": "kitchen."
+    },
+    {
+     "kind": "label",
+     "text": "ONLY PROOF",
+     "c": "m",
+     "slot": "top",
+     "time": 339.768,
+     "word": "proof"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 336.685,
+     "word": "incredible"
+    },
+    {
+     "file": "buzz",
+     "time": 339.768,
+     "word": "proof"
+    },
+    {
+     "file": "whoosh",
+     "vol": 0.4,
+     "time": 340.849,
+     "word": "breath"
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 335.774,
+     "e": 335.894
+    },
+    {
+     "w": "just",
+     "s": 335.934,
+     "e": 336.094
+    },
+    {
+     "w": "had",
+     "s": 336.134,
+     "e": 336.274
+    },
+    {
+     "w": "the",
+     "s": 336.294,
+     "e": 336.395
+    },
+    {
+     "w": "most",
+     "s": 336.435,
+     "e": 336.635
+    },
+    {
+     "w": "incredible",
+     "s": 336.715,
+     "e": 337.356
+    },
+    {
+     "w": "experience",
+     "s": 337.416,
+     "e": 337.936
+    },
+    {
+     "w": "in",
+     "s": 337.976,
+     "e": 338.056
+    },
+    {
+     "w": "human",
+     "s": 338.096,
+     "e": 338.357
+    },
+    {
+     "w": "history,",
+     "s": 338.397,
+     "e": 338.797
+    },
+    {
+     "w": "and",
+     "s": 339.358,
+     "e": 339.438
+    },
+    {
+     "w": "the",
+     "s": 339.458,
+     "e": 339.518
+    },
+    {
+     "w": "only",
+     "s": 339.578,
+     "e": 339.718
+    },
+    {
+     "w": "proof",
+     "s": 339.798,
+     "e": 340.079
+    },
+    {
+     "w": "is",
+     "s": 340.159,
+     "e": 340.219
+    },
+    {
+     "w": "that",
+     "s": 340.239,
+     "e": 340.339
+    },
+    {
+     "w": "you're",
+     "s": 340.359,
+     "e": 340.579
+    },
+    {
+     "w": "out",
+     "s": 340.639,
+     "e": 340.739
+    },
+    {
+     "w": "of",
+     "s": 340.759,
+     "e": 340.819
+    },
+    {
+     "w": "breath",
+     "s": 340.879,
+     "e": 341.12
+    },
+    {
+     "w": "in",
+     "s": 341.16,
+     "e": 341.24
+    },
+    {
+     "w": "your",
+     "s": 341.26,
+     "e": 341.4
+    },
+    {
+     "w": "kitchen.",
+     "s": 341.42,
+     "e": 341.8
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "start": 342.291,
+   "end": 344.693,
+   "text": "Now, the real physics.",
+   "desc": "An atom symbol and 'REAL PHYSICS'.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "atom",
+     "x": 960,
+     "y": 500,
+     "c": "c",
+     "anim": "spin",
+     "time": 342.411,
+     "word": "Now,"
+    },
+    {
+     "kind": "label",
+     "text": "REAL PHYSICS",
+     "c": "y",
+     "slot": "bottom",
+     "time": 343.252,
+     "word": "physics."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 343.252,
+     "word": "physics."
+    }
+   ],
+   "words": [
+    {
+     "w": "Now,",
+     "s": 342.441,
+     "e": 342.601
+    },
+    {
+     "w": "the",
+     "s": 342.862,
+     "e": 342.982
+    },
+    {
+     "w": "real",
+     "s": 343.002,
+     "e": 343.202
+    },
+    {
+     "w": "physics.",
+     "s": 343.282,
+     "e": 343.662
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "start": 344.693,
+   "end": 346.914,
+   "text": "Can time actually be bent?",
+   "desc": "A clock that bends like rubber.",
+   "elements": [
+    {
+     "kind": "clock",
+     "mode": "bend",
+     "time": 344.813,
+     "word": "Can"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "boing",
+     "time": 345.734,
+     "word": "bent?"
+    }
+   ],
+   "words": [
+    {
+     "w": "Can",
+     "s": 344.843,
+     "e": 344.983
+    },
+    {
+     "w": "time",
+     "s": 345.043,
+     "e": 345.263
+    },
+    {
+     "w": "actually",
+     "s": 345.303,
+     "e": 345.584
+    },
+    {
+     "w": "be",
+     "s": 345.624,
+     "e": 345.724
+    },
+    {
+     "w": "bent?",
+     "s": 345.764,
+     "e": 346.024
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "start": 346.914,
+   "end": 347.875,
+   "text": "Yes.",
+   "desc": "'YES' sign.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "YES",
+     "c": "c",
+     "time": 347.034,
+     "word": "Yes."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 347.034,
+     "word": "Yes."
+    }
+   ],
+   "words": [
+    {
+     "w": "Yes.",
+     "s": 347.064,
+     "e": 347.304
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "start": 347.875,
+   "end": 349.375,
+   "text": "Just not much.",
+   "desc": "'A LITTLE' with tiny pinch fingers.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "A LITTLE",
+     "c": "y",
+     "size": 120,
+     "time": 347.995,
+     "word": "Just"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 348.335,
+     "word": "much."
+    }
+   ],
+   "words": [
+    {
+     "w": "Just",
+     "s": 348.025,
+     "e": 348.185
+    },
+    {
+     "w": "not",
+     "s": 348.225,
+     "e": 348.325
+    },
+    {
+     "w": "much.",
+     "s": 348.365,
+     "e": 348.585
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "start": 349.375,
+   "end": 355.418,
+   "text": "Einstein showed that time runs slower the faster you move, and the closer you are to something heavy.",
+   "desc": "Two clocks: one on a speeding rocket ticks slower; one next to a heavy planet ticks slower.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "rocket",
+     "x": 560,
+     "y": 560,
+     "c": "c",
+     "anim": "float",
+     "time": 349.495,
+     "word": "Einstein"
+    },
+    {
+     "kind": "clock",
+     "mode": "slow",
+     "x": 560,
+     "y": 300,
+     "s": 0.4,
+     "time": 351.396,
+     "word": "faster"
+    },
+    {
+     "kind": "icon",
+     "name": "planet",
+     "x": 1360,
+     "y": 580,
+     "c": "m",
+     "time": 353.977,
+     "word": "heavy."
+    },
+    {
+     "kind": "clock",
+     "mode": "slow",
+     "x": 1360,
+     "y": 300,
+     "s": 0.4,
+     "time": 353.977,
+     "word": "heavy."
+    },
+    {
+     "kind": "label",
+     "text": "SLOWER",
+     "c": "y",
+     "slot": "bottom",
+     "time": 350.956,
+     "word": "slower"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 349.495,
+     "word": "Einstein"
+    },
+    {
+     "file": "whoosh",
+     "time": 351.396,
+     "word": "faster"
+    },
+    {
+     "file": "thump",
+     "vol": 0.6,
+     "time": 353.977,
+     "word": "heavy."
+    }
+   ],
+   "words": [
+    {
+     "w": "Einstein",
+     "s": 349.525,
+     "e": 349.925
+    },
+    {
+     "w": "showed",
+     "s": 349.965,
+     "e": 350.165
+    },
+    {
+     "w": "that",
+     "s": 350.205,
+     "e": 350.346
+    },
+    {
+     "w": "time",
+     "s": 350.446,
+     "e": 350.706
+    },
+    {
+     "w": "runs",
+     "s": 350.746,
+     "e": 350.926
+    },
+    {
+     "w": "slower",
+     "s": 350.986,
+     "e": 351.266
+    },
+    {
+     "w": "the",
+     "s": 351.286,
+     "e": 351.386
+    },
+    {
+     "w": "faster",
+     "s": 351.426,
+     "e": 351.726
+    },
+    {
+     "w": "you",
+     "s": 351.766,
+     "e": 351.866
+    },
+    {
+     "w": "move,",
+     "s": 351.906,
+     "e": 352.166
+    },
+    {
+     "w": "and",
+     "s": 352.666,
+     "e": 352.747
+    },
+    {
+     "w": "the",
+     "s": 352.767,
+     "e": 352.847
+    },
+    {
+     "w": "closer",
+     "s": 352.887,
+     "e": 353.207
+    },
+    {
+     "w": "you",
+     "s": 353.247,
+     "e": 353.327
+    },
+    {
+     "w": "are",
+     "s": 353.407,
+     "e": 353.527
+    },
+    {
+     "w": "to",
+     "s": 353.547,
+     "e": 353.627
+    },
+    {
+     "w": "something",
+     "s": 353.667,
+     "e": 353.947
+    },
+    {
+     "w": "heavy.",
+     "s": 354.007,
+     "e": 355.468
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "start": 355.418,
+   "end": 362.24,
+   "text": "In 1971, two scientists flew atomic clocks around the world on ordinary passenger flights.",
+   "desc": "'1971'; an airliner carrying a clock flies around the globe.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "1971",
+     "c": "y",
+     "slot": "tl",
+     "size": 90,
+     "time": 355.858,
+     "word": "1971,"
+    },
+    {
+     "kind": "earth",
+     "plane": true,
+     "time": 357.959,
+     "word": "flew"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 355.858,
+     "word": "1971,"
+    },
+    {
+     "file": "whoosh",
+     "time": 357.959,
+     "word": "flew"
+    },
+    {
+     "file": "pop",
+     "time": 358.559,
+     "word": "clocks"
+    }
+   ],
+   "words": [
+    {
+     "w": "In",
+     "s": 355.568,
+     "e": 355.848
+    },
+    {
+     "w": "1971,",
+     "s": 355.888,
+     "e": 356.388
+    },
+    {
+     "w": "two",
+     "s": 356.928,
+     "e": 357.108
+    },
+    {
+     "w": "scientists",
+     "s": 357.148,
+     "e": 357.669
+    },
+    {
+     "w": "flew",
+     "s": 357.989,
+     "e": 358.149
+    },
+    {
+     "w": "atomic",
+     "s": 358.189,
+     "e": 358.529
+    },
+    {
+     "w": "clocks",
+     "s": 358.589,
+     "e": 358.869
+    },
+    {
+     "w": "around",
+     "s": 358.929,
+     "e": 359.149
+    },
+    {
+     "w": "the",
+     "s": 359.169,
+     "e": 359.249
+    },
+    {
+     "w": "world",
+     "s": 359.289,
+     "e": 359.529
+    },
+    {
+     "w": "on",
+     "s": 359.969,
+     "e": 360.05
+    },
+    {
+     "w": "ordinary",
+     "s": 360.11,
+     "e": 360.41
+    },
+    {
+     "w": "passenger",
+     "s": 360.49,
+     "e": 360.89
+    },
+    {
+     "w": "flights.",
+     "s": 360.93,
+     "e": 361.27
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "start": 362.24,
+   "end": 366.342,
+   "text": "When they landed, those clocks no longer agreed with the ones left on the ground.",
+   "desc": "Two clocks side by side with a magenta '\u2260' between them.",
+   "elements": [
+    {
+     "kind": "clockpair",
+     "time": 362.36,
+     "word": "When"
+    },
+    {
+     "kind": "big",
+     "text": "\u2260",
+     "c": "m",
+     "size": 200,
+     "time": 364.301,
+     "word": "agreed"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 362.36,
+     "word": "When"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 364.301,
+     "word": "agreed"
+    }
+   ],
+   "words": [
+    {
+     "w": "When",
+     "s": 362.39,
+     "e": 362.491
+    },
+    {
+     "w": "they",
+     "s": 362.511,
+     "e": 362.631
+    },
+    {
+     "w": "landed,",
+     "s": 362.671,
+     "e": 362.991
+    },
+    {
+     "w": "those",
+     "s": 363.391,
+     "e": 363.571
+    },
+    {
+     "w": "clocks",
+     "s": 363.631,
+     "e": 363.871
+    },
+    {
+     "w": "no",
+     "s": 363.931,
+     "e": 364.011
+    },
+    {
+     "w": "longer",
+     "s": 364.051,
+     "e": 364.271
+    },
+    {
+     "w": "agreed",
+     "s": 364.331,
+     "e": 364.591
+    },
+    {
+     "w": "with",
+     "s": 364.611,
+     "e": 364.711
+    },
+    {
+     "w": "the",
+     "s": 364.751,
+     "e": 364.811
+    },
+    {
+     "w": "ones",
+     "s": 364.891,
+     "e": 365.052
+    },
+    {
+     "w": "left",
+     "s": 365.112,
+     "e": 365.292
+    },
+    {
+     "w": "on",
+     "s": 365.332,
+     "e": 365.412
+    },
+    {
+     "w": "the",
+     "s": 365.432,
+     "e": 365.492
+    },
+    {
+     "w": "ground.",
+     "s": 365.532,
+     "e": 365.832
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "start": 366.342,
+   "end": 370.964,
+   "text": "They were off by billionths of a second, almost exactly as predicted.",
+   "desc": "'BILLIONTHS OF A SECOND', then a check mark for 'as predicted'.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "BILLIONTHS OF A SECOND",
+     "c": "y",
+     "slot": "top",
+     "size": 70,
+     "time": 367.122,
+     "word": "billionths"
+    },
+    {
+     "kind": "icon",
+     "name": "check",
+     "x": 960,
+     "y": 580,
+     "c": "c",
+     "s": 1.4,
+     "anim": "pulse",
+     "time": 369.583,
+     "word": "predicted."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 367.122,
+     "word": "billionths"
+    },
+    {
+     "file": "ding",
+     "time": 369.583,
+     "word": "predicted."
+    }
+   ],
+   "words": [
+    {
+     "w": "They",
+     "s": 366.492,
+     "e": 366.612
+    },
+    {
+     "w": "were",
+     "s": 366.632,
+     "e": 366.752
+    },
+    {
+     "w": "off",
+     "s": 366.772,
+     "e": 366.912
+    },
+    {
+     "w": "by",
+     "s": 366.972,
+     "e": 367.092
+    },
+    {
+     "w": "billionths",
+     "s": 367.152,
+     "e": 367.593
+    },
+    {
+     "w": "of",
+     "s": 367.633,
+     "e": 367.693
+    },
+    {
+     "w": "a",
+     "s": 367.733,
+     "e": 367.773
+    },
+    {
+     "w": "second,",
+     "s": 367.833,
+     "e": 368.213
+    },
+    {
+     "w": "almost",
+     "s": 368.813,
+     "e": 369.073
+    },
+    {
+     "w": "exactly",
+     "s": 369.133,
+     "e": 369.493
+    },
+    {
+     "w": "as",
+     "s": 369.513,
+     "e": 369.573
+    },
+    {
+     "w": "predicted.",
+     "s": 369.613,
+     "e": 370.054
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "start": 370.964,
+   "end": 378.206,
+   "text": "The GPS satellites over your head run about thirty-eight millionths of a second fast every single day.",
+   "desc": "A GPS satellite orbits Earth; '+38 \u00b5s / DAY'.",
+   "elements": [
+    {
+     "kind": "earth",
+     "sat": true,
+     "time": 371.084,
+     "word": "The"
+    },
+    {
+     "kind": "label",
+     "text": "+38 \u00b5s / DAY",
+     "c": "y",
+     "slot": "top",
+     "time": 373.825,
+     "word": "thirty-eight"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 371.784,
+     "word": "satellites"
+    },
+    {
+     "file": "ding",
+     "time": 373.825,
+     "word": "thirty-eight"
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 371.114,
+     "e": 371.214
+    },
+    {
+     "w": "GPS",
+     "s": 371.234,
+     "e": 371.754
+    },
+    {
+     "w": "satellites",
+     "s": 371.814,
+     "e": 372.274
+    },
+    {
+     "w": "over",
+     "s": 372.334,
+     "e": 372.454
+    },
+    {
+     "w": "your",
+     "s": 372.494,
+     "e": 372.614
+    },
+    {
+     "w": "head",
+     "s": 372.655,
+     "e": 372.835
+    },
+    {
+     "w": "run",
+     "s": 373.455,
+     "e": 373.575
+    },
+    {
+     "w": "about",
+     "s": 373.615,
+     "e": 373.835
+    },
+    {
+     "w": "thirty-eight",
+     "s": 373.855,
+     "e": 374.435
+    },
+    {
+     "w": "millionths",
+     "s": 374.495,
+     "e": 374.875
+    },
+    {
+     "w": "of",
+     "s": 374.895,
+     "e": 374.955
+    },
+    {
+     "w": "a",
+     "s": 374.995,
+     "e": 375.015
+    },
+    {
+     "w": "second",
+     "s": 375.075,
+     "e": 375.375
+    },
+    {
+     "w": "fast",
+     "s": 375.435,
+     "e": 375.795
+    },
+    {
+     "w": "every",
+     "s": 376.536,
+     "e": 376.716
+    },
+    {
+     "w": "single",
+     "s": 376.756,
+     "e": 376.996
+    },
+    {
+     "w": "day.",
+     "s": 377.036,
+     "e": 377.256
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "start": 378.206,
+   "end": 384.268,
+   "text": "If engineers didn't correct for that, your map app would drift by more than ten kilometers a day.",
+   "desc": "A phone map; the location pin drifts away; '10+ KM / DAY'.",
+   "elements": [
+    {
+     "kind": "mapdrift",
+     "time": 378.326,
+     "word": "If"
+    },
+    {
+     "kind": "label",
+     "text": "10+ KM / DAY",
+     "c": "y",
+     "slot": "top",
+     "time": 382.147,
+     "word": "ten"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 380.407,
+     "word": "map"
+    },
+    {
+     "file": "whoosh",
+     "time": 380.947,
+     "word": "drift"
+    },
+    {
+     "file": "buzz",
+     "time": 382.147,
+     "word": "ten"
+    }
+   ],
+   "words": [
+    {
+     "w": "If",
+     "s": 378.356,
+     "e": 378.436
+    },
+    {
+     "w": "engineers",
+     "s": 378.516,
+     "e": 378.876
+    },
+    {
+     "w": "didn't",
+     "s": 378.896,
+     "e": 379.096
+    },
+    {
+     "w": "correct",
+     "s": 379.117,
+     "e": 379.337
+    },
+    {
+     "w": "for",
+     "s": 379.357,
+     "e": 379.457
+    },
+    {
+     "w": "that,",
+     "s": 379.477,
+     "e": 379.657
+    },
+    {
+     "w": "your",
+     "s": 380.257,
+     "e": 380.397
+    },
+    {
+     "w": "map",
+     "s": 380.437,
+     "e": 380.617
+    },
+    {
+     "w": "app",
+     "s": 380.677,
+     "e": 380.797
+    },
+    {
+     "w": "would",
+     "s": 380.817,
+     "e": 380.957
+    },
+    {
+     "w": "drift",
+     "s": 380.977,
+     "e": 381.177
+    },
+    {
+     "w": "by",
+     "s": 381.217,
+     "e": 381.397
+    },
+    {
+     "w": "more",
+     "s": 381.897,
+     "e": 381.997
+    },
+    {
+     "w": "than",
+     "s": 382.037,
+     "e": 382.157
+    },
+    {
+     "w": "ten",
+     "s": 382.177,
+     "e": 382.438
+    },
+    {
+     "w": "kilometers",
+     "s": 382.478,
+     "e": 382.938
+    },
+    {
+     "w": "a",
+     "s": 383.018,
+     "e": 383.058
+    },
+    {
+     "w": "day.",
+     "s": 383.098,
+     "e": 383.298
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "start": 384.268,
+   "end": 393.371,
+   "text": "And in 2010, scientists showed that a clock raised by just thirty-three centimeters ticks a tiny bit faster.",
+   "desc": "'2010'; two clocks, one raised on a 33 cm ruler, ticking faster.",
+   "elements": [
+    {
+     "kind": "label",
+     "text": "2010",
+     "c": "y",
+     "slot": "tl",
+     "size": 90,
+     "time": 384.728,
+     "word": "2010,"
+    },
+    {
+     "kind": "clockpair",
+     "raised": true,
+     "time": 387.229,
+     "word": "clock"
+    },
+    {
+     "kind": "label",
+     "text": "33 CM",
+     "c": "y",
+     "slot": "br",
+     "time": 388.789,
+     "word": "thirty-three"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 384.728,
+     "word": "2010,"
+    },
+    {
+     "file": "pop",
+     "time": 387.709,
+     "word": "raised"
+    },
+    {
+     "file": "tick",
+     "time": 390.19,
+     "word": "ticks"
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 384.418,
+     "e": 384.498
+    },
+    {
+     "w": "in",
+     "s": 384.558,
+     "e": 384.618
+    },
+    {
+     "w": "2010,",
+     "s": 384.758,
+     "e": 385.278
+    },
+    {
+     "w": "scientists",
+     "s": 385.859,
+     "e": 386.319
+    },
+    {
+     "w": "showed",
+     "s": 386.379,
+     "e": 386.639
+    },
+    {
+     "w": "that",
+     "s": 386.979,
+     "e": 387.119
+    },
+    {
+     "w": "a",
+     "s": 387.159,
+     "e": 387.179
+    },
+    {
+     "w": "clock",
+     "s": 387.259,
+     "e": 387.519
+    },
+    {
+     "w": "raised",
+     "s": 387.739,
+     "e": 387.959
+    },
+    {
+     "w": "by",
+     "s": 387.999,
+     "e": 388.119
+    },
+    {
+     "w": "just",
+     "s": 388.159,
+     "e": 388.739
+    },
+    {
+     "w": "thirty-three",
+     "s": 388.819,
+     "e": 389.0
+    },
+    {
+     "w": "centimeters",
+     "s": 389.08,
+     "e": 389.66
+    },
+    {
+     "w": "ticks",
+     "s": 390.22,
+     "e": 390.46
+    },
+    {
+     "w": "a",
+     "s": 390.5,
+     "e": 390.56
+    },
+    {
+     "w": "tiny",
+     "s": 390.7,
+     "e": 391.14
+    },
+    {
+     "w": "bit",
+     "s": 391.26,
+     "e": 391.5
+    },
+    {
+     "w": "faster.",
+     "s": 392.02,
+     "e": 392.521
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "start": 393.371,
+   "end": 397.773,
+   "text": "Which means, right now, your head is aging faster than your feet.",
+   "desc": "You with a small clock at your head ticking faster than one at your feet.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "time": 393.491,
+     "word": "Which"
+    },
+    {
+     "kind": "clock",
+     "mode": "fast",
+     "x": 1180,
+     "y": 280,
+     "s": 0.3,
+     "time": 395.031,
+     "word": "head"
+    },
+    {
+     "kind": "clock",
+     "mode": "tick",
+     "x": 1180,
+     "y": 860,
+     "s": 0.3,
+     "time": 396.452,
+     "word": "feet."
+    },
+    {
+     "kind": "label",
+     "text": "HEAD",
+     "c": "y",
+     "slot": "tl",
+     "time": 395.031,
+     "word": "head"
+    },
+    {
+     "kind": "label",
+     "text": "FEET",
+     "c": "c",
+     "slot": "bl",
+     "time": 396.452,
+     "word": "feet."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 395.031,
+     "word": "head"
+    },
+    {
+     "file": "boing",
+     "time": 396.452,
+     "word": "feet."
+    }
+   ],
+   "words": [
+    {
+     "w": "Which",
+     "s": 393.521,
+     "e": 393.681
+    },
+    {
+     "w": "means,",
+     "s": 393.741,
+     "e": 393.961
+    },
+    {
+     "w": "right",
+     "s": 394.501,
+     "e": 394.661
+    },
+    {
+     "w": "now,",
+     "s": 394.721,
+     "e": 394.841
+    },
+    {
+     "w": "your",
+     "s": 394.901,
+     "e": 395.041
+    },
+    {
+     "w": "head",
+     "s": 395.061,
+     "e": 395.201
+    },
+    {
+     "w": "is",
+     "s": 395.261,
+     "e": 395.341
+    },
+    {
+     "w": "aging",
+     "s": 395.402,
+     "e": 395.662
+    },
+    {
+     "w": "faster",
+     "s": 395.762,
+     "e": 396.122
+    },
+    {
+     "w": "than",
+     "s": 396.142,
+     "e": 396.262
+    },
+    {
+     "w": "your",
+     "s": 396.302,
+     "e": 396.442
+    },
+    {
+     "w": "feet.",
+     "s": 396.482,
+     "e": 396.702
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "start": 397.773,
+   "end": 400.276,
+   "text": "So, the question from the start.",
+   "desc": "The question mark from the start returns.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "qmark",
+     "x": 960,
+     "y": 520,
+     "c": "m",
+     "s": 1.6,
+     "anim": "pulse",
+     "time": 397.893,
+     "word": "So,"
+    },
+    {
+     "kind": "label",
+     "text": "THE QUESTION",
+     "c": "y",
+     "slot": "bottom",
+     "time": 398.674,
+     "word": "question"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 398.674,
+     "word": "question"
+    }
+   ],
+   "words": [
+    {
+     "w": "So,",
+     "s": 397.923,
+     "e": 398.103
+    },
+    {
+     "w": "the",
+     "s": 398.564,
+     "e": 398.664
+    },
+    {
+     "w": "question",
+     "s": 398.704,
+     "e": 399.004
+    },
+    {
+     "w": "from",
+     "s": 399.024,
+     "e": 399.144
+    },
+    {
+     "w": "the",
+     "s": 399.185,
+     "e": 399.245
+    },
+    {
+     "w": "start.",
+     "s": 399.285,
+     "e": 399.585
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "start": 400.276,
+   "end": 403.039,
+   "text": "Is there anywhere time is already stopped?",
+   "desc": "Starfield with the tiny stopped clock again.",
+   "elements": [
+    {
+     "kind": "stars",
+     "time": 400.396,
+     "word": "Is"
+    },
+    {
+     "kind": "clock",
+     "mode": "stopped",
+     "x": 960,
+     "y": 520,
+     "s": 0.6,
+     "c": "m",
+     "time": 401.777,
+     "word": "stopped?"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 401.777,
+     "word": "stopped?"
+    }
+   ],
+   "words": [
+    {
+     "w": "Is",
+     "s": 400.426,
+     "e": 400.486
+    },
+    {
+     "w": "there",
+     "s": 400.506,
+     "e": 400.646
+    },
+    {
+     "w": "anywhere",
+     "s": 400.746,
+     "e": 401.047
+    },
+    {
+     "w": "time",
+     "s": 401.107,
+     "e": 401.307
+    },
+    {
+     "w": "is",
+     "s": 401.347,
+     "e": 401.427
+    },
+    {
+     "w": "already",
+     "s": 401.467,
+     "e": 401.747
+    },
+    {
+     "w": "stopped?",
+     "s": 401.807,
+     "e": 402.128
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "start": 403.039,
+   "end": 404.3,
+   "text": "Here's the answer.",
+   "desc": "'THE ANSWER' sign.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "THE ANSWER",
+     "c": "y",
+     "size": 130,
+     "time": 403.519,
+     "word": "answer."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 403.519,
+     "word": "answer."
+    },
+    {
+     "file": "thump",
+     "vol": 0.4,
+     "time": 403.519,
+     "word": "answer."
+    }
+   ],
+   "words": [
+    {
+     "w": "Here's",
+     "s": 403.189,
+     "e": 403.369
+    },
+    {
+     "w": "the",
+     "s": 403.409,
+     "e": 403.489
+    },
+    {
+     "w": "answer.",
+     "s": 403.549,
+     "e": 403.87
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "start": 404.3,
+   "end": 405.582,
+   "text": "Light.",
+   "desc": "A blinding magenta 'LIGHT' sign with a flash.",
+   "elements": [
+    {
+     "kind": "flash",
+     "time": 404.42,
+     "word": "Light."
+    },
+    {
+     "kind": "big",
+     "text": "LIGHT",
+     "c": "m",
+     "size": 220,
+     "time": 404.42,
+     "word": "Light."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 404.42,
+     "word": "Light."
+    },
+    {
+     "file": "buzz",
+     "time": 404.42,
+     "word": "Light."
+    }
+   ],
+   "words": [
+    {
+     "w": "Light.",
+     "s": 404.45,
+     "e": 404.671
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "start": 405.582,
+   "end": 412.089,
+   "text": "Einstein's equations say the closer you get to the speed of light, the slower your clock ticks.",
+   "desc": "A clock riding a light beam; its second hand slows down.",
+   "elements": [
+    {
+     "kind": "beam",
+     "x1": -100,
+     "y1": 700,
+     "x2": 2020,
+     "y2": 700,
+     "mode": "streakloop",
+     "time": 405.702,
+     "word": "Einstein's"
+    },
+    {
+     "kind": "clock",
+     "mode": "slowing",
+     "x": 960,
+     "y": 420,
+     "s": 0.8,
+     "time": 410.107,
+     "word": "slower"
+    },
+    {
+     "kind": "label",
+     "text": "SLOWER",
+     "c": "y",
+     "slot": "top",
+     "time": 410.107,
+     "word": "slower"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 405.702,
+     "word": "Einstein's"
+    },
+    {
+     "file": "tick",
+     "time": 410.107,
+     "word": "slower"
+    },
+    {
+     "file": "tick",
+     "time": 410.868,
+     "word": "ticks."
+    }
+   ],
+   "words": [
+    {
+     "w": "Einstein's",
+     "s": 405.732,
+     "e": 406.172
+    },
+    {
+     "w": "equations",
+     "s": 406.233,
+     "e": 406.793
+    },
+    {
+     "w": "say",
+     "s": 407.053,
+     "e": 407.294
+    },
+    {
+     "w": "the",
+     "s": 407.814,
+     "e": 407.914
+    },
+    {
+     "w": "closer",
+     "s": 407.934,
+     "e": 408.255
+    },
+    {
+     "w": "you",
+     "s": 408.275,
+     "e": 408.375
+    },
+    {
+     "w": "get",
+     "s": 408.415,
+     "e": 408.575
+    },
+    {
+     "w": "to",
+     "s": 408.595,
+     "e": 408.655
+    },
+    {
+     "w": "the",
+     "s": 408.695,
+     "e": 408.755
+    },
+    {
+     "w": "speed",
+     "s": 408.815,
+     "e": 409.056
+    },
+    {
+     "w": "of",
+     "s": 409.096,
+     "e": 409.156
+    },
+    {
+     "w": "light,",
+     "s": 409.216,
+     "e": 409.416
+    },
+    {
+     "w": "the",
+     "s": 409.977,
+     "e": 410.117
+    },
+    {
+     "w": "slower",
+     "s": 410.137,
+     "e": 410.417
+    },
+    {
+     "w": "your",
+     "s": 410.437,
+     "e": 410.577
+    },
+    {
+     "w": "clock",
+     "s": 410.618,
+     "e": 410.838
+    },
+    {
+     "w": "ticks.",
+     "s": 410.898,
+     "e": 411.218
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "start": 412.089,
+   "end": 415.393,
+   "text": "At the speed of light itself, it stops completely.",
+   "desc": "The clock's hand stops completely.",
+   "elements": [
+    {
+     "kind": "clock",
+     "mode": "stopped",
+     "s": 0.9,
+     "time": 412.209,
+     "word": "At"
+    },
+    {
+     "kind": "label",
+     "text": "STOPPED",
+     "c": "m",
+     "slot": "top",
+     "time": 413.571,
+     "word": "stops"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "time": 413.571,
+     "word": "stops"
+    }
+   ],
+   "words": [
+    {
+     "w": "At",
+     "s": 412.239,
+     "e": 412.299
+    },
+    {
+     "w": "the",
+     "s": 412.339,
+     "e": 412.42
+    },
+    {
+     "w": "speed",
+     "s": 412.46,
+     "e": 412.68
+    },
+    {
+     "w": "of",
+     "s": 412.7,
+     "e": 412.76
+    },
+    {
+     "w": "light",
+     "s": 412.82,
+     "e": 413.0
+    },
+    {
+     "w": "itself,",
+     "s": 413.04,
+     "e": 413.441
+    },
+    {
+     "w": "it",
+     "s": 413.521,
+     "e": 413.581
+    },
+    {
+     "w": "stops",
+     "s": 413.601,
+     "e": 413.881
+    },
+    {
+     "w": "completely.",
+     "s": 413.921,
+     "e": 414.442
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "start": 415.393,
+   "end": 416.474,
+   "text": "Not slow.",
+   "desc": "'NOT SLOW' sign.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "NOT SLOW",
+     "c": "y",
+     "size": 130,
+     "time": 415.513,
+     "word": "Not"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 415.513,
+     "word": "Not"
+    }
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "s": 415.543,
+     "e": 415.683
+    },
+    {
+     "w": "slow.",
+     "s": 415.743,
+     "e": 415.983
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "start": 416.474,
+   "end": 417.915,
+   "text": "Stopped.",
+   "desc": "Huge magenta 'STOPPED'.",
+   "elements": [
+    {
+     "kind": "big",
+     "text": "STOPPED",
+     "c": "m",
+     "size": 170,
+     "time": 416.594,
+     "word": "Stopped."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "freeze",
+     "vol": 0.6,
+     "time": 416.594,
+     "word": "Stopped."
+    },
+    {
+     "file": "buzz",
+     "time": 416.594,
+     "word": "Stopped."
+    }
+   ],
+   "words": [
+    {
+     "w": "Stopped.",
+     "s": 416.624,
+     "e": 416.944
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "start": 417.915,
+   "end": 425.899,
+   "text": "If light could have a point of view, leaving the Sun and landing in your eye would happen in the same instant, with zero time in between.",
+   "desc": "Sun on the left, your eye on the right; the beam connects them instantly; '0 TIME'.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 330,
+     "y": 520,
+     "c": "y",
+     "anim": "spin",
+     "time": 418.035,
+     "word": "If"
+    },
+    {
+     "kind": "eye",
+     "x": 1550,
+     "s": 0.6,
+     "time": 421.096,
+     "word": "eye"
+    },
+    {
+     "kind": "beam",
+     "x1": 470,
+     "y1": 520,
+     "x2": 1420,
+     "y2": 520,
+     "mode": "instant",
+     "time": 419.475,
+     "word": "leaving"
+    },
+    {
+     "kind": "label",
+     "text": "SAME INSTANT",
+     "c": "m",
+     "slot": "top",
+     "time": 422.397,
+     "word": "same"
+    },
+    {
+     "kind": "label",
+     "text": "0 TIME",
+     "c": "y",
+     "slot": "bottom",
+     "time": 423.838,
+     "word": "zero"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 418.755,
+     "word": "point"
+    },
+    {
+     "file": "whoosh",
+     "time": 419.475,
+     "word": "leaving"
+    },
+    {
+     "file": "ding",
+     "time": 422.397,
+     "word": "same"
+    },
+    {
+     "file": "buzz",
+     "time": 423.838,
+     "word": "zero"
+    }
+   ],
+   "words": [
+    {
+     "w": "If",
+     "s": 418.065,
+     "e": 418.145
+    },
+    {
+     "w": "light",
+     "s": 418.185,
+     "e": 418.345
+    },
+    {
+     "w": "could",
+     "s": 418.385,
+     "e": 418.505
+    },
+    {
+     "w": "have",
+     "s": 418.545,
+     "e": 418.645
+    },
+    {
+     "w": "a",
+     "s": 418.705,
+     "e": 418.745
+    },
+    {
+     "w": "point",
+     "s": 418.785,
+     "e": 419.005
+    },
+    {
+     "w": "of",
+     "s": 419.045,
+     "e": 419.105
+    },
+    {
+     "w": "view,",
+     "s": 419.165,
+     "e": 419.365
+    },
+    {
+     "w": "leaving",
+     "s": 419.505,
+     "e": 419.766
+    },
+    {
+     "w": "the",
+     "s": 419.806,
+     "e": 419.886
+    },
+    {
+     "w": "Sun",
+     "s": 419.966,
+     "e": 420.186
+    },
+    {
+     "w": "and",
+     "s": 420.246,
+     "e": 420.326
+    },
+    {
+     "w": "landing",
+     "s": 420.366,
+     "e": 420.726
+    },
+    {
+     "w": "in",
+     "s": 420.766,
+     "e": 420.806
+    },
+    {
+     "w": "your",
+     "s": 420.846,
+     "e": 420.986
+    },
+    {
+     "w": "eye",
+     "s": 421.126,
+     "e": 421.226
+    },
+    {
+     "w": "would",
+     "s": 421.767,
+     "e": 421.927
+    },
+    {
+     "w": "happen",
+     "s": 421.947,
+     "e": 422.187
+    },
+    {
+     "w": "in",
+     "s": 422.207,
+     "e": 422.267
+    },
+    {
+     "w": "the",
+     "s": 422.307,
+     "e": 422.387
+    },
+    {
+     "w": "same",
+     "s": 422.427,
+     "e": 422.607
+    },
+    {
+     "w": "instant,",
+     "s": 422.667,
+     "e": 423.048
+    },
+    {
+     "w": "with",
+     "s": 423.708,
+     "e": 423.828
+    },
+    {
+     "w": "zero",
+     "s": 423.868,
+     "e": 424.168
+    },
+    {
+     "w": "time",
+     "s": 424.228,
+     "e": 424.408
+    },
+    {
+     "w": "in",
+     "s": 424.468,
+     "e": 424.528
+    },
+    {
+     "w": "between.",
+     "s": 424.568,
+     "e": 424.949
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "start": 425.899,
+   "end": 430.062,
+   "text": "So the power you wanted has always belonged to one thing.",
+   "desc": "Your magenta lightning bolt flies over to the beam of light.",
+   "elements": [
+    {
+     "kind": "beam",
+     "x1": 900,
+     "y1": 540,
+     "x2": 1900,
+     "y2": 540,
+     "mode": "static",
+     "time": 426.019,
+     "word": "So"
+    },
+    {
+     "kind": "boltfly",
+     "time": 428.041,
+     "word": "belonged"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 428.041,
+     "word": "belonged"
+    },
+    {
+     "file": "sparkle",
+     "time": 428.701,
+     "word": "thing."
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "s": 426.049,
+     "e": 426.169
+    },
+    {
+     "w": "the",
+     "s": 426.189,
+     "e": 426.29
+    },
+    {
+     "w": "power",
+     "s": 426.33,
+     "e": 426.55
+    },
+    {
+     "w": "you",
+     "s": 426.59,
+     "e": 426.69
+    },
+    {
+     "w": "wanted",
+     "s": 426.73,
+     "e": 427.07
+    },
+    {
+     "w": "has",
+     "s": 427.61,
+     "e": 427.75
+    },
+    {
+     "w": "always",
+     "s": 427.79,
+     "e": 428.031
+    },
+    {
+     "w": "belonged",
+     "s": 428.071,
+     "e": 428.351
+    },
+    {
+     "w": "to",
+     "s": 428.391,
+     "e": 428.471
+    },
+    {
+     "w": "one",
+     "s": 428.571,
+     "e": 428.671
+    },
+    {
+     "w": "thing.",
+     "s": 428.731,
+     "e": 428.931
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "start": 430.062,
+   "end": 432.783,
+   "text": "And it's the exact thing you needed to see.",
+   "desc": "A light beam enters an eye.",
+   "elements": [
+    {
+     "kind": "eye",
+     "x": 1300,
+     "s": 0.8,
+     "time": 430.182,
+     "word": "And"
+    },
+    {
+     "kind": "beam",
+     "x1": 100,
+     "y1": 520,
+     "x2": 1150,
+     "y2": 520,
+     "mode": "travel",
+     "time": 430.682,
+     "word": "exact"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "ding",
+     "time": 431.683,
+     "word": "see."
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 430.212,
+     "e": 430.312
+    },
+    {
+     "w": "it's",
+     "s": 430.332,
+     "e": 430.492
+    },
+    {
+     "w": "the",
+     "s": 430.552,
+     "e": 430.652
+    },
+    {
+     "w": "exact",
+     "s": 430.712,
+     "e": 430.992
+    },
+    {
+     "w": "thing",
+     "s": 431.012,
+     "e": 431.152
+    },
+    {
+     "w": "you",
+     "s": 431.172,
+     "e": 431.272
+    },
+    {
+     "w": "needed",
+     "s": 431.292,
+     "e": 431.533
+    },
+    {
+     "w": "to",
+     "s": 431.573,
+     "e": 431.653
+    },
+    {
+     "w": "see.",
+     "s": 431.713,
+     "e": 431.933
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "start": 432.783,
+   "end": 436.286,
+   "text": "You didn't go blind because time stopped.",
+   "desc": "The eye with a magenta cross: 'BLIND'.",
+   "elements": [
+    {
+     "kind": "eye",
+     "s": 0.8,
+     "time": 432.903,
+     "word": "You"
+    },
+    {
+     "kind": "cross",
+     "s": 0.8,
+     "time": 433.404,
+     "word": "blind"
+    },
+    {
+     "kind": "label",
+     "text": "BLIND",
+     "c": "m",
+     "slot": "top",
+     "time": 433.404,
+     "word": "blind"
+    },
+    {
+     "kind": "clock",
+     "mode": "stopped",
+     "x": 1550,
+     "y": 300,
+     "s": 0.35,
+     "c": "m",
+     "time": 435.045,
+     "word": "stopped."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 433.404,
+     "word": "blind"
+    },
+    {
+     "file": "freeze",
+     "vol": 0.5,
+     "time": 435.045,
+     "word": "stopped."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 432.933,
+     "e": 433.014
+    },
+    {
+     "w": "didn't",
+     "s": 433.054,
+     "e": 433.214
+    },
+    {
+     "w": "go",
+     "s": 433.254,
+     "e": 433.394
+    },
+    {
+     "w": "blind",
+     "s": 433.434,
+     "e": 433.754
+    },
+    {
+     "w": "because",
+     "s": 434.474,
+     "e": 434.735
+    },
+    {
+     "w": "time",
+     "s": 434.795,
+     "e": 435.015
+    },
+    {
+     "w": "stopped.",
+     "s": 435.075,
+     "e": 435.415
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "start": 436.286,
+   "end": 443.348,
+   "text": "You went blind because stopped time is where light lives, and light doesn't give tours.",
+   "desc": "A beam of light with a sign 'LIGHT LIVES HERE', then 'NO TOURS'.",
+   "elements": [
+    {
+     "kind": "beam",
+     "x1": -100,
+     "y1": 770,
+     "x2": 2020,
+     "y2": 770,
+     "mode": "static",
+     "time": 436.406,
+     "word": "You"
+    },
+    {
+     "kind": "label",
+     "text": "LIGHT LIVES HERE",
+     "c": "y",
+     "slot": "top",
+     "time": 439.988,
+     "word": "lives,"
+    },
+    {
+     "kind": "big",
+     "text": "NO TOURS",
+     "c": "m",
+     "size": 120,
+     "time": 441.669,
+     "word": "tours."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 439.988,
+     "word": "lives,"
+    },
+    {
+     "file": "wrong",
+     "vol": 0.5,
+     "time": 441.669,
+     "word": "tours."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 436.436,
+     "e": 436.536
+    },
+    {
+     "w": "went",
+     "s": 436.556,
+     "e": 436.736
+    },
+    {
+     "w": "blind",
+     "s": 436.936,
+     "e": 437.336
+    },
+    {
+     "w": "because",
+     "s": 437.876,
+     "e": 438.197
+    },
+    {
+     "w": "stopped",
+     "s": 438.257,
+     "e": 438.557
+    },
+    {
+     "w": "time",
+     "s": 438.637,
+     "e": 438.897
+    },
+    {
+     "w": "is",
+     "s": 439.457,
+     "e": 439.517
+    },
+    {
+     "w": "where",
+     "s": 439.557,
+     "e": 439.718
+    },
+    {
+     "w": "light",
+     "s": 439.778,
+     "e": 439.978
+    },
+    {
+     "w": "lives,",
+     "s": 440.018,
+     "e": 440.278
+    },
+    {
+     "w": "and",
+     "s": 440.878,
+     "e": 440.978
+    },
+    {
+     "w": "light",
+     "s": 441.018,
+     "e": 441.218
+    },
+    {
+     "w": "doesn't",
+     "s": 441.238,
+     "e": 441.479
+    },
+    {
+     "w": "give",
+     "s": 441.519,
+     "e": 441.659
+    },
+    {
+     "w": "tours.",
+     "s": 441.699,
+     "e": 441.979
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "start": 443.348,
+   "end": 445.089,
+   "text": "Back in the kitchen.",
+   "desc": "The kitchen flickers back on.",
+   "elements": [
+    {
+     "kind": "kitchen",
+     "time": 443.468,
+     "word": "Back"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 443.868,
+     "word": "kitchen."
+    }
+   ],
+   "words": [
+    {
+     "w": "Back",
+     "s": 443.498,
+     "e": 443.658
+    },
+    {
+     "w": "in",
+     "s": 443.698,
+     "e": 443.758
+    },
+    {
+     "w": "the",
+     "s": 443.778,
+     "e": 443.858
+    },
+    {
+     "w": "kitchen.",
+     "s": 443.898,
+     "e": 444.239
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "start": 445.089,
+   "end": 448.672,
+   "text": "The mug hits the tiles and breaks into three pieces.",
+   "desc": "The mug hits the floor and breaks into three pieces.",
+   "elements": [
+    {
+     "kind": "mug",
+     "mode": "break",
+     "s": 1.3,
+     "time": 445.209,
+     "word": "The"
+    },
+    {
+     "kind": "label",
+     "text": "3 PIECES",
+     "c": "y",
+     "slot": "top",
+     "time": 446.931,
+     "word": "three"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "crack",
+     "vol": 0.6,
+     "time": 445.51,
+     "word": "hits"
+    },
+    {
+     "file": "clink",
+     "time": 446.39,
+     "word": "breaks"
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 445.239,
+     "e": 445.32
+    },
+    {
+     "w": "mug",
+     "s": 445.34,
+     "e": 445.52
+    },
+    {
+     "w": "hits",
+     "s": 445.54,
+     "e": 445.74
+    },
+    {
+     "w": "the",
+     "s": 445.78,
+     "e": 445.88
+    },
+    {
+     "w": "tiles",
+     "s": 445.92,
+     "e": 446.26
+    },
+    {
+     "w": "and",
+     "s": 446.3,
+     "e": 446.38
+    },
+    {
+     "w": "breaks",
+     "s": 446.42,
+     "e": 446.681
+    },
+    {
+     "w": "into",
+     "s": 446.721,
+     "e": 446.901
+    },
+    {
+     "w": "three",
+     "s": 446.961,
+     "e": 447.161
+    },
+    {
+     "w": "pieces.",
+     "s": 447.221,
+     "e": 447.601
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "start": 448.672,
+   "end": 450.434,
+   "text": "You saved nothing.",
+   "desc": "You shrug; 'SAVED: 0'.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "shrug",
+     "time": 448.792,
+     "word": "You"
+    },
+    {
+     "kind": "label",
+     "text": "SAVED: 0",
+     "c": "y",
+     "slot": "top",
+     "time": 449.233,
+     "word": "nothing."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "boing",
+     "time": 449.233,
+     "word": "nothing."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 448.822,
+     "e": 448.942
+    },
+    {
+     "w": "saved",
+     "s": 448.982,
+     "e": 449.203
+    },
+    {
+     "w": "nothing.",
+     "s": 449.263,
+     "e": 449.563
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "start": 450.434,
+   "end": 455.958,
+   "text": "The bus leaves without you, while you stand there gasping in one sock.",
+   "desc": "The bus pulls away; you stand panting in one magenta sock.",
+   "elements": [
+    {
+     "kind": "bus",
+     "mode": "out",
+     "time": 450.694,
+     "word": "bus"
+    },
+    {
+     "kind": "stick",
+     "pose": "pant",
+     "x": 520,
+     "time": 452.896,
+     "word": "while"
+    },
+    {
+     "kind": "sock",
+     "x": 520,
+     "time": 454.357,
+     "word": "sock."
+    },
+    {
+     "kind": "label",
+     "text": "ONE SOCK",
+     "c": "m",
+     "slot": "bl",
+     "time": 454.357,
+     "word": "sock."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "horn",
+     "vol": 0.4,
+     "time": 450.694,
+     "word": "bus"
+    },
+    {
+     "file": "whoosh",
+     "time": 450.934,
+     "word": "leaves"
+    },
+    {
+     "file": "boing",
+     "time": 454.357,
+     "word": "sock."
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 450.584,
+     "e": 450.684
+    },
+    {
+     "w": "bus",
+     "s": 450.724,
+     "e": 450.924
+    },
+    {
+     "w": "leaves",
+     "s": 450.964,
+     "e": 451.164
+    },
+    {
+     "w": "without",
+     "s": 451.204,
+     "e": 451.504
+    },
+    {
+     "w": "you,",
+     "s": 451.545,
+     "e": 451.685
+    },
+    {
+     "w": "while",
+     "s": 452.926,
+     "e": 453.046
+    },
+    {
+     "w": "you",
+     "s": 453.086,
+     "e": 453.186
+    },
+    {
+     "w": "stand",
+     "s": 453.206,
+     "e": 453.406
+    },
+    {
+     "w": "there",
+     "s": 453.446,
+     "e": 453.606
+    },
+    {
+     "w": "gasping",
+     "s": 453.666,
+     "e": 454.047
+    },
+    {
+     "w": "in",
+     "s": 454.067,
+     "e": 454.127
+    },
+    {
+     "w": "one",
+     "s": 454.207,
+     "e": 454.347
+    },
+    {
+     "w": "sock.",
+     "s": 454.387,
+     "e": 454.667
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "start": 455.958,
+   "end": 458.48,
+   "text": "So that's stopping time in one line.",
+   "desc": "A single neon line draws across the screen.",
+   "elements": [
+    {
+     "kind": "line",
+     "time": 457.299,
+     "word": "line."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "vol": 0.6,
+     "time": 457.299,
+     "word": "line."
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "s": 456.108,
+     "e": 456.208
+    },
+    {
+     "w": "that's",
+     "s": 456.228,
+     "e": 456.408
+    },
+    {
+     "w": "stopping",
+     "s": 456.428,
+     "e": 456.749
+    },
+    {
+     "w": "time",
+     "s": 456.789,
+     "e": 457.009
+    },
+    {
+     "w": "in",
+     "s": 457.029,
+     "e": 457.109
+    },
+    {
+     "w": "one",
+     "s": 457.189,
+     "e": 457.289
+    },
+    {
+     "w": "line.",
+     "s": 457.329,
+     "e": 457.569
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "start": 458.48,
+   "end": 464.56,
+   "text": "Blind, deaf, breathless, and over in fourteen seconds.",
+   "desc": "Four icons light up in turn: crossed eye, crossed ear, crossed lungs, a 14-second timer.",
+   "elements": [
+    {
+     "kind": "summary",
+     "time": 458.6,
+     "word": "Blind,"
+    },
+    {
+     "kind": "label",
+     "text": "14 SECONDS",
+     "c": "y",
+     "slot": "bottom",
+     "time": 462.343,
+     "word": "fourteen"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "buzz",
+     "time": 458.6,
+     "word": "Blind,"
+    },
+    {
+     "file": "buzz",
+     "time": 459.481,
+     "word": "deaf,"
+    },
+    {
+     "file": "buzz",
+     "time": 460.502,
+     "word": "breathless,"
+    },
+    {
+     "file": "ding",
+     "time": 462.343,
+     "word": "fourteen"
+    }
+   ],
+   "words": [
+    {
+     "w": "Blind,",
+     "s": 458.63,
+     "e": 458.97
+    },
+    {
+     "w": "deaf,",
+     "s": 459.511,
+     "e": 459.771
+    },
+    {
+     "w": "breathless,",
+     "s": 460.532,
+     "e": 461.032
+    },
+    {
+     "w": "and",
+     "s": 461.853,
+     "e": 461.933
+    },
+    {
+     "w": "over",
+     "s": 462.013,
+     "e": 462.193
+    },
+    {
+     "w": "in",
+     "s": 462.233,
+     "e": 462.313
+    },
+    {
+     "w": "fourteen",
+     "s": 462.373,
+     "e": 462.774
+    },
+    {
+     "w": "seconds.",
+     "s": 462.834,
+     "e": 463.194
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "start": 464.56,
+   "end": 466.562,
+   "text": "You can't stop time.",
+   "desc": "A clock ticking normally.",
+   "elements": [
+    {
+     "kind": "clock",
+     "mode": "tick",
+     "time": 464.68,
+     "word": "You"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "tick",
+     "time": 464.8,
+     "word": "can't"
+    },
+    {
+     "file": "tick",
+     "time": 465.321,
+     "word": "time."
+    }
+   ],
+   "words": [
+    {
+     "w": "You",
+     "s": 464.71,
+     "e": 464.81
+    },
+    {
+     "w": "can't",
+     "s": 464.83,
+     "e": 465.05
+    },
+    {
+     "w": "stop",
+     "s": 465.09,
+     "e": 465.311
+    },
+    {
+     "w": "time.",
+     "s": 465.351,
+     "e": 465.631
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "start": 466.562,
+   "end": 468.523,
+   "text": "But you can stop for a minute.",
+   "desc": "You sit calmly; '1 MINUTE'.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "sit",
+     "time": 466.682,
+     "word": "But"
+    },
+    {
+     "kind": "label",
+     "text": "1 MINUTE",
+     "c": "y",
+     "slot": "top",
+     "time": 467.462,
+     "word": "minute."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "pop",
+     "time": 467.462,
+     "word": "minute."
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "s": 466.712,
+     "e": 466.812
+    },
+    {
+     "w": "you",
+     "s": 466.832,
+     "e": 466.912
+    },
+    {
+     "w": "can",
+     "s": 466.932,
+     "e": 467.052
+    },
+    {
+     "w": "stop",
+     "s": 467.092,
+     "e": 467.272
+    },
+    {
+     "w": "for",
+     "s": 467.312,
+     "e": 467.412
+    },
+    {
+     "w": "a",
+     "s": 467.432,
+     "e": 467.452
+    },
+    {
+     "w": "minute.",
+     "s": 467.492,
+     "e": 467.712
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "start": 468.523,
+   "end": 471.265,
+   "text": "Go outside today and stand in the sun.",
+   "desc": "You stand outside under a big glowing sun.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 1450,
+     "y": 280,
+     "c": "y",
+     "anim": "spin",
+     "s": 1.2,
+     "time": 468.643,
+     "word": "Go"
+    },
+    {
+     "kind": "stick",
+     "pose": "armsup",
+     "x": 760,
+     "time": 468.743,
+     "word": "outside"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 470.044,
+     "word": "sun."
+    },
+    {
+     "file": "pop",
+     "time": 468.743,
+     "word": "outside"
+    }
+   ],
+   "words": [
+    {
+     "w": "Go",
+     "s": 468.673,
+     "e": 468.753
+    },
+    {
+     "w": "outside",
+     "s": 468.773,
+     "e": 469.153
+    },
+    {
+     "w": "today",
+     "s": 469.193,
+     "e": 469.414
+    },
+    {
+     "w": "and",
+     "s": 469.454,
+     "e": 469.534
+    },
+    {
+     "w": "stand",
+     "s": 469.574,
+     "e": 469.814
+    },
+    {
+     "w": "in",
+     "s": 469.854,
+     "e": 469.914
+    },
+    {
+     "w": "the",
+     "s": 469.954,
+     "e": 470.034
+    },
+    {
+     "w": "sun.",
+     "s": 470.074,
+     "e": 470.314
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "start": 471.265,
+   "end": 479.672,
+   "text": "That light crossed a hundred and fifty million kilometers of empty space to reach you, and from its point of view, the trip took no time at all.",
+   "desc": "Light travels from the Sun across empty space to you; '150 MILLION KM'; then '0 TIME' from its view.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "sun",
+     "x": 260,
+     "y": 500,
+     "c": "y",
+     "anim": "spin",
+     "time": 471.385,
+     "word": "That"
+    },
+    {
+     "kind": "stars",
+     "time": 474.007,
+     "word": "empty"
+    },
+    {
+     "kind": "stick",
+     "pose": "stand",
+     "x": 1620,
+     "s": 0.8,
+     "time": 474.768,
+     "word": "reach"
+    },
+    {
+     "kind": "beam",
+     "x1": 400,
+     "y1": 500,
+     "x2": 1520,
+     "y2": 500,
+     "mode": "travel",
+     "time": 471.826,
+     "word": "crossed"
+    },
+    {
+     "kind": "label",
+     "text": "150 MILLION KM",
+     "c": "y",
+     "slot": "top",
+     "time": 472.561,
+     "word": "hundred"
+    },
+    {
+     "kind": "label",
+     "text": "0 TIME",
+     "c": "m",
+     "slot": "bottom",
+     "time": 478.05,
+     "word": "no"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "whoosh",
+     "time": 471.826,
+     "word": "crossed"
+    },
+    {
+     "file": "ding",
+     "time": 472.561,
+     "word": "hundred"
+    },
+    {
+     "file": "sparkle",
+     "vol": 0.4,
+     "time": 474.007,
+     "word": "empty"
+    },
+    {
+     "file": "ding",
+     "time": 478.05,
+     "word": "no"
+    }
+   ],
+   "words": [
+    {
+     "w": "That",
+     "s": 471.415,
+     "e": 471.555
+    },
+    {
+     "w": "light",
+     "s": 471.615,
+     "e": 471.816
+    },
+    {
+     "w": "crossed",
+     "s": 471.856,
+     "e": 472.516
+    },
+    {
+     "w": "a",
+     "s": 472.576,
+     "e": 472.591
+    },
+    {
+     "w": "hundred",
+     "s": 472.591,
+     "e": 472.606
+    },
+    {
+     "w": "and",
+     "s": 472.606,
+     "e": 472.621
+    },
+    {
+     "w": "fifty",
+     "s": 472.621,
+     "e": 472.636
+    },
+    {
+     "w": "million",
+     "s": 473.056,
+     "e": 473.317
+    },
+    {
+     "w": "kilometers",
+     "s": 473.357,
+     "e": 473.837
+    },
+    {
+     "w": "of",
+     "s": 473.897,
+     "e": 473.977
+    },
+    {
+     "w": "empty",
+     "s": 474.037,
+     "e": 474.277
+    },
+    {
+     "w": "space",
+     "s": 474.317,
+     "e": 474.598
+    },
+    {
+     "w": "to",
+     "s": 474.638,
+     "e": 474.738
+    },
+    {
+     "w": "reach",
+     "s": 474.798,
+     "e": 474.998
+    },
+    {
+     "w": "you,",
+     "s": 475.038,
+     "e": 475.178
+    },
+    {
+     "w": "and",
+     "s": 475.919,
+     "e": 475.999
+    },
+    {
+     "w": "from",
+     "s": 476.039,
+     "e": 476.139
+    },
+    {
+     "w": "its",
+     "s": 476.179,
+     "e": 476.279
+    },
+    {
+     "w": "point",
+     "s": 476.339,
+     "e": 476.539
+    },
+    {
+     "w": "of",
+     "s": 476.579,
+     "e": 476.639
+    },
+    {
+     "w": "view,",
+     "s": 476.679,
+     "e": 476.879
+    },
+    {
+     "w": "the",
+     "s": 477.48,
+     "e": 477.58
+    },
+    {
+     "w": "trip",
+     "s": 477.6,
+     "e": 477.82
+    },
+    {
+     "w": "took",
+     "s": 477.86,
+     "e": 478.02
+    },
+    {
+     "w": "no",
+     "s": 478.08,
+     "e": 478.22
+    },
+    {
+     "w": "time",
+     "s": 478.26,
+     "e": 478.441
+    },
+    {
+     "w": "at",
+     "s": 478.481,
+     "e": 478.561
+    },
+    {
+     "w": "all.",
+     "s": 478.641,
+     "e": 478.761
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "start": 479.672,
+   "end": 482.554,
+   "text": "Enjoy it while it's still moving.",
+   "desc": "You with arms up as warm light particles stream past.",
+   "elements": [
+    {
+     "kind": "stick",
+     "pose": "armsup",
+     "time": 479.792,
+     "word": "Enjoy"
+    },
+    {
+     "kind": "photons",
+     "mode": "flow",
+     "x1": 0,
+     "x2": 1920,
+     "y": 400,
+     "time": 481.113,
+     "word": "moving."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "sparkle",
+     "time": 481.113,
+     "word": "moving."
+    }
+   ],
+   "words": [
+    {
+     "w": "Enjoy",
+     "s": 479.822,
+     "e": 480.122
+    },
+    {
+     "w": "it",
+     "s": 480.182,
+     "e": 480.242
+    },
+    {
+     "w": "while",
+     "s": 480.582,
+     "e": 480.722
+    },
+    {
+     "w": "it's",
+     "s": 480.762,
+     "e": 480.882
+    },
+    {
+     "w": "still",
+     "s": 480.902,
+     "e": 481.103
+    },
+    {
+     "w": "moving.",
+     "s": 481.143,
+     "e": 481.443
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "start": 482.554,
+   "end": 485.896,
+   "text": "If this broke your brain a little, subscribe.",
+   "desc": "A brain with a crack; then a big neon SUBSCRIBE button.",
+   "elements": [
+    {
+     "kind": "icon",
+     "name": "brain",
+     "x": 600,
+     "y": 520,
+     "c": "m",
+     "time": 482.934,
+     "word": "broke"
+    },
+    {
+     "kind": "subscribe",
+     "time": 484.575,
+     "word": "subscribe."
+    }
+   ],
+   "sfx": [
+    {
+     "file": "crack",
+     "vol": 0.4,
+     "time": 482.934,
+     "word": "broke"
+    },
+    {
+     "file": "click",
+     "time": 484.575,
+     "word": "subscribe."
+    },
+    {
+     "file": "buzz",
+     "time": 484.575,
+     "word": "subscribe."
+    }
+   ],
+   "words": [
+    {
+     "w": "If",
+     "s": 482.704,
+     "e": 482.764
+    },
+    {
+     "w": "this",
+     "s": 482.784,
+     "e": 482.924
+    },
+    {
+     "w": "broke",
+     "s": 482.964,
+     "e": 483.144
+    },
+    {
+     "w": "your",
+     "s": 483.164,
+     "e": 483.264
+    },
+    {
+     "w": "brain",
+     "s": 483.304,
+     "e": 483.525
+    },
+    {
+     "w": "a",
+     "s": 483.565,
+     "e": 483.585
+    },
+    {
+     "w": "little,",
+     "s": 483.625,
+     "e": 483.885
+    },
+    {
+     "w": "subscribe.",
+     "s": 484.605,
+     "e": 485.126
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "start": 485.896,
+   "end": 492.751,
+   "text": "And if anyone asks what stopping time was like, tell them it's like opening the fridge and the light never coming on.",
+   "desc": "A fridge opens; the light inside never comes on (it sputters and fails).",
+   "elements": [
+    {
+     "kind": "fridge",
+     "time": 489.639,
+     "word": "opening"
+    },
+    {
+     "kind": "label",
+     "text": "NO LIGHT",
+     "c": "m",
+     "slot": "top",
+     "time": 490.9,
+     "word": "never"
+    }
+   ],
+   "sfx": [
+    {
+     "file": "click",
+     "time": 489.639,
+     "word": "opening"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.5,
+     "time": 490.9,
+     "word": "never"
+    },
+    {
+     "file": "powerdown",
+     "vol": 0.4,
+     "time": 491.14,
+     "word": "coming"
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "s": 486.046,
+     "e": 486.167
+    },
+    {
+     "w": "if",
+     "s": 486.207,
+     "e": 486.267
+    },
+    {
+     "w": "anyone",
+     "s": 486.327,
+     "e": 486.607
+    },
+    {
+     "w": "asks",
+     "s": 486.687,
+     "e": 486.907
+    },
+    {
+     "w": "what",
+     "s": 487.087,
+     "e": 487.247
+    },
+    {
+     "w": "stopping",
+     "s": 487.307,
+     "e": 487.628
+    },
+    {
+     "w": "time",
+     "s": 487.668,
+     "e": 487.868
+    },
+    {
+     "w": "was",
+     "s": 487.888,
+     "e": 488.008
+    },
+    {
+     "w": "like,",
+     "s": 488.048,
+     "e": 488.268
+    },
+    {
+     "w": "tell",
+     "s": 488.929,
+     "e": 489.069
+    },
+    {
+     "w": "them",
+     "s": 489.089,
+     "e": 489.189
+    },
+    {
+     "w": "it's",
+     "s": 489.229,
+     "e": 489.349
+    },
+    {
+     "w": "like",
+     "s": 489.369,
+     "e": 489.529
+    },
+    {
+     "w": "opening",
+     "s": 489.669,
+     "e": 489.989
+    },
+    {
+     "w": "the",
+     "s": 490.009,
+     "e": 490.09
+    },
+    {
+     "w": "fridge",
+     "s": 490.13,
+     "e": 490.39
+    },
+    {
+     "w": "and",
+     "s": 490.43,
+     "e": 490.53
+    },
+    {
+     "w": "the",
+     "s": 490.55,
+     "e": 490.63
+    },
+    {
+     "w": "light",
+     "s": 490.69,
+     "e": 490.87
+    },
+    {
+     "w": "never",
+     "s": 490.93,
+     "e": 491.13
+    },
+    {
+     "w": "coming",
+     "s": 491.17,
+     "e": 491.411
+    },
+    {
+     "w": "on.",
+     "s": 491.491,
+     "e": 491.551
+    }
+   ]
+  }
+ ]
+}

@@ -1,9 +1,24 @@
+import { Composition } from "remotion";
 import { MyComposition } from "./Composition";
+import { CaptionDemo } from "./CaptionDemo";
+import { StyleTest, CLIP_SECONDS } from "./styletests/StyleTest";
+import { StopTime, TOTAL_FRAMES, FPS } from "./video/StopTime";
+import { ProfileA, ProfileB, ProfileC } from "./video/Profile";
+import { Banner } from "./video/Banner";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="StopTime" component={StopTime} durationInFrames={TOTAL_FRAMES} fps={FPS} width={1920} height={1080} />
+      <Composition id="ProfileA" component={ProfileA} durationInFrames={1} fps={30} width={800} height={800} />
+      <Composition id="ProfileB" component={ProfileB} durationInFrames={1} fps={30} width={800} height={800} />
+      <Composition id="ProfileC" component={ProfileC} durationInFrames={1} fps={30} width={800} height={800} />
+      <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
       <MyComposition />
+      <Composition id="CaptionDemo" component={CaptionDemo} durationInFrames={165} fps={30} width={1920} height={1080} />
+      <Composition id="StyleBlueprint" component={StyleTest} defaultProps={{ look: "blueprint" as const }} durationInFrames={CLIP_SECONDS * 30} fps={30} width={1920} height={1080} />
+      <Composition id="StylePaper" component={StyleTest} defaultProps={{ look: "paper" as const }} durationInFrames={CLIP_SECONDS * 30} fps={30} width={1920} height={1080} />
+      <Composition id="StyleNeon" component={StyleTest} defaultProps={{ look: "neon" as const }} durationInFrames={CLIP_SECONDS * 30} fps={30} width={1920} height={1080} />
     </>
   );
 };
