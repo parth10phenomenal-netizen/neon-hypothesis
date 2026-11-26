@@ -133,13 +133,13 @@ S(54, "You push a frozen cube; it slides, then stays put.", E("stick", "You", po
   X("pop", "You"), X("whoosh", "push", 0.6), X("thump", "never", 0.5))
 S(55, "Push: the cube moves.", E("stick", "Push", pose="push", x=620), E("block", "move", mode="push"), X("whoosh", "move", 0.6))
 S(56, "You let go: the cube stops dead.", E("stick", "Let", pose="stand", x=560), E("block", "stop", mode="stopdead"), L("STOP DEAD", "stop", "m", "top"), X("thump", "stop", 0.6))
-S(57, "The rule sign glows, then a magenta price tag 'COST'.", L("THE RULE", "Remember", "y", "top"), E("icon", "cost", name="tag", x=960, y=560, c="m", anim="swing", s=1.6),
+S(57, "The rule sign glows, then a magenta price tag 'COST'.", L("THE RULE", "Remember", "y", "top"), E("icon", "because", name="tag", x=960, y=560, c="m", anim="swing", s=1.6),
   X("buzz", "Remember"), X("ding", "cost"))
 S(58, "A neon stopwatch appears.", E("stopwatch", "Let's", n="00"), X("tick", "second"), X("tick", "second#2"))
 S(59, "Stopwatch shows a big '0'.", E("stopwatch", "Second", n="0"), L("SECOND ZERO", "zero", "y", "top"), X("tick", "Second"), X("buzz", "zero"))
 S(60, "Total darkness; one faint word.", L("DARKNESS", "Darkness", "c", "center", 60), X("powerdown", "Darkness", 0.5))
 S(61, "A bedroom window with a dim moon; an eye's pupil slowly widens.",
-  E("icon", "Not", name="window", x=600, y=480, c="c", dim=True), E("eye", "eyes", x=1350, s=0.6, pupil="widen", anim="widen"), X("pop", "Not", 0.5), X("pop", "adjust", 0.5))
+  E("icon", "Not", name="window", x=600, y=480, c="c", dim=True), E("eye", "darkness", x=1350, s=0.6, pupil="widen", anim="widen"), X("pop", "Not", 0.5), X("pop", "adjust", 0.5))
 S(62, "The pupil stays wide; a magenta cross over it.", E("eye", "There's", s=0.8, pupil="wide"), E("cross", "nothing", s=0.8), X("wrong", "nothing", 0.5))
 S(63, "Black: '0 LIGHT' then 'EVERYWHERE'.", L("0 LIGHT", "Zero", "y", "center", 110), L("EVERYWHERE", "everywhere", "c", "bottom", 60), L("ALL AT ONCE", "all", "m", "top", 60), X("buzz", "Zero"), X("buzz", "everywhere", 0.4), X("buzz", "all", 0.4))
 S(64, "Stopwatch '1'.", E("stopwatch", "Second", n="1"), X("tick", "Second"), X("tick", "one"))
@@ -180,7 +180,7 @@ S(87, "'1966'; a vacuum chamber with a suited test subject; his hose pops loose 
   L("1966", "1966", "y", "tl", 90), L("NASA", "NASA", "c", "tr"), E("icon", "subject", name="helmet", x=1500, y=560, c="c", s=0.6), E("chamber", "inside"), L("JIM LEBLANC", "LeBlanc", "c", "bl"), E("hose", "hose", looseAt="loose"),
   X("buzz", "1966"), X("buzz", "NASA", 0.4), X("pop", "inside"), X("pop", "LeBlanc"), X("pop", "hose", 0.4), X("hiss", "loose", 0.6))
 S(88, "A timer counts up from 0 to 14 seconds.", E("timer", "He", to=14), L("CONSCIOUS", "conscious", "c", "top"), X("tick", "stayed"), X("tick", "conscious"), X("ding", "fourteen"))
-S(89, "A tongue with bubbles rising off it.", E("icon", "His", name="tongue", x=960, y=600, c="m"), E("bubbles", "bubble"), L("LAST MEMORY", "memory", "y", "top"),
+S(89, "A tongue with bubbles rising off it.", E("icon", "His", name="tongue", x=960, y=600, c="m"), E("bubbles", "saliva"), L("LAST MEMORY", "memory", "y", "top"),
   X("pop", "His"), X("buzz", "memory"), X("bubble", "bubble"))
 S(90, "A thermometer at 37 °C next to water that boils.", E("icon", "Because", name="thermo", x=700, y=540, c="y"), L("37 °C", "body", "y", "left"), E("pot", "water"), E("bubbles", "boils", x=1250, y=500),
   X("pop", "Because"), X("bubble", "boils"), X("buzz", "body", 0.4))
@@ -201,13 +201,13 @@ S(99, "The clock's second hand starts again; light flashes back.", E("clock", "T
 S(100, "You with a big question mark: what does it feel like?", E("stick", "So", pose="shrug"), L("FEEL LIKE?", "feel", "y", "top"), X("pop", "So"), X("buzz", "feel"))
 S(101, "A film frame with slow-motion trails, crossed out.", E("icon", "It's", name="film", x=960, y=540, c="c"), E("cross", "slow-motion"), X("pop", "It's"), X("wrong", "slow-motion", 0.5))
 S(102, "Your outline goes dark outside while a light stays on inside your chest; an OFF/ON switch.",
-  E("stick", "It's", pose="stand", outerDim="off"), E("icon", "inside", name="glow", x=960, y=520, c="m", anim="pulse", s=0.4), L("OFF", "off", "c", "tl"), L("ON", "on", "m", "tr"),
+  E("stick", "It's", pose="stand", outerDim="off"), E("icon", "still", name="glow", x=960, y=520, c="m", anim="pulse", s=0.4), L("OFF", "off", "c", "tl"), L("ON", "on", "m", "tr"),
   X("click", "off"), X("click", "on"))
 S(103, "Light bulb, crossed out.", E("icon", "No", name="bulb", x=960, y=520, c="y", cross=True), X("buzz", "light", 0.4))
 S(104, "Speaker, crossed out.", E("icon", "No", name="speaker", x=960, y=520, c="c", cross=True), X("buzz", "sound", 0.4))
 S(105, "Lungs, crossed out.", E("lungs", "No", mode="still", cross=True), X("buzz", "air", 0.4))
 S(106, "You alone; your heart pulses; panic lines grow; darkness closes in around you.",
-  E("stick", "Just", pose="armsup"), E("heart", "heartbeat", x=960, y=460, s=0.3), E("panic", "panic"), E("dark", "darkness", level=0.6, vignette=True),
+  E("stick", "Just", pose="armsup"), L("ALONE", "you", "c", "tl"), E("heart", "heartbeat", x=960, y=460, s=0.3), E("panic", "panic"), E("dark", "darkness", level=0.6, vignette=True),
   X("pop", "Just"), X("thump", "heartbeat"), X("alarm", "panic", 0.25), X("powerdown", "darkness", 0.4))
 S(107, "'THE STING' sign with a sharp spike.", E("big", "stings", text="THE STING", c="m", size=130), X("buzz", "stings"))
 S(108, "A crowd of frozen stickmen facing away; nobody noticed.", E("crowd", "Nobody"), L("NOBODY SAW", "saw", "y", "top"), X("pop", "Nobody"), X("buzz", "saw"))
@@ -223,13 +223,13 @@ S(115, "Two clocks: one on a speeding rocket ticks slower; one next to a heavy p
   E("icon", "Einstein", name="rocket", x=560, y=560, c="c", anim="float"), E("clock", "faster", mode="slow", x=560, y=300, s=0.4),
   E("icon", "heavy", name="planet", x=1360, y=580, c="m"), E("clock", "heavy", mode="slow", x=1360, y=300, s=0.4), L("SLOWER", "slower", "y", "bottom"),
   X("buzz", "Einstein"), X("whoosh", "faster"), X("thump", "heavy", 0.6))
-S(116, "'1971'; an airliner carrying a clock flies around the globe.", L("1971", "1971", "y", "tl", 90), E("earth", "flew", plane=True), X("buzz", "1971"), X("whoosh", "flew"), X("pop", "clocks"))
+S(116, "'1971'; an airliner carrying a clock flies around the globe.", L("1971", "1971", "y", "tl", 90), E("earth", "scientists", plane=True), X("buzz", "1971"), X("whoosh", "flew"), X("pop", "clocks"))
 S(117, "Two clocks side by side with a magenta '≠' between them.", E("clockpair", "When"), E("big", "agreed", text="≠", c="m", size=200), X("pop", "When"), X("wrong", "agreed", 0.5))
-S(118, "'BILLIONTHS OF A SECOND', then a check mark for 'as predicted'.", L("BILLIONTHS OF A SECOND", "billionths", "y", "top", 70), E("icon", "predicted", name="check", x=960, y=580, c="c", s=1.4, anim="pulse"), X("buzz", "billionths"), X("ding", "predicted"))
+S(118, "'BILLIONTHS OF A SECOND', then a check mark for 'as predicted'.", L("BILLIONTHS OF A SECOND", "billionths", "y", "top", 70), E("icon", "almost", name="check", x=960, y=580, c="c", s=1.4, anim="pulse"), X("buzz", "billionths"), X("ding", "predicted"))
 S(119, "A GPS satellite orbits Earth; '+38 µs / DAY'.", E("earth", "The", sat=True), L("+38 µs / DAY", "thirty-eight", "y", "top"), X("pop", "satellites"), X("ding", "thirty-eight"))
 S(120, "A phone map; the location pin drifts away; '10+ KM / DAY'.", E("mapdrift", "If"), L("10+ KM / DAY", "ten", "y", "top"), X("pop", "map"), X("whoosh", "drift"), X("buzz", "ten"))
 S(121, "'2010'; two clocks, one raised on a 33 cm ruler, ticking faster.",
-  L("2010", "2010", "y", "tl", 90), E("clockpair", "clock", raised=True), L("33 CM", "thirty-three", "y", "br"),
+  L("2010", "2010", "y", "tl", 90), E("clockpair", "showed", raised=True), L("33 CM", "thirty-three", "y", "br"),
   X("buzz", "2010"), X("pop", "raised"), X("tick", "ticks"))
 S(122, "You with a small clock at your head ticking faster than one at your feet.",
   E("stick", "Which", pose="stand"), E("clock", "head", mode="fast", x=1180, y=280, s=0.3), E("clock", "feet", mode="tick", x=1180, y=860, s=0.3),
@@ -272,8 +272,8 @@ S(145, "Light travels from the Sun across empty space to you; '150 MILLION KM'; 
   X("whoosh", "crossed"), X("ding", "hundred"), X("sparkle", "empty", 0.4), X("ding", "no"))
 S(146, "You with arms up as warm light particles stream past.", E("stick", "Enjoy", pose="armsup"), E("photons", "moving", mode="flow", x1=0, x2=1920, y=400), X("sparkle", "moving"))
 S(147, "A brain with a crack; then a big neon SUBSCRIBE button.", E("icon", "broke", name="brain", x=600, y=520, c="m"), E("subscribe", "subscribe"), X("crack", "broke", 0.4), X("click", "subscribe"), X("buzz", "subscribe"))
-S(148, "A fridge opens; the light inside never comes on (it sputters and fails).",
-  E("fridge", "opening"), L("NO LIGHT", "never", "m", "top"), X("click", "opening"), X("buzz", "never", 0.5), X("powerdown", "coming", 0.4))
+S(148, "You ask the question, a '?' lights up; then a fridge appears, opens, and the light inside never comes on (it sputters and fails).",
+  E("stick", "anyone", pose="talk", x=380, s=1.0), E("icon", "stopping", name="qmark", x=560, y=280, c="y", s=0.45), E("fridge", "tell"), L("NO LIGHT", "never", "m", "top"), X("pop", "anyone"), X("pop", "stopping"), X("buzz", "tell", 0.4), X("click", "opening"), X("buzz", "never", 0.5), X("powerdown", "coming", 0.4))
 
 # ---------------- resolve times + checks ----------------
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
@@ -305,10 +305,13 @@ for k, sc in enumerate(SCENES):
         (els if it["t"] == "el" else sfx).append(d)
     # checks: idle gaps (> 2 s with nothing new, unless something animates continuously)
     MOVING = {"clock", "beam", "photons", "molecules", "earth", "timer", "heart", "stars", "bus", "statues", "waves", "jet", "bubbles", "lungs", "mapdrift", "panic", "sparks", "stopwatch", "looparrow", "rods", "block", "clockpair", "summary", "fridge"}
-    moving = any(e["kind"] in MOVING or e.get("anim") for e in els)
-    times = sorted({start} | {e["time"] for e in els} | {s["time"] for s in sfx}) + [end]
+    # something that keeps moving only covers the time AFTER it appears
+    mv = [e["time"] for e in els if e["kind"] in MOVING or e.get("anim")]
+    cover = min(mv) if mv else end
+    times = sorted({start} | {e["time"] for e in els} | {s["time"] for s in sfx} | {cover})
+    times = [t for t in times if t <= cover] + [cover]
     gap = max(b - a for a, b in zip(times, times[1:]))
-    if gap > 2.0 and not moving:
+    if gap > 2.0:
         problems.append(f"scene {sc['id']}: {gap:.1f}s with nothing new")
     # label overlap / off-screen
     boxes = []

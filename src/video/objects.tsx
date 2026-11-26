@@ -806,8 +806,8 @@ const Subscribe: R = ({ ctx }) => {
     </g>
   );
 };
-const Fridge: R = ({ ctx, age }) => {
-  const open = easeOut(age / 0.5);
+const Fridge: R = ({ ctx }) => {
+  const open = easeOut((ctx.t - ctx.wordT("opening", 99)) / 0.5);
   const nt = ctx.t - ctx.wordT("never", 99);
   const sput = [0, 0.7, 0, 0, 0.4, 0, 0, 0, 0.2, 0, 0, 0];
   const bulbO = nt < 0 ? 0 : sput[Math.floor(nt * 12)] ?? 0;

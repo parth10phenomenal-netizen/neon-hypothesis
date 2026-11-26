@@ -4593,8 +4593,8 @@
      "c": "m",
      "anim": "swing",
      "s": 1.6,
-     "time": 169.12,
-     "word": "cost"
+     "time": 168.379,
+     "word": "because"
     }
    ],
    "sfx": [
@@ -4814,8 +4814,8 @@
      "s": 0.6,
      "pupil": "widen",
      "anim": "widen",
-     "time": 178.624,
-     "word": "eyes"
+     "time": 177.544,
+     "word": "darkness,"
     }
    ],
    "sfx": [
@@ -7034,8 +7034,8 @@
     },
     {
      "kind": "bubbles",
-     "time": 275.959,
-     "word": "bubble."
+     "time": 274.079,
+     "word": "saliva"
     },
     {
      "kind": "label",
@@ -8079,8 +8079,8 @@
      "c": "m",
      "anim": "pulse",
      "s": 0.4,
-     "time": 316.836,
-     "word": "inside."
+     "time": 316.136,
+     "word": "still"
     },
     {
      "kind": "label",
@@ -8305,6 +8305,14 @@
      "pose": "armsup",
      "time": 321.059,
      "word": "Just"
+    },
+    {
+     "kind": "label",
+     "text": "ALONE",
+     "c": "c",
+     "slot": "tl",
+     "time": 322.059,
+     "word": "you,"
     },
     {
      "kind": "heart",
@@ -9146,8 +9154,8 @@
     {
      "kind": "earth",
      "plane": true,
-     "time": 357.959,
-     "word": "flew"
+     "time": 357.118,
+     "word": "scientists"
     }
    ],
    "sfx": [
@@ -9376,8 +9384,8 @@
      "c": "c",
      "s": 1.4,
      "anim": "pulse",
-     "time": 369.583,
-     "word": "predicted."
+     "time": 368.783,
+     "word": "almost"
     }
    ],
    "sfx": [
@@ -9727,8 +9735,8 @@
     {
      "kind": "clockpair",
      "raised": true,
-     "time": 387.229,
-     "word": "clock"
+     "time": 386.349,
+     "word": "showed"
     },
     {
      "kind": "label",
@@ -12102,12 +12110,30 @@
    "start": 485.896,
    "end": 492.751,
    "text": "And if anyone asks what stopping time was like, tell them it's like opening the fridge and the light never coming on.",
-   "desc": "A fridge opens; the light inside never comes on (it sputters and fails).",
+   "desc": "You ask the question, a '?' lights up; then a fridge appears, opens, and the light inside never comes on (it sputters and fails).",
    "elements": [
     {
+     "kind": "stick",
+     "pose": "talk",
+     "x": 380,
+     "s": 1.0,
+     "time": 486.297,
+     "word": "anyone"
+    },
+    {
+     "kind": "icon",
+     "name": "qmark",
+     "x": 560,
+     "y": 280,
+     "c": "y",
+     "s": 0.45,
+     "time": 487.277,
+     "word": "stopping"
+    },
+    {
      "kind": "fridge",
-     "time": 489.639,
-     "word": "opening"
+     "time": 488.899,
+     "word": "tell"
     },
     {
      "kind": "label",
@@ -12119,6 +12145,22 @@
     }
    ],
    "sfx": [
+    {
+     "file": "pop",
+     "time": 486.297,
+     "word": "anyone"
+    },
+    {
+     "file": "pop",
+     "time": 487.277,
+     "word": "stopping"
+    },
+    {
+     "file": "buzz",
+     "vol": 0.4,
+     "time": 488.899,
+     "word": "tell"
+    },
     {
      "file": "click",
      "time": 489.639,

@@ -594,6 +594,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 ### Scene 106  ·  5:20.94–5:27.51
 > Just you, your heartbeat, and a panic that grows in total darkness.
 - **Visual:** You alone; your heart pulses; panic lines grow; darkness closes in around you.
+- **Text:** `ALONE` on *you* (5:22.06)
 - **Sound:** pop on *Just*, thump on *heartbeat*, alarm on *panic*, powerdown on *darkness*
 
 ### Scene 107  ·  5:27.51–5:29.34
@@ -834,6 +835,6 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 148  ·  8:05.90–8:12.75
 > And if anyone asks what stopping time was like, tell them it's like opening the fridge and the light never coming on.
-- **Visual:** A fridge opens; the light inside never comes on (it sputters and fails).
+- **Visual:** You ask the question, a '?' lights up; then a fridge appears, opens, and the light inside never comes on (it sputters and fails).
 - **Text:** `NO LIGHT` on *never* (8:10.90)
-- **Sound:** click on *opening*, buzz on *never*, powerdown on *coming*
+- **Sound:** pop on *anyone*, pop on *stopping*, buzz on *tell*, click on *opening*, buzz on *never*, powerdown on *coming*
