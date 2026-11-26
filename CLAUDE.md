@@ -2,6 +2,11 @@
 
 Every video follows these rules so the channel looks and sounds the same.
 
+## Starting a new video (new session)
+- Start the session with the `parth10phenomenal-netizen/neon-hypothesis` repository on the `neon-hypothesis` cloud environment. Its setup script installs Remotion's packages, whisperX (`.venv-whisperx`), NLTK data and Remotion's renderer automatically.
+- The first transcription in a new session downloads the whisperX `large-v3` model (~3 GB) once.
+- Commit and push the work at the end of each session so nothing is lost.
+
 ## Workflow
 1. Script: follow `script-rules.md` (structure, hook, twist, tone). Video ideas live in `ideas.md`. (`FORMAT.md` is an old plan; ignore it.)
 2. Voiceover: user makes it on ElevenLabs and uploads it → save as `voiceover.mp3`.
