@@ -7,6 +7,7 @@ dist
 out/*
 !out/profile/
 !out/banner/
+!out/thumbnail/
 .venv-whisperx/
 test-audio/
 *.log
