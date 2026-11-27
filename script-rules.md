@@ -92,6 +92,10 @@ In this order, in the last 30–60 seconds:
 
 **Ending ask:** also creative and tied to the twist or callback (sleep video: "your brain naps without telling you, so subscribe so the next what-if finds you even mid-microsleep"), then a comment question viewers can answer in one line, and a final callback joke. Never invent facts inside a joke.
 
+## 6b. Voice script with pauses
+- Keep `script.md` clean: subtitles and scene timing are built from it.
+- Make a copy, `script-voice.md`, for ElevenLabs (Eleven v4) with `[short pause]` before most punchlines and `[pause]` before the biggest ones (a reveal, the twist, the final joke). About one tag every 2–3 sentences in jokey parts; none in the plain science parts.
+
 ## 7. Checklist before recording
 
 - [ ] First line puts the viewer inside the story. No intro.
