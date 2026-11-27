@@ -535,7 +535,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 95  ·  4:24.45–4:28.90
 > On day four, he became convinced he was a famous pro football player.
-- **Visual:** PHOTO 15 (american football); Randy in a neon football helmet. *(photo pending: v02-15)*
+- **Visual:** PHOTO 15 (american football); Randy in a neon football helmet.
 - **Text:** `PRO FOOTBALL?` on *football* (4:27.88)
 - **Sound:** buzz on *convinced*, boing on *football*
 
@@ -651,7 +651,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 115  ·  5:22.04–5:28.33
 > In the 1980s, researchers at the University of Chicago kept rats awake on purpose.
-- **Visual:** PHOTO 16 (lab rat); '1980s · UNIVERSITY OF CHICAGO'; a flask, then a rat. *(photo pending: v02-16)*
+- **Visual:** PHOTO 16 (lab rat); '1980s · UNIVERSITY OF CHICAGO'; a flask, then a rat.
 - **Text:** `1980s` on *1980s* (5:22.44), `U. OF CHICAGO` on *Chicago* (5:25.20), `KEPT AWAKE` on *awake* (5:26.63)
 - **Sound:** buzz on *1980s*, pop on *Chicago*, buzz on *awake*
 
@@ -679,7 +679,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 120  ·  5:47.46–5:52.94
 > According to the CDC, about one in three American adults doesn't get enough sleep.
-- **Visual:** PHOTO 17 (US city at night); 3 stickmen, 1 glows magenta: 1 IN 3. *(photo pending: v02-17)*
+- **Visual:** PHOTO 17 (US city at night); 3 stickmen, 1 glows magenta: 1 IN 3.
 - **Text:** `CDC` on *CDC* (5:48.22), `1 IN 3 ADULTS` on *three* (5:49.90)
 - **Sound:** buzz on *CDC*, pop on *one*, ding on *three*
 
@@ -841,7 +841,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 148  ·  7:03.50–7:06.40
 > Tonight, put the phone down a little earlier.
-- **Visual:** PHOTO 18 (sunrise window); you put the phone down. *(photo pending: v02-18)*
+- **Visual:** PHOTO 18 (sunrise window); you put the phone down.
 - **Text:** `EARLIER` on *earlier* (7:05.66)
 - **Sound:** click on *phone*, buzz on *earlier*
 

@@ -7106,8 +7106,14 @@
    "start": 264.452,
    "end": 268.896,
    "text": "On day four, he became convinced he was a famous pro football player.",
-   "desc": "PHOTO 15 (american football); Randy in a neon football helmet. *(photo pending: v02-15)*",
+   "desc": "PHOTO 15 (american football); Randy in a neon football helmet.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-15",
+     "time": 264.572,
+     "word": "On"
+    },
     {
      "kind": "stick",
      "pose": "armsup",
@@ -8621,8 +8627,14 @@
    "start": 322.042,
    "end": 328.327,
    "text": "In the 1980s, researchers at the University of Chicago kept rats awake on purpose.",
-   "desc": "PHOTO 16 (lab rat); '1980s \u00b7 UNIVERSITY OF CHICAGO'; a flask, then a rat. *(photo pending: v02-16)*",
+   "desc": "PHOTO 16 (lab rat); '1980s \u00b7 UNIVERSITY OF CHICAGO'; a flask, then a rat.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-16",
+     "time": 322.162,
+     "word": "In"
+    },
     {
      "kind": "icon",
      "name": "flask",
@@ -9242,8 +9254,14 @@
    "start": 347.46,
    "end": 352.943,
    "text": "According to the CDC, about one in three American adults doesn't get enough sleep.",
-   "desc": "PHOTO 17 (US city at night); 3 stickmen, 1 glows magenta: 1 IN 3. *(photo pending: v02-17)*",
+   "desc": "PHOTO 17 (US city at night); 3 stickmen, 1 glows magenta: 1 IN 3.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-17",
+     "time": 347.58,
+     "word": "According"
+    },
     {
      "kind": "label",
      "text": "CDC",
@@ -11287,8 +11305,14 @@
    "start": 423.501,
    "end": 426.404,
    "text": "Tonight, put the phone down a little earlier.",
-   "desc": "PHOTO 18 (sunrise window); you put the phone down. *(photo pending: v02-18)*",
+   "desc": "PHOTO 18 (sunrise window); you put the phone down.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-18",
+     "time": 423.621,
+     "word": "Tonight,"
+    },
     {
      "kind": "phone",
      "time": 424.562,
