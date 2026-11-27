@@ -16,7 +16,10 @@ SLOTS = {"top": (960, 130), "bottom": (960, 975), "left": (380, 540), "right": (
 # things that keep moving after they appear (cover the 2-second idle rule)
 MOVING = {"clock", "beam", "photons", "molecules", "earth", "timer", "heart", "stars", "bus", "statues", "waves", "jet",
           "bubbles", "lungs", "mapdrift", "panic", "sparks", "stopwatch", "looparrow", "rods", "block", "clockpair",
-          "summary", "fridge", "host", "speedometer", "bars", "ring", "timeline", "photo"}
+          "summary", "fridge", "host", "speedometer", "bars", "ring", "timeline", "photo", "hourglass", "receptors", "gaps",
+          "flow", "cards", "drips", "repeat", "scramble", "spinner", "grow", "bend", "tilt", "crawl", "shadow", "water", "slide",
+          "glitch", "road", "threes", "tags", "digital", "phonebig", "fog", "subscribe"}
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCENES = []
 
 
@@ -61,8 +64,10 @@ def build(plan_file, title=None):
         sent = TL[k]
         start = 0.0 if k == 0 else round(sent["start"] - 0.15, 3)
         end = round(TL[k + 1]["start"] - 0.15, 3) if k + 1 < len(TL) else round(sent["end"] + 1.2, 3)
-        els, sfx = [], []
+        els, sfx, pending = [], [], []
         for it in sc["items"]:
+            if it.get("kind") == "photo" and not os.path.exists(f"{ROOT}/public/photos/{it['name']}-duo.jpg"):
+                pending.append(it["name"]); continue  # photo not uploaded yet: leave it out for now
             t, word = _word_time(sent, it["at"])
             dd = {kk: v for kk, v in it.items() if kk not in ("t", "at")}
             dd["time"], dd["word"] = max(start, round(t - 0.03, 3)), word
@@ -94,7 +99,8 @@ def build(plan_file, title=None):
             boxes.append((x, y, w, h, e["text"]))
         if len(boxes) > 3:
             problems.append(f"scene {sc['id']}: more than 3 labels")
-        out.append({"id": sc["id"], "start": start, "end": end, "text": sent["text"], "desc": sc["desc"], "elements": els, "sfx": sfx, "words": sent["words"]})
+        desc = sc["desc"] + (f" *(photo pending: {', '.join(pending)})*" if pending else "")
+        out.append({"id": sc["id"], "start": start, "end": end, "text": sent["text"], "desc": desc, "elements": els, "sfx": sfx, "words": sent["words"]})
 
     json.dump({"slots": SLOTS, "scenes": out}, open(f"{d}/scenes.json", "w"), indent=1)
     fmt = lambda t: f"{int(t // 60)}:{t % 60:05.2f}"
