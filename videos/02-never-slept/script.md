@@ -14,7 +14,7 @@ Sleep is also when the cleaning crew comes in. In experiments on mice, the space
 
 And sleep is when your memories get saved. While you sleep, your brain replays the day and files the important parts away for later. Skip sleep, and the filing never happens. Whatever you learned today starts to leak out, like water from a paper cup.
 
-Quick favor before we start the clock. If you're enjoying this, tap the like button. It helps more people find this channel, and it costs you zero sleep.
+Before we start the clock, a quick reflex test. Somewhere under this video there's a little thumbs-up. If you can still find it at 2:47 in the morning, your brain is in better shape than you think. Tap it. Call it your last good decision of the night.
 
 So let's watch it happen. Hour by hour.
 
@@ -48,6 +48,6 @@ So that's never sleeping again in one line. Impossible, unless your brain says s
 
 Tonight, put the phone down a little earlier. Experts recommend at least seven hours for adults. Not because sleep is lazy, but because it's the night shift that keeps the day shift alive. The shovel guy will still be there tomorrow. Your brain has a cleaning crew waiting, and they can't start until you close your eyes.
 
-If this kept you up a little longer than you planned, hit like and subscribe for more what-ifs. And tell me in the comments: what's the longest you've ever stayed awake?
+And since your brain clearly naps without telling you, let's make sure it doesn't miss the next one. Subscribe, so the next what-if finds you, even mid-microsleep. If you made it to the end fully awake, you've earned that like. And in the comments, confess: what's the longest you've ever stayed awake? I'll read every one. Probably at 2:47 in the morning.
 
 And if anyone asks how your plan to never sleep again went, tell them it went great. You just don't remember most of it.

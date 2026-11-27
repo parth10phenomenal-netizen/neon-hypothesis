@@ -88,7 +88,9 @@ In this order, in the last 30–60 seconds:
 4. **Like + subscribe + comment ask**: right after the takeaway, one or two sentences in the channel's tone: ask for a like and a subscribe ("for more what-ifs"), and end with a simple question viewers can answer in the comments (e.g. "what's the longest you've ever stayed awake?").
 5. **Optional last laugh**: a deadpan one-liner or a playful guess at what someone is typing in the comments.
 
-**Mid-video like reminder:** once, about 25–35% into the video (right after the science, before the escalation starts), add one short, playful like request that fits the story (e.g. "If you're enjoying this, tap like. It helps more people find this channel, and it costs you zero sleep."). Never put it in the first minute, and never interrupt the hook.
+**Mid-video like reminder:** once, about 25–35% into the video (right after the science, before the escalation starts). Make it **creative and part of the story**, never a plain "please like": turn it into a tiny game, a dare or a joke that uses the video's own topic (sleep video: "a quick reflex test: if you can still find the thumbs-up at 2:47 AM, your brain is fine; tap it, your last good decision of the night"). The host stickman acts it out on screen (e.g. tapping a giant neon thumbs-up sign). Never in the first minute, never inside the hook.
+
+**Ending ask:** also creative and tied to the twist or callback (sleep video: "your brain naps without telling you, so subscribe so the next what-if finds you even mid-microsleep"), then a comment question viewers can answer in one line, and a final callback joke. Never invent facts inside a joke.
 
 ## 7. Checklist before recording
 
