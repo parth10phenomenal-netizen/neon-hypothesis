@@ -67,3 +67,9 @@ Create once in YouTube Studio → Content → Playlists → New playlist, then t
 ## Subtitles
 `subtitles.srt` (exact script wording, timed with whisperX; regenerate with `python3 tools/make_srt.py`).
 Upload: **Video elements → Add subtitles → Upload file → With timing**, or later in **Subtitles → English → Add → Upload file → With timing**.
+
+## Shorts remixing
+Show more → Shorts remixing: **Allow video and audio remixing** (free promotion; every remix links back to the video).
+
+## Publishing time
+Schedule for **8:30 PM India time (15:00 UTC), Thursday–Saturday**. The reference channel publishes its big videos at 14:30–17:00 UTC. Keep one fixed slot (e.g. every Saturday 8:30 PM IST); after 2–3 weeks, check Analytics → Audience → "When your viewers are on YouTube" and adjust.
