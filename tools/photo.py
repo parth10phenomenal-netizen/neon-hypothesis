@@ -80,11 +80,19 @@ def main():
             sys.exit(f"No free-license photo found for '{query}'. Try other words.")
         orig = f"{OUT}/{name}-orig.jpg"
         open(orig, "wb").write(get(pick["url"]))
+    # even out brightness first, so dark night photos and bright day photos end up alike
+    stats = subprocess.run(["ffmpeg", "-hide_banner", "-i", orig, "-vf", "scale=480:-2,format=gray,signalstats,metadata=print:key=lavfi.signalstats.YAVG",
+                            "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"YAVG=([\d.]+)", stats)
+    mean = max(0.03, min(0.97, float(m[-1]) / 255)) if m else 0.4
+    import math
+    g = math.log(0.40) / math.log(mean)  # gamma that moves the average to ~40% grey
+    lut = f"lutyuv=y='clip(255*pow(val/255\\,{g:.3f})\\,0\\,255)'"
     # background layer: grayscale -> darkened purple duotone
-    ff("-i", orig, "-vf", "scale=1920:-2,format=gray,eq=contrast=1.2:brightness=-0.06,format=rgb24,"
-       "colorchannelmixer=rr=0.26:rg=0:rb=0:gr=0.11:gg=0:gb=0:br=0.42:bg=0:bb=0,vignette=angle=PI/3.2", "-q:v", "3", f"{OUT}/{name}-duo.jpg")
+    ff("-i", orig, "-vf", f"scale=1920:-2,format=gray,{lut},eq=contrast=1.15,format=rgb24,"
+       "colorchannelmixer=rr=0.34:rg=0:rb=0:gr=0.15:gg=0:gb=0:br=0.55:bg=0:bb=0,vignette=angle=PI/3.2", "-q:v", "3", f"{OUT}/{name}-duo.jpg")
     # neon layer: traced edges in cyan on transparency
-    ff("-i", orig, "-vf", "scale=1920:-2,format=gray,gblur=sigma=2.2,edgedetect=low=0.12:high=0.32,"
+    ff("-i", orig, "-vf", f"scale=1920:-2,format=gray,{lut},gblur=sigma=2.2,edgedetect=low=0.12:high=0.32,"
        "format=rgba,geq=r=34:g=228:b=255:a='r(X,Y)'", f"{OUT}/{name}-edges.png")
     credits_path = f"{OUT}/credits.json"
     credits = json.load(open(credits_path)) if os.path.exists(credits_path) else {}
