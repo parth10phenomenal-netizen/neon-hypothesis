@@ -5,19 +5,19 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 1  ·  0:00.00–0:02.36
 > It's 2:47 in the morning.
-- **Visual:** PHOTO 1 (dark bedroom). A neon digital clock reads 2:47. *(photo pending: v02-1)*
+- **Visual:** PHOTO 1 (dark bedroom). A neon digital clock reads 2:47.
 - **Text:** `AM` on *morning* (0:01.54)
 - **Sound:** buzz on *It's*, tick on *2:47*
 
 ### Scene 2  ·  0:02.36–0:09.46
 > You're lying in bed, phone two inches from your face, watching a video about a guy who restores old shovels.
-- **Visual:** You lie in bed, a glowing phone in your hand; PHOTO 3 (rusty shovel) pops up as the video you're watching. *(photo pending: v02-3)*
+- **Visual:** You lie in bed, a glowing phone in your hand; PHOTO 3 (rusty shovel) pops up as the video you're watching.
 - **Text:** `2 INCHES` on *two* (0:04.10), `SHOVEL RESTORATION` on *restores* (0:07.46)
 - **Sound:** pop on *You're*, ding on *phone*, pop on *shovels*
 
 ### Scene 3  ·  0:09.46–0:11.65
 > You have work in five hours.
-- **Visual:** PHOTO 4 (alarm clock); a big countdown: 5 HOURS until work. *(photo pending: v02-4)*
+- **Visual:** PHOTO 4 (alarm clock); a big countdown: 5 HOURS until work.
 - **Text:** `UNTIL WORK` on *hours* (0:10.87)
 - **Sound:** buzz on *work*, tick on *hours*
 
@@ -115,7 +115,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 20  ·  0:51.39–0:55.73
 > If you miss sleep during the week, you can catch it all up on the weekend.
-- **Visual:** PHOTO 7 (calendar); weekdays drain, the weekend bar shoots up. *(photo pending: v02-7)*
+- **Visual:** PHOTO 7 (calendar); weekdays drain, the weekend bar shoots up.
 - **Sound:** pop on *week*, whoosh on *weekend*
 
 ### Scene 21  ·  0:55.73–0:56.69
@@ -149,7 +149,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 26  ·  1:08.69–1:10.94
 > Coffee replaces sleep.
-- **Visual:** PHOTO 6 (coffee cup) with a neon 'SLEEP' label crossed out. *(photo pending: v02-6)*
+- **Visual:** PHOTO 6 (coffee cup) with a neon 'SLEEP' label crossed out.
 - **Text:** `= SLEEP?` on *replaces* (1:09.36)
 - **Sound:** clink on *Coffee*, buzz on *replaces*
 
@@ -217,7 +217,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 38  ·  1:32.91–1:41.29
 > Every second you're awake, your brain burns energy, and a chemical called adenosine slowly piles up, like sand in an hourglass.
-- **Visual:** PHOTO 8 (brain scan) → then PHOTO 5 (hourglass); sand pours as 'ADENOSINE' builds. *(photo pending: v02-8, v02-5)*
+- **Visual:** PHOTO 8 (brain scan) → then PHOTO 5 (hourglass); sand pours as 'ADENOSINE' builds.
 - **Text:** `ADENOSINE` on *adenosine* (1:37.27)
 - **Sound:** buzz on *Every*, sparkle on *energy*, buzz on *adenosine*, whoosh on *sand*
 
@@ -259,7 +259,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 45  ·  2:01.96–2:11.46
 > In experiments on mice, the spaces between brain cells opened up by about sixty percent during sleep, and fluid rushed through and washed waste away.
-- **Visual:** PHOTO 8 (brain scan) with neon gaps widening 60% and fluid flowing through (in mice). *(photo pending: v02-8)*
+- **Visual:** PHOTO 8 (brain scan) with neon gaps widening 60% and fluid flowing through (in mice).
 - **Text:** `IN MICE` on *mice* (2:03.00), `+60%` on *sixty* (2:06.54)
 - **Sound:** pop on *mice*, buzz on *sixty*, whoosh on *fluid*, sparkle on *waste*
 
@@ -271,7 +271,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 47  ·  2:14.86–2:17.53
 > And sleep is when your memories get saved.
-- **Visual:** PHOTO 9 (library shelves); memory cards float in; a neon 'SAVING' label. *(photo pending: v02-9)*
+- **Visual:** PHOTO 9 (library shelves); memory cards float in; a neon 'SAVING' label.
 - **Text:** `SAVING...` on *saved* (2:16.90)
 - **Sound:** ding on *saved*
 
@@ -304,7 +304,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 53  ·  2:36.12–2:41.84
 > If you can still find it at 2:47 in the morning, your brain is in better shape than you think.
-- **Visual:** PHOTO 1 (dark bedroom) again; the clock reads 2:47 while the thumbs-up glows. *(photo pending: v02-1)*
+- **Visual:** PHOTO 1 (dark bedroom) again; the clock reads 2:47 while the thumbs-up glows.
 - **Sound:** tick on *2:47*, sparkle on *better*
 
 ### Scene 54  ·  2:41.84–2:42.96
@@ -369,7 +369,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 65  ·  3:07.15–3:09.98
 > You read the same sentence four times.
-- **Visual:** PHOTO 10 (laptop at night); the same line repeats 4 times. *(photo pending: v02-10)*
+- **Visual:** PHOTO 10 (laptop at night); the same line repeats 4 times.
 - **Sound:** pop on *same*, pop on *four*
 
 ### Scene 66  ·  3:09.98–3:11.98
@@ -802,7 +802,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 141  ·  6:46.45–6:47.83
 > Back in the bedroom.
-- **Visual:** PHOTO 1 (dark bedroom) back. *(photo pending: v02-1)*
+- **Visual:** PHOTO 1 (dark bedroom) back.
 - **Sound:** buzz on *bedroom*
 
 ### Scene 142  ·  6:47.83–6:50.19
@@ -859,7 +859,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 151  ·  7:14.89–7:17.49
 > The shovel guy will still be there tomorrow.
-- **Visual:** PHOTO 3 (shovel) waves goodbye with a 'TOMORROW' sign. *(photo pending: v02-3)*
+- **Visual:** PHOTO 3 (shovel) waves goodbye with a 'TOMORROW' sign.
 - **Text:** `TOMORROW` on *tomorrow* (7:16.73)
 - **Sound:** pop on *shovel*
 

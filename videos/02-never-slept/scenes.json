@@ -43,8 +43,14 @@
    "start": 0.0,
    "end": 2.362,
    "text": "It's 2:47 in the morning.",
-   "desc": "PHOTO 1 (dark bedroom). A neon digital clock reads 2:47. *(photo pending: v02-1)*",
+   "desc": "PHOTO 1 (dark bedroom). A neon digital clock reads 2:47.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-1",
+     "time": 0.101,
+     "word": "It's"
+    },
     {
      "kind": "digital",
      "text": "2:47",
@@ -106,7 +112,7 @@
    "start": 2.362,
    "end": 9.465,
    "text": "You're lying in bed, phone two inches from your face, watching a video about a guy who restores old shovels.",
-   "desc": "You lie in bed, a glowing phone in your hand; PHOTO 3 (rusty shovel) pops up as the video you're watching. *(photo pending: v02-3)*",
+   "desc": "You lie in bed, a glowing phone in your hand; PHOTO 3 (rusty shovel) pops up as the video you're watching.",
    "elements": [
     {
      "kind": "bedroom",
@@ -143,6 +149,16 @@
      "anim": "pulse",
      "time": 5.803,
      "word": "watching"
+    },
+    {
+     "kind": "photo",
+     "name": "v02-3",
+     "w": 700,
+     "x": 1450,
+     "y": 360,
+     "round": true,
+     "time": 8.425,
+     "word": "shovels."
     },
     {
      "kind": "label",
@@ -279,8 +295,14 @@
    "start": 9.465,
    "end": 11.646,
    "text": "You have work in five hours.",
-   "desc": "PHOTO 4 (alarm clock); a big countdown: 5 HOURS until work. *(photo pending: v02-4)*",
+   "desc": "PHOTO 4 (alarm clock); a big countdown: 5 HOURS until work.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-4",
+     "time": 9.585,
+     "word": "You"
+    },
     {
      "kind": "timer",
      "frm": 5,
@@ -1433,8 +1455,14 @@
    "start": 51.389,
    "end": 55.725,
    "text": "If you miss sleep during the week, you can catch it all up on the weekend.",
-   "desc": "PHOTO 7 (calendar); weekdays drain, the weekend bar shoots up. *(photo pending: v02-7)*",
+   "desc": "PHOTO 7 (calendar); weekdays drain, the weekend bar shoots up.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-7",
+     "time": 51.509,
+     "word": "If"
+    },
     {
      "kind": "bars",
      "bars": [
@@ -1931,8 +1959,14 @@
    "start": 68.695,
    "end": 70.936,
    "text": "Coffee replaces sleep.",
-   "desc": "PHOTO 6 (coffee cup) with a neon 'SLEEP' label crossed out. *(photo pending: v02-6)*",
+   "desc": "PHOTO 6 (coffee cup) with a neon 'SLEEP' label crossed out.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-6",
+     "time": 68.815,
+     "word": "Coffee"
+    },
     {
      "kind": "label",
      "text": "= SLEEP?",
@@ -2724,8 +2758,14 @@
    "start": 92.909,
    "end": 101.291,
    "text": "Every second you're awake, your brain burns energy, and a chemical called adenosine slowly piles up, like sand in an hourglass.",
-   "desc": "PHOTO 8 (brain scan) \u2192 then PHOTO 5 (hourglass); sand pours as 'ADENOSINE' builds. *(photo pending: v02-8, v02-5)*",
+   "desc": "PHOTO 8 (brain scan) \u2192 then PHOTO 5 (hourglass); sand pours as 'ADENOSINE' builds.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-8",
+     "time": 93.029,
+     "word": "Every"
+    },
     {
      "kind": "icon",
      "name": "brain",
@@ -2746,6 +2786,12 @@
      "s": 0.6,
      "time": 95.61,
      "word": "energy,"
+    },
+    {
+     "kind": "photo",
+     "name": "v02-5",
+     "time": 97.27,
+     "word": "adenosine"
     },
     {
      "kind": "label",
@@ -3445,8 +3491,14 @@
    "start": 121.958,
    "end": 131.462,
    "text": "In experiments on mice, the spaces between brain cells opened up by about sixty percent during sleep, and fluid rushed through and washed waste away.",
-   "desc": "PHOTO 8 (brain scan) with neon gaps widening 60% and fluid flowing through (in mice). *(photo pending: v02-8)*",
+   "desc": "PHOTO 8 (brain scan) with neon gaps widening 60% and fluid flowing through (in mice).",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-8",
+     "time": 122.078,
+     "word": "In"
+    },
     {
      "kind": "label",
      "text": "IN MICE",
@@ -3718,8 +3770,14 @@
    "start": 134.863,
    "end": 137.525,
    "text": "And sleep is when your memories get saved.",
-   "desc": "PHOTO 9 (library shelves); memory cards float in; a neon 'SAVING' label. *(photo pending: v02-9)*",
+   "desc": "PHOTO 9 (library shelves); memory cards float in; a neon 'SAVING' label.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-9",
+     "time": 134.983,
+     "word": "And"
+    },
     {
      "kind": "cards",
      "time": 136.204,
@@ -4249,8 +4307,14 @@
    "start": 156.118,
    "end": 161.842,
    "text": "If you can still find it at 2:47 in the morning, your brain is in better shape than you think.",
-   "desc": "PHOTO 1 (dark bedroom) again; the clock reads 2:47 while the thumbs-up glows. *(photo pending: v02-1)*",
+   "desc": "PHOTO 1 (dark bedroom) again; the clock reads 2:47 while the thumbs-up glows.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-1",
+     "time": 156.238,
+     "word": "If"
+    },
     {
      "kind": "digital",
      "text": "2:47",
@@ -5089,8 +5153,14 @@
    "start": 187.152,
    "end": 189.976,
    "text": "You read the same sentence four times.",
-   "desc": "PHOTO 10 (laptop at night); the same line repeats 4 times. *(photo pending: v02-10)*",
+   "desc": "PHOTO 10 (laptop at night); the same line repeats 4 times.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-10",
+     "time": 187.272,
+     "word": "You"
+    },
     {
      "kind": "repeat",
      "text": "SAME SENTENCE",
@@ -10713,8 +10783,15 @@
    "start": 406.448,
    "end": 407.829,
    "text": "Back in the bedroom.",
-   "desc": "PHOTO 1 (dark bedroom) back. *(photo pending: v02-1)*",
-   "elements": [],
+   "desc": "PHOTO 1 (dark bedroom) back.",
+   "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-1",
+     "time": 406.568,
+     "word": "Back"
+    }
+   ],
    "sfx": [
     {
      "file": "buzz",
@@ -11489,8 +11566,18 @@
    "start": 434.891,
    "end": 437.492,
    "text": "The shovel guy will still be there tomorrow.",
-   "desc": "PHOTO 3 (shovel) waves goodbye with a 'TOMORROW' sign. *(photo pending: v02-3)*",
+   "desc": "PHOTO 3 (shovel) waves goodbye with a 'TOMORROW' sign.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-3",
+     "w": 760,
+     "x": 960,
+     "y": 500,
+     "round": true,
+     "time": 435.011,
+     "word": "The"
+    },
     {
      "kind": "label",
      "text": "TOMORROW",
