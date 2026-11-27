@@ -202,4 +202,130 @@ export const ICONS: Record<string, (c: string) => React.ReactNode> = {
       <path d="M -60 120 L 60 120" />
     </g>
   ),
+  battery: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-120} y={-60} width={220} height={120} rx={14} />
+      <rect x={100} y={-25} width={22} height={50} rx={5} />
+      <rect x={-100} y={-40} width={40} height={80} fill={c} />
+    </g>
+  ),
+  cabinet: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-110} y={-160} width={220} height={320} rx={10} />
+      <path d="M -110 -53 L 110 -53 M -110 53 L 110 53" />
+      <path d="M -30 -110 L 30 -110 M -30 0 L 30 0 M -30 110 L 30 110" strokeWidth={10} />
+    </g>
+  ),
+  calendar: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-130} y={-110} width={260} height={230} rx={14} />
+      <path d="M -130 -50 L 130 -50 M -70 -140 L -70 -85 M 70 -140 L 70 -85" />
+      {[0, 1, 2].map((r) => [0, 1, 2, 3].map((k) => <rect key={`${r}${k}`} x={-100 + k * 55} y={-25 + r * 45} width={30} height={25} strokeWidth={4} />))}
+    </g>
+  ),
+  coffee: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -100 -60 L 100 -60 L 85 110 Q 0 130 -85 110 Z" />
+      <path d="M 100 -20 C 170 -20 170 70 92 70" />
+      <path d="M -40 -110 Q -20 -140 -40 -170 M 20 -110 Q 40 -140 20 -170" strokeWidth={5} />
+    </g>
+  ),
+  cup: (c) => <path d="M -90 -110 L 90 -110 L 65 120 L -65 120 Z M -90 -110 L 90 -110" {...stroke(c, 8)} />,
+  door: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-90} y={-170} width={180} height={340} rx={6} />
+      <circle cx={55} cy={10} r={10} />
+    </g>
+  ),
+  downarrow: (c) => <path d="M -120 -120 L 0 40 L 60 -20 L 150 120 M 150 120 L 90 110 M 150 120 L 140 60" {...stroke(c, 10)} />,
+  envelope: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-150} y={-100} width={300} height={200} rx={12} />
+      <path d="M -150 -100 L 0 20 L 150 -100" />
+    </g>
+  ),
+  flask: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -35 -150 L -35 -40 L -120 120 Q -125 140 -100 140 L 100 140 Q 125 140 120 120 L 35 -40 L 35 -150 M -55 -150 L 55 -150" />
+      <path d="M -80 60 L 80 60" strokeWidth={5} />
+    </g>
+  ),
+  gear: (c) => (
+    <g {...stroke(c, 8)}>
+      <circle r={70} />
+      <circle r={28} />
+      {Array.from({ length: 8 }).map((_, i) => {
+        const a = (i * Math.PI) / 4;
+        return <path key={i} d={`M ${Math.cos(a) * 70} ${Math.sin(a) * 70} L ${Math.cos(a) * 110} ${Math.sin(a) * 110}`} strokeWidth={22} />;
+      })}
+    </g>
+  ),
+  glass: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -70 -120 L 70 -120 L 55 120 L -55 120 Z" />
+      <path d="M -66 -70 L 66 -70" strokeWidth={5} />
+      <circle cx={-15} cy={0} r={8} />
+      <circle cx={20} cy={40} r={6} />
+    </g>
+  ),
+  moon: (c) => <path d="M 40 -130 A 130 130 0 1 0 120 60 A 100 100 0 1 1 40 -130 Z" {...stroke(c, 8)} />,
+  mouth: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -120 -20 Q 0 -80 120 -20 Q 0 100 -120 -20 Z" />
+      <path d="M -70 -35 L -70 -10 M -25 -45 L -25 -15 M 25 -45 L 25 -15 M 70 -35 L 70 -10" strokeWidth={5} />
+    </g>
+  ),
+  pinball: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -100 150 L -130 -150 L 130 -150 L 100 150 Z" />
+      <path d="M -70 110 L -15 130 M 70 110 L 15 130" strokeWidth={12} />
+      <circle cx={-40} cy={-70} r={22} />
+      <circle cx={40} cy={-40} r={22} />
+      <circle cx={0} cy={30} r={12} fill={c} />
+    </g>
+  ),
+  play: (c) => (
+    <g {...stroke(c, 8)}>
+      <rect x={-160} y={-100} width={320} height={200} rx={30} />
+      <path d="M -35 -50 L -35 50 L 50 0 Z" />
+    </g>
+  ),
+  rat: (c) => (
+    <g {...stroke(c, 8)}>
+      <ellipse cx={0} cy={20} rx={130} ry={70} />
+      <path d="M 110 -10 L 190 20 L 115 55" />
+      <circle cx={95} cy={-40} r={25} />
+      <circle cx={150} cy={15} r={6} fill={c} />
+      <path d="M -130 30 Q -230 40 -220 -40" />
+      <path d="M -60 85 L -70 110 M 50 85 L 60 110" />
+    </g>
+  ),
+  tape: (c) => <path d="M -150 -60 L 150 30 L 130 90 L -170 0 Z" {...stroke(c, 8)} />,
+  thumbsup: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -60 -10 L -10 -130 Q 30 -140 30 -90 L 20 -30 L 110 -30 Q 140 -30 130 0 L 105 110 Q 98 130 75 130 L -60 130 Z" />
+      <rect x={-130} y={-20} width={70} height={160} rx={10} />
+    </g>
+  ),
+  trash: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M -110 -90 L 110 -90 M -40 -90 L -30 -130 L 30 -130 L 40 -90" />
+      <path d="M -90 -90 L -70 130 L 70 130 L 90 -90" />
+      <path d="M -30 -50 L -25 90 M 30 -50 L 25 90" strokeWidth={5} />
+    </g>
+  ),
+  warning: (c) => (
+    <g {...stroke(c, 8)}>
+      <path d="M 0 -140 L 150 120 L -150 120 Z" />
+      <path d="M 0 -50 L 0 40" strokeWidth={14} />
+      <circle cx={0} cy={80} r={10} fill={c} />
+    </g>
+  ),
+  zzz: (c) => (
+    <g>
+      <NeonText x={-60} y={60} text="Z" color={c} size={110} />
+      <NeonText x={20} y={-10} text="Z" color={c} size={85} />
+      <NeonText x={85} y={-70} text="Z" color={c} size={60} />
+    </g>
+  ),
 };

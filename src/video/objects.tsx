@@ -3,6 +3,7 @@ import { C, Cross, Ctx, El, NeonText, SW, clamp01, col, easeInOut, easeOut, flic
 import { ICONS } from "./icons";
 import { Stick } from "./stick";
 import { CHANNEL_RENDER } from "./channel";
+import { EXTRA_RENDER } from "./extras";
 
 type R = React.FC<{ el: El; ctx: Ctx; age: number }>;
 const fs = (ctx: Ctx, localT: number) => ctx.frame - Math.round(localT * ctx.fps); // frames since
@@ -169,13 +170,14 @@ const Clock: R = ({ el, ctx, age }) => {
     case "slow": sec = Math.floor(a / 2.2); break;
     case "slowing": sec = Math.floor(Math.sqrt(a) * 3); break;
     case "bend": sec = Math.floor(a); break;
+    case "jump": sec = Math.floor(a); break;
     default: sec = 0;
   }
   const s = el.s ?? 1;
   const bend = el.mode === "bend" ? Math.sin(a * 3.2) * 22 * clamp01((ctx.t - ctx.wordT("bent", 0.8)) * 2 + 0.25) : 0;
   return (
     <g transform={`translate(${el.x ?? 960} ${el.y ?? 520}) skewX(${bend}) scale(${s} ${s * (1 - Math.abs(bend) / 120)})`}>
-      <ClockFace sec={sec} color={col(el.c ?? "c")} />
+      <ClockFace sec={sec} color={col(el.c ?? "c")} {...(el.mode === "jump" ? { hour: 3 + (ctx.t > ctx.wordT(el.jumpAt ?? "later", 99) ? 1 : 0) + 47 / 60, minute: 47 } : {})} />
     </g>
   );
 };
@@ -273,6 +275,8 @@ const Icon: R = ({ el, ctx }) => {
     case "float": dy = Math.sin(t * 1.8) * 14; break;
     case "wobble": skew = Math.sin(t * 7) * 8; break;
     case "press": dy = Math.abs(Math.sin(t * 2.5)) * 30; break;
+    case "scroll": dy = -Math.abs(Math.sin(t * 5)) * 40; break;
+    case "chew": sc *= 1 + Math.abs(Math.sin(t * 9)) * 0.12; break;
   }
   const draw = ICONS[el.name];
   return (
@@ -289,12 +293,15 @@ const Eye: R = ({ el, ctx }) => {
   let pr = 38;
   if (el.pupil === "widen") pr = 38 + 40 * clamp01((ctx.t - ctx.wordT("adjust", 1)) / 1.2) * 0 + 40 * clamp01(ctx.t / Math.max(1, ctx.dur));
   if (el.pupil === "wide") pr = 80;
+  const lidK = el.lid === undefined ? 0 : el.lid >= 1 ? easeInOut((ctx.t - ctx.local(el.time)) / 0.8) : el.lid;
   return (
     <g transform={`translate(${el.x ?? 960} ${el.y ?? 520}) scale(${s})`}>
       <path d="M -260 0 Q 0 -190 260 0 Q 0 190 -260 0 Z" {...stroke(C.c, SW)} />
+      {lidK > 0 && <path d={`M -260 0 Q 0 ${-190 + 380 * lidK} 260 0 Q 0 -190 -260 0 Z`} fill={C.bg} stroke={C.m} strokeWidth={SW} />}
       <circle r={100} {...stroke(C.c, SW)} />
       <circle r={pr} {...stroke(C.m, SW)} />
       <circle cx={-30} cy={-35} r={10} fill={C.w} />
+      {lidK > 0 && <path d={`M -260 0 Q 0 ${-190 + 380 * lidK} 260 0 Q 0 -190 -260 0 Z`} fill={C.bg} stroke={C.m} strokeWidth={SW} />}
     </g>
   );
 };
@@ -726,10 +733,10 @@ const Pot: R = () => (
     <path d="M 1110 580 Q 1170 560 1250 580 Q 1330 600 1390 580" stroke={C.y} strokeWidth={5} />
   </g>
 );
-const Switch: R = ({ age }) => {
+const Switch: R = ({ el, age }) => {
   const rot = -35 + 70 * easeOut(age / 0.15);
   return (
-    <g transform="translate(960 600)">
+    <g transform={`translate(${el.x ?? 960} ${el.y ?? 600})`}>
       <rect x={-130} y={-60} width={260} height={120} rx={60} {...stroke(C.c, SW)} />
       <g transform={`rotate(${rot})`}><path d="M 0 0 L 0 -170" {...stroke(C.m, 14)} /><circle cy={-185} r={26} {...stroke(C.m, 8)} /></g>
     </g>
@@ -833,4 +840,5 @@ export const RENDER: Record<string, R> = {
   // drawn by other elements (stick / mug / stick pose change)
   sock: () => null, phone: () => null, handmug: () => null, chip: () => null, slump: () => null,
   ...CHANNEL_RENDER,
+  ...EXTRA_RENDER,
 };

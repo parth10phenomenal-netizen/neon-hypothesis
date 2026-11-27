@@ -26,7 +26,7 @@ S(10, "Bar chart: 8 free hours light up one by one.", E("bars", "Every", bars=[{
   X("pop", "Every"), X("ding", "eight"))
 S(11, "Two of you side by side: 'LIFE 2.0'.", E("stick", "A", pose="armsup", x=720), E("stick", "second", pose="armsup", x=1200), L("LIFE 2.0", "second", "m", "top", 90), X("sparkle", "second"))
 S(12, "You sit up, put the phone down, and decide.", E("bedroom", "You"), E("stick", "sit", pose="sit", x=900, y=700), L("DECISION", "decision", "y", "top"), X("click", "phone"), X("pop", "sit"), X("buzz", "decision"))
-S(13, "A big switch flips: SLEEP → OFF.", E("switch", "Starting"), E("big", "done", text="SLEEP: OFF", c="m", size=130), X("click", "Starting"), X("freeze", "done", 0.5))
+S(13, "A big switch flips: SLEEP → OFF.", E("switch", "Starting", y=830), E("big", "done", text="SLEEP: OFF", c="m", size=130), X("click", "Starting"), X("freeze", "done", 0.5))
 
 # ---------------- host + quiz ----------------
 S(14, "Everything freezes; the HOST appears and waves.", E("freeze", "Well"), E("host", "hello", x=960, y=800, s=0.9), X("buzz", "hello"))
@@ -77,7 +77,7 @@ S(49, "The cabinet door stays shut; cards scatter.", E("icon", "Skip", name="cab
 S(50, "A paper cup leaks memory drops.", E("icon", "Whatever", name="cup", x=960, y=500, c="c", s=1.2), E("drips", "leak"), L("LEAKING", "leak", "m", "top"), X("bubble", "leak"))
 
 # ---------------- like reminder ----------------
-S(51, "The host stretches like an athlete: 'REFLEX TEST'.", E("host", "Before", x=700, y=800, s=0.9), E("sign", "reflex", text="REFLEX TEST", c="y", x=1250, y=420, size=90), X("buzz", "reflex"))
+S(51, "The host stretches like an athlete: 'REFLEX TEST'.", E("host", "Before", x=700, y=800, s=0.9), E("sign", "reflex", text="REFLEX TEST", c="y", x=1350, y=330, size=90), X("buzz", "reflex"))
 S(52, "A giant neon thumbs-up appears at the bottom, hidden.", E("icon", "thumbs-up", name="thumbsup", x=960, y=700, c="c", s=1.4, anim="pulse"), E("host", "Somewhere"), X("pop", "thumbs-up"))
 S(53, "PHOTO 1 (dark bedroom) again; the clock reads 2:47 while the thumbs-up glows.", P(1, "If"), E("digital", "2:47", text="2:47", c="y"), E("icon", "brain", name="thumbsup", x=1500, y=640, c="c", s=0.8, anim="pulse"),
   X("tick", "2:47"), X("sparkle", "better", 0.4))
@@ -119,7 +119,7 @@ S(83, "Edges shimmer.", E("stick", "Edges", pose="stand"), E("sparks", "shimmer"
 S(84, "The floor line tilts; you lean.", E("tilt", "floor"), E("stick", "floor", pose="push", x=960), X("whoosh", "tilt", 0.4))
 S(85, "A clock jumps ahead an hour.", E("clock", "Time", mode="jump", jumpAt="later"), L("+1 HOUR?", "later", "m", "top"), X("tick", "check"), X("freeze", "later", 0.5))
 S(86, "A timeline of the stages arrives 'on schedule' for everyone.",
-  E("icon", "decades", name="calendar", x=1600, y=300, c="y", s=0.6), E("timeline", "Scientists", points=[{"label": "24H", "at": "reviewed"}, {"label": "48H", "at": "experiments"}, {"label": "72H", "at": "schedule"}]), L("ON SCHEDULE", "schedule", "y", "top"), E("crowd", "everyone"),
+  E("icon", "decades", name="calendar", x=1780, y=190, c="y", s=0.6), E("timeline", "Scientists", points=[{"label": "24H", "at": "reviewed"}, {"label": "48H", "at": "experiments"}, {"label": "72H", "at": "schedule"}], y=330), L("ON SCHEDULE", "schedule", "y", "top"), E("crowd", "everyone"),
   X("buzz", "Scientists"), X("pop", "experiments"), X("ding", "schedule"), X("pop", "everyone"))
 
 # ---------------- day 3, 4, 11 ----------------
@@ -127,7 +127,7 @@ S(87, "Stopwatch: DAY 3.", E("stopwatch", "Day", n="D3"), X("tick", "Day"))
 S(88, "Your eye opens wide.", E("eye", "Now", pupil="wide"), X("pop", "see"))
 S(89, "PHOTO 13 (dark hallway); neon patterns crawl on the walls.", P(13, "Patterns"), E("crawl", "crawl"), X("whoosh", "crawl", 0.4))
 S(90, "A shadow figure slides past.", E("shadow", "Shadows"), X("whoosh", "move", 0.5))
-S(91, "A speech bubble says 'YOU...' in an empty room.", E("bedroom", "You"), E("sign", "name", text="...YOU?", c="m", x=1300, y=380, size=80), X("buzz", "name"))
+S(91, "A speech bubble says 'YOU...' in an empty room.", E("bedroom", "You"), E("sign", "name", text="...YOU?", c="m", x=980, y=420, size=80), X("buzz", "name"))
 S(92, "Your eyes open, and dream clouds drift out of them.", E("head", "Your"), E("icon", "desperate", name="zzz", x=1350, y=620, c="y", anim="float"), E("icon", "dreaming", name="thought", x=1300, y=320, c="m", anim="float"), L("DREAMING AWAKE", "eyes", "m", "bottom", 60), X("sparkle", "dreaming"), X("pop", "open"))
 S(93, "Stopwatch: DAY 4.", E("stopwatch", "Day", n="D4"), X("tick", "Day"))
 S(94, "'1964' sign; a 17-year-old at a science fair table.", L("1964", "1964", "y", "tl", 90), E("stick", "Randy", pose="talk", x=760), L("RANDY GARDNER", "Gardner", "c", "tr"), E("icon", "science", name="atom", x=1350, y=540, c="c", anim="spin"),
@@ -189,9 +189,9 @@ S(131, "The ring stretches to 15.", E("ring", "Sometimes", secs=15, x=960, y=540
 S(132, "A wide-open eye, but its pupil is a tiny 'Z'.", E("eye", "Your", s=1.0), E("icon", "open", name="zzz", x=960, y=520, c="m", s=0.6), X("pop", "open"))
 S(133, "You stand looking totally normal.", E("stick", "You", pose="stand"), L("LOOKS AWAKE", "awake", "y", "top"), X("pop", "awake"))
 S(134, "A '?' over your head: no memory of it.", E("stick", "And", pose="shrug"), E("icon", "idea", name="qmark", x=960, y=230, c="y", s=0.6), L("NO IDEA", "idea", "m", "top"), X("pop", "people"), X("boing", "idea"))
-S(135, "Replay of the skipped-frame glitch.", E("glitch", "Those"), L("SKIPPED FRAMES?", "skipped", "y", "top"), X("click", "skipped"))
+S(135, "Replay of the skipped-frame glitch.", E("stick", "Those", pose="stand"), E("glitch", "skipped"), L("SKIPPED FRAMES?", "skipped", "y", "top"), X("click", "skipped"))
 S(136, "The glitch frames turn into tiny Zzz: 'NAPS'.", E("big", "naps", text="NAPS", c="m", size=200), E("icon", "naps", name="zzz", x=1450, y=330, c="y", anim="float"), X("sparkle", "naps"), X("buzz", "naps"))
-S(137, "'SLEEP: OFF' switch flips back to ON on its own.", E("switch", "So"), E("big", "sleeping", text="SLEEP: ON", c="c", size=130), X("click", "stopped"))
+S(137, "'SLEEP: OFF' switch flips back to ON on its own.", E("switch", "So", y=830), E("big", "sleeping", text="SLEEP: ON", c="c", size=130), X("click", "stopped"))
 S(138, "Your brain with a finger over its lips: 'SHHH'.", E("icon", "brain", name="brain", x=960, y=520, c="m", anim="pulse"), L("SHHH", "telling", "y", "top", 100), X("pop", "brain"))
 S(139, "The brain tiptoes behind you, sneaking Zzz.", E("stick", "It's", pose="stand", x=700), E("icon", "sneaking", name="brain", x=1250, y=520, c="m", s=0.6, anim="float"), E("icon", "sleep", name="zzz", x=1400, y=330, c="y", anim="float"),
   L("SNEAKY", "knows", "m", "top"), X("pop", "sneaking"), X("sparkle", "knows", 0.4))
@@ -211,11 +211,11 @@ S(150, "Night shift / day shift: a moon and sun clock in.", E("icon", "Not", nam
   X("pop", "night"), X("sparkle", "alive", 0.4))
 S(151, "PHOTO 3 (shovel) waves goodbye with a 'TOMORROW' sign.", P(3, "The", w=760, x=960, y=500, round=True), L("TOMORROW", "tomorrow", "y", "top"), X("pop", "shovel"))
 S(152, "The cleaning crew waits at a door until your eyes close.", E("sign", "cleaning", text="CLEANING CREW", c="c", size=80, y=300), E("stick", "waiting", pose="stand", x=560, s=0.8, anim="float"), E("icon", "start", name="door", x=1450, y=640, c="c", s=0.8), E("eye", "close", lid=1.0, s=0.7, y=640), X("buzz", "cleaning"), X("powerdown", "close", 0.4))
-S(153, "The host points to the subscribe button.", E("host", "And", x=600, y=800, s=0.9), E("icon", "naps", name="zzz", x=1300, y=330, c="y", anim="float"), E("subscribe", "next"), X("pop", "next"))
+S(153, "The host points to the subscribe button.", E("host", "And", x=600, y=800, s=0.9), E("icon", "naps", name="zzz", x=1300, y=250, c="y", anim="float"), E("subscribe", "next"), X("pop", "next"))
 S(154, "Subscribe clicks; a tiny Zzz bounces off it.", E("subscribe", "Subscribe"), E("icon", "mid-microsleep", name="zzz", x=1650, y=360, c="y", anim="float"), X("click", "Subscribe"), X("sparkle", "mid-microsleep", 0.4))
 S(155, "A trophy-like thumbs-up: 'EARNED'.", E("icon", "If", name="thumbsup", x=960, y=560, c="m", s=1.4, anim="pulse"), L("YOU EARNED IT", "earned", "y", "top"), X("ding", "earned"))
 S(156, "Comments bubble: 'LONGEST AWAKE?'.", E("sign", "comments", text="LONGEST AWAKE?", c="c", size=90), E("icon", "confess", name="envelope", x=1550, y=780, c="y", s=0.7, anim="float"), X("pop", "comments"), X("buzz", "longest"))
-S(157, "The host with a stack of comment cards.", E("host", "I'll", x=960, y=800, s=0.9), E("cards", "read"), X("pop", "read"))
+S(157, "The host with a stack of comment cards.", E("host", "I'll", x=1550, y=800, s=0.9), E("cards", "read"), X("pop", "read"))
 S(158, "Digital clock: 2:47 again.", E("digital", "2:47", text="2:47", c="y"), X("tick", "2:47"), X("boing", "morning"))
 S(159, "You give a confident thumbs-up: 'WENT GREAT'.", E("stick", "And", pose="talk"), E("icon", "plan", name="thought", x=1280, y=330, c="c", anim="float"), L("WENT GREAT", "great", "y", "top"), X("pop", "asks"), X("boing", "great"))
 S(160, "A skipped-frame glitch, then you're asleep, Zzz.", E("glitch", "You"), E("stick", "remember", pose="lying", x=960, y=760), E("icon", "remember", name="zzz", x=1200, y=520, c="y", anim="float"), X("click", "remember"), X("boing", "most"))

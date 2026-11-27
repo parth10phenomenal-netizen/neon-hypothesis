@@ -1027,6 +1027,7 @@
    "elements": [
     {
      "kind": "switch",
+     "y": 830,
      "time": 35.266,
      "word": "Starting"
     },
@@ -4166,8 +4167,8 @@
      "kind": "sign",
      "text": "REFLEX TEST",
      "c": "y",
-     "x": 1250,
-     "y": 420,
+     "x": 1350,
+     "y": 330,
      "size": 90,
      "time": 152.195,
      "word": "reflex"
@@ -6408,8 +6409,8 @@
     {
      "kind": "icon",
      "name": "calendar",
-     "x": 1600,
-     "y": 300,
+     "x": 1780,
+     "y": 190,
      "c": "y",
      "s": 0.6,
      "time": 235.911,
@@ -6431,6 +6432,7 @@
        "at": "schedule"
       }
      ],
+     "y": 330,
      "time": 234.69,
      "word": "Scientists"
     },
@@ -6736,8 +6738,8 @@
      "kind": "sign",
      "text": "...YOU?",
      "c": "m",
-     "x": 1300,
-     "y": 380,
+     "x": 980,
+     "y": 420,
      "size": 80,
      "time": 249.529,
      "word": "name"
@@ -10401,9 +10403,15 @@
    "desc": "Replay of the skipped-frame glitch.",
    "elements": [
     {
-     "kind": "glitch",
+     "kind": "stick",
+     "pose": "stand",
      "time": 391.76,
      "word": "Those"
+    },
+    {
+     "kind": "glitch",
+     "time": 392.0,
+     "word": "skipped"
     },
     {
      "kind": "label",
@@ -10504,6 +10512,7 @@
    "elements": [
     {
      "kind": "switch",
+     "y": 830,
      "time": 394.502,
      "word": "So"
     },
@@ -11844,7 +11853,7 @@
      "kind": "icon",
      "name": "zzz",
      "x": 1300,
-     "y": 330,
+     "y": 250,
      "c": "y",
      "anim": "float",
      "time": 444.196,
@@ -12253,7 +12262,7 @@
    "elements": [
     {
      "kind": "host",
-     "x": 960,
+     "x": 1550,
      "y": 800,
      "s": 0.9,
      "time": 460.603,

@@ -23,7 +23,8 @@ export const Host: R = ({ el, ctx }) => {
 export const Speedometer: R = ({ el, age }) => {
   const x = el.x ?? 960, y = el.y ?? 600, s = el.s ?? 1;
   const max = el.max ?? 100;
-  const v = (el.from ?? 0) + ((el.value ?? max) - (el.from ?? 0)) * easeInOut(age / (el.dur ?? 1.2));
+  const from = el.frm ?? el.from ?? 0;
+  const v = from + ((el.value ?? max) - from) * easeInOut(age / (el.dur ?? 1.2));
   const ang = (k: number) => Math.PI * (1 - k) * 1.15 - Math.PI * 0.075; // ~207 degree arc
   const pt = (k: number, r: number) => [Math.cos(ang(k)) * r, -Math.sin(ang(k)) * r];
   const [nx, ny] = pt(clamp01(v / max), 190);
@@ -36,7 +37,7 @@ export const Speedometer: R = ({ el, age }) => {
       })}
       <path d={`M 0 0 L ${nx} ${ny}`} {...stroke(C.m, 10)} />
       <circle r={16} fill={C.m} />
-      <NeonText x={0} y={90} text={`${Math.round(v)}${el.unit ? " " + el.unit : ""}`} color={C.y} size={72} />
+      <NeonText x={0} y={90} text={`${max < 1 ? v.toFixed(2) : Math.round(v)}${el.unit ? " " + el.unit : ""}`} color={C.y} size={72} />
     </g>
   );
 };
@@ -86,7 +87,8 @@ export const Ring: R = ({ el, ctx, age }) => {
 export const Timeline: R = ({ el, ctx, age }) => {
   const pts: { label: string; at?: string }[] = el.points ?? [];
   const y = el.y ?? 560, x1 = el.x1 ?? 220, x2 = el.x2 ?? 1700;
-  const times = pts.map((p, i) => (p.at ? ctx.wordT(p.at, i * 0.8) - ctx.local(el.time) : i * 0.8));
+  const step = el.step ?? 0.3;
+  const times = pts.map((p, i) => (p.at ? ctx.wordT(p.at, i * step) - ctx.local(el.time) : i * step));
   const shown = times.filter((tt) => age >= tt).length;
   const reach = shown ? x1 + ((x2 - x1) * (shown - 1)) / Math.max(1, pts.length - 1) : x1;
   return (

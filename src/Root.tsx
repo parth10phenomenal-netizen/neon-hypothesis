@@ -7,10 +7,12 @@ import { ProfileA, ProfileB, ProfileC } from "./video/Profile";
 import { Banner } from "./video/Banner";
 import { ThumbA, ThumbB } from "./video/Thumbnail";
 import { StyleKit } from "./video/StyleKit";
+import { NeverSlept, NS_FRAMES } from "./video/NeverSlept";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="NeverSlept" component={NeverSlept} durationInFrames={NS_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="StopTime" component={StopTime} durationInFrames={TOTAL_FRAMES} fps={FPS} width={1920} height={1080} />
       <Composition id="ProfileA" component={ProfileA} durationInFrames={1} fps={30} width={800} height={800} />
       <Composition id="ProfileB" component={ProfileB} durationInFrames={1} fps={30} width={800} height={800} />
