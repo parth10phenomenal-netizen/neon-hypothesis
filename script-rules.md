@@ -85,8 +85,10 @@ In this order, in the last 30–60 seconds:
 1. **An ironic or sad final beat for the character**: one line showing what the world looks like after them.
 2. **A one-line summary** of the topic's character: what it is, in a few blunt words.
 3. **A human takeaway**: one warm, specific thing the viewer could do today (call someone, be careful at a specific everyday place).
-4. **Subscribe ask**: one short sentence, right at the end, never earlier.
+4. **Like + subscribe + comment ask**: right after the takeaway, one or two sentences in the channel's tone: ask for a like and a subscribe ("for more what-ifs"), and end with a simple question viewers can answer in the comments (e.g. "what's the longest you've ever stayed awake?").
 5. **Optional last laugh**: a deadpan one-liner or a playful guess at what someone is typing in the comments.
+
+**Mid-video like reminder:** once, about 25–35% into the video (right after the science, before the escalation starts), add one short, playful like request that fits the story (e.g. "If you're enjoying this, tap like. It helps more people find this channel, and it costs you zero sleep."). Never put it in the first minute, and never interrupt the hook.
 
 ## 7. Checklist before recording
 
@@ -99,6 +101,7 @@ In this order, in the last 30–60 seconds:
 - [ ] Back to the frozen character at least twice.
 - [ ] 2+ callbacks that pay off.
 - [ ] Full twist revealed in the last 90 seconds.
-- [ ] Ending: character beat → one-line summary → human takeaway → subscribe → optional joke.
+- [ ] One playful like reminder at ~25–35% of the video.
+- [ ] Ending: character beat → one-line summary → human takeaway → like + subscribe + comment question → optional joke.
 - [ ] ~1,600 words for 10 minutes; sentences mostly under 12 words.
 - [ ] No line copied from another creator.

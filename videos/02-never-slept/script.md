@@ -14,6 +14,8 @@ Sleep is also when the cleaning crew comes in. In experiments on mice, the space
 
 And sleep is when your memories get saved. While you sleep, your brain replays the day and files the important parts away for later. Skip sleep, and the filing never happens. Whatever you learned today starts to leak out, like water from a paper cup.
 
+Quick favor before we start the clock. If you're enjoying this, tap the like button. It helps more people find this channel, and it costs you zero sleep.
+
 So let's watch it happen. Hour by hour.
 
 Hour seventeen. It's evening. You feel fine. You are not fine. According to the CDC, seventeen hours awake slows you down as much as a blood alcohol level of point zero five. You just haven't had a single drink.
@@ -46,4 +48,6 @@ So that's never sleeping again in one line. Impossible, unless your brain says s
 
 Tonight, put the phone down a little earlier. Experts recommend at least seven hours for adults. Not because sleep is lazy, but because it's the night shift that keeps the day shift alive. The shovel guy will still be there tomorrow. Your brain has a cleaning crew waiting, and they can't start until you close your eyes.
 
-If you learned something, subscribe. And if anyone asks how your plan to never sleep again went, tell them it went great. You just don't remember most of it.
+If this kept you up a little longer than you planned, hit like and subscribe for more what-ifs. And tell me in the comments: what's the longest you've ever stayed awake?
+
+And if anyone asks how your plan to never sleep again went, tell them it went great. You just don't remember most of it.
