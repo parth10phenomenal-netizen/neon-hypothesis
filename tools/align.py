@@ -1,6 +1,10 @@
-"""Align script.md words to whisperX word times -> src/video/timeline.json (one entry per sentence)."""
+"""Align a script's words to whisperX word times -> timeline.json (one entry per sentence).
+Usage: python3 tools/align.py <video_dir>     e.g. videos/02-never-slept  (reads script.md + voiceover.json there)
+       python3 tools/align.py <repo_root>     (video 1 layout: script.md + voiceover.json at the root -> src/video/timeline.json)"""
 import json, re, sys, difflib
 root = sys.argv[1]
+import os
+out_path = f"{root}/src/video/timeline.json" if os.path.exists(f"{root}/src/video") else f"{root}/timeline.json"
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("’", "'"))
 text = open(f"{root}/script.md").read()
 sw = text.split()
@@ -33,7 +37,7 @@ for k, idx in enumerate(sents):
     out.append({"id": k + 1, "text": " ".join(sw[i] for i in idx),
                 "start": round(times[idx[0]][0], 3), "end": round(times[idx[-1]][1], 3),
                 "words": [{"w": sw[i], "s": round(times[i][0], 3), "e": round(times[i][1], 3)} for i in idx]})
-json.dump(out, open(f"{root}/src/video/timeline.json", "w"), indent=1)
+json.dump(out, open(out_path, "w"), indent=1)
 print(len(sw), "words,", len(out), "sentences; last ends", out[-1]["end"])
 mono = sum(1 for k in range(1, len(sw)) if times[k][0] < times[k-1][0] - 0.01)
 print("non-monotonic word times:", mono)
