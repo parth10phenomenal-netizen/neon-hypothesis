@@ -55,6 +55,8 @@ Glowing neon line drawings on a dark background, like signs in a night city. Nev
 - **Buzz** (`buzz.wav`, volume 0.6) on every shot change and whenever a neon sign or label lights up. This is the channel's signature sound.
 - One matching sound on every on-screen event: `pop` when an object appears, `whoosh` when something moves fast, `tick` for clocks, `ding` for phones/screens, `clink` for glass/ceramic, `boing` for funny details, `zoom` for push-ins, `sparkle` for emotional or special moments.
 - Effects sit under the voice: volume 0.3–0.9, never louder than the voiceover. No background music unless the user asks.
+- Levels: every file in `public/sfx/` is leveled to about −26 dB RMS (peaks limited to 0.7); level any new effect the same way. The voiceover is loudness-normalized to about −16 LUFS before mixing (`public/voiceover-norm.wav`) and the composition plays that file. Check the mix: effects should stay at least ~10 dB under the voice (a past video had effects louder than the voice and sounded harsh).
+- The buzz is a soft, rounded hum (sine harmonics, low-passed), never a raw sawtooth.
 - Final video loudness: normalize to about −14 LUFS, peaks below −1 dB.
 
 ## Channel branding
