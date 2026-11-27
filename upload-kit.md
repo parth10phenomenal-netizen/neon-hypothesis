@@ -56,3 +56,10 @@ what if, what if you could stop time, stop time, time stop, what would happen if
 - **Altered or synthetic content:** the video is clearly animated and the narrator voice doesn't imitate a real person, so YouTube's disclosure is normally not required. If you're unsure, ticking "Yes" does no harm.
 - **End screen:** add a "Subscribe" element plus "Best for viewer" video for the last 10–20 seconds, once you have a second video.
 - **Visibility:** Public. For a first upload, "Schedule" for an evening in your main audience's time zone works well.
+
+## Playlist
+Create once in YouTube Studio → Content → Playlists → New playlist, then tick it in every upload's **Playlists** field.
+- **Title:** `What If? Real Science Stories`
+- **Description:** `Every Neon Hypothesis "what if" story in one place: you're the main character, the science is real, and every video ends with a twist. Start anywhere.`
+- **Visibility:** Public
+- Later (3+ videos each): **What If: Time & Space**, **What If: Your Body**, **What If: Superpowers vs Physics**.
