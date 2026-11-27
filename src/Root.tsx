@@ -6,6 +6,7 @@ import { StopTime, TOTAL_FRAMES, FPS } from "./video/StopTime";
 import { ProfileA, ProfileB, ProfileC } from "./video/Profile";
 import { Banner } from "./video/Banner";
 import { ThumbA, ThumbB } from "./video/Thumbnail";
+import { StyleKit } from "./video/StyleKit";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -17,6 +18,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
       <Composition id="ThumbA" component={ThumbA} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="ThumbB" component={ThumbB} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="StyleKit" component={StyleKit} durationInFrames={360} fps={30} width={1920} height={1080} />
       <MyComposition />
       <Composition id="CaptionDemo" component={CaptionDemo} durationInFrames={165} fps={30} width={1920} height={1080} />
       <Composition id="StyleBlueprint" component={StyleTest} defaultProps={{ look: "blueprint" as const }} durationInFrames={CLIP_SECONDS * 30} fps={30} width={1920} height={1080} />

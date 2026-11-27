@@ -2,6 +2,7 @@ import React from "react";
 import { C, Cross, Ctx, El, NeonText, SW, clamp01, col, easeInOut, easeOut, flicker, flickerOut, stroke } from "./neon";
 import { ICONS } from "./icons";
 import { Stick } from "./stick";
+import { CHANNEL_RENDER } from "./channel";
 
 type R = React.FC<{ el: El; ctx: Ctx; age: number }>;
 const fs = (ctx: Ctx, localT: number) => ctx.frame - Math.round(localT * ctx.fps); // frames since
@@ -831,4 +832,5 @@ export const RENDER: Record<string, R> = {
   summary: Summary, subscribe: Subscribe, fridge: Fridge, stick: Stick as R,
   // drawn by other elements (stick / mug / stick pose change)
   sock: () => null, phone: () => null, handmug: () => null, chip: () => null, slump: () => null,
+  ...CHANNEL_RENDER,
 };

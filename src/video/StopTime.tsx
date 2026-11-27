@@ -3,6 +3,7 @@ import { AbsoluteFill, Html5Audio, Sequence, staticFile, useCurrentFrame, useVid
 import data from "./scenes.json";
 import { C, GlowDefs, SceneData, flicker, makeCtx } from "./neon";
 import { RENDER } from "./objects";
+import { NeonPhoto } from "./channel";
 
 const SCENES = (data as any).scenes as SceneData[];
 const SLOTS = (data as any).slots as Record<string, [number, number]>;
@@ -20,14 +21,20 @@ const Background: React.FC = () => (
   </AbsoluteFill>
 );
 
-const SceneView: React.FC<{ scene: SceneData }> = ({ scene }) => {
+export const SceneView: React.FC<{ scene: SceneData; slots?: Record<string, [number, number]> }> = ({ scene, slots = SLOTS }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const ctx = Object.assign(makeCtx(scene, frame, fps), { slots: SLOTS });
+  const ctx = Object.assign(makeCtx(scene, frame, fps), { slots });
   const cam = 1 + 0.035 * Math.min(1, ctx.t / 4); // slow push-in, first 4 s of every shot
   return (
     <AbsoluteFill>
-      <svg viewBox="0 0 1920 1080" width="100%" height="100%">
+      {/* real photos sit under the neon layer */}
+      <AbsoluteFill style={{ transform: `scale(${cam})` }}>
+        {scene.elements.map((el, i) =>
+          el.kind === "photo" && frame >= Math.round(ctx.local(el.time) * fps) ? <NeonPhoto key={i} el={el} ctx={ctx} age={ctx.t - ctx.local(el.time)} /> : null,
+        )}
+      </AbsoluteFill>
+      <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{ position: "absolute" }}>
         <GlowDefs />
         <g transform={`translate(960 540) scale(${cam}) translate(-960 -540)`} filter="url(#glow)">
           {scene.elements.map((el, i) => {

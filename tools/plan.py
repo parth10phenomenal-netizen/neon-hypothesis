@@ -311,6 +311,11 @@ for k, sc in enumerate(SCENES):
     times = sorted({start} | {e["time"] for e in els} | {s["time"] for s in sfx} | {cover})
     times = [t for t in times if t <= cover] + [cover]
     gap = max(b - a for a, b in zip(times, times[1:]))
+    # pacing rule: a NEW visual at least every 4 s, even when something keeps moving
+    tnew = sorted({start} | {e["time"] for e in els}) + [end]
+    gapnew = max(b2 - a2 for a2, b2 in zip(tnew, tnew[1:]))
+    if gapnew > 4.0:
+        problems.append(f"scene {sc['id']}: {gapnew:.1f}s with no new visual (rule: every 2-4 s)")
     if gap > 2.0:
         problems.append(f"scene {sc['id']}: {gap:.1f}s with nothing new")
     # label overlap / off-screen
