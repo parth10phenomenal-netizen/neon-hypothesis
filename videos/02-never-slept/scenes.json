@@ -5046,8 +5046,14 @@
    "start": 183.451,
    "end": 185.85,
    "text": "You just haven't had a single drink.",
-   "desc": "PHOTO 12 (beer glass) crossed out: zero drinks. *(photo pending: v02-12)*",
+   "desc": "PHOTO 12 (beer glass) crossed out: zero drinks.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-12",
+     "time": 183.571,
+     "word": "You"
+    },
     {
      "kind": "cross",
      "s": 0.9,
@@ -5522,8 +5528,14 @@
    "start": 200.603,
    "end": 204.526,
    "text": "That's above the legal limit for driving in most of the United States.",
-   "desc": "PHOTO 11 (highway at night); legal limit line 0.08 crossed. *(photo pending: v02-11)*",
+   "desc": "PHOTO 11 (highway at night); legal limit line 0.08 crossed.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-11",
+     "time": 200.723,
+     "word": "That's"
+    },
     {
      "kind": "label",
      "text": "LIMIT 0.08",
@@ -6629,8 +6641,14 @@
    "start": 245.188,
    "end": 247.368,
    "text": "Patterns crawl on walls.",
-   "desc": "PHOTO 13 (dark hallway); neon patterns crawl on the walls. *(photo pending: v02-13)*",
+   "desc": "PHOTO 13 (dark hallway); neon patterns crawl on the walls.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-13",
+     "time": 245.308,
+     "word": "Patterns"
+    },
     {
      "kind": "crawl",
      "time": 245.968,
@@ -7516,8 +7534,14 @@
    "start": 281.986,
    "end": 285.769,
    "text": "On day ten, he still beat a sleep scientist at pinball.",
-   "desc": "PHOTO 14 (pinball machine); 'RANDY WINS'. *(photo pending: v02-14)*",
+   "desc": "PHOTO 14 (pinball machine); 'RANDY WINS'.",
    "elements": [
+    {
+     "kind": "photo",
+     "name": "v02-14",
+     "time": 282.106,
+     "word": "On"
+    },
     {
      "kind": "icon",
      "name": "pinball",

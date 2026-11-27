@@ -358,7 +358,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 63  ·  3:03.45–3:05.85
 > You just haven't had a single drink.
-- **Visual:** PHOTO 12 (beer glass) crossed out: zero drinks. *(photo pending: v02-12)*
+- **Visual:** PHOTO 12 (beer glass) crossed out: zero drinks.
 - **Text:** `0 DRINKS` on *drink* (3:04.83)
 - **Sound:** wrong on *single*, buzz on *drink*
 
@@ -407,7 +407,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 72  ·  3:20.60–3:24.53
 > That's above the legal limit for driving in most of the United States.
-- **Visual:** PHOTO 11 (highway at night); legal limit line 0.08 crossed. *(photo pending: v02-11)*
+- **Visual:** PHOTO 11 (highway at night); legal limit line 0.08 crossed.
 - **Text:** `LIMIT 0.08` on *legal* (3:21.50)
 - **Sound:** buzz on *legal*, pop on *above*, horn on *driving*
 
@@ -502,7 +502,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 89  ·  4:05.19–4:07.37
 > Patterns crawl on walls.
-- **Visual:** PHOTO 13 (dark hallway); neon patterns crawl on the walls. *(photo pending: v02-13)*
+- **Visual:** PHOTO 13 (dark hallway); neon patterns crawl on the walls.
 - **Sound:** whoosh on *crawl*
 
 ### Scene 90  ·  4:07.37–4:08.77
@@ -574,7 +574,7 @@ Text = on-screen neon labels (magenta = key idea, yellow = numbers/secondary, cy
 
 ### Scene 102  ·  4:41.99–4:45.77
 > On day ten, he still beat a sleep scientist at pinball.
-- **Visual:** PHOTO 14 (pinball machine); 'RANDY WINS'. *(photo pending: v02-14)*
+- **Visual:** PHOTO 14 (pinball machine); 'RANDY WINS'.
 - **Text:** `DAY 10` on *ten* (4:42.49), `RANDY WINS` on *pinball* (4:44.95)
 - **Sound:** buzz on *ten*, ding on *pinball*
 
