@@ -62,7 +62,7 @@ export const StopTime: React.FC = () => {
           </Sequence>
         );
       })}
-      <Html5Audio src={staticFile("voiceover.mp3")} />
+      <Html5Audio src={staticFile("voiceover-norm.wav")} />
       {SCENES.flatMap((s) =>
         s.sfx.map((x, i) => (
           <Sequence key={`${s.id}-${i}`} from={Math.max(0, Math.round(x.time * fps))} durationInFrames={Math.round(1.5 * fps)} name={`sfx ${x.file}`} layout="none">
