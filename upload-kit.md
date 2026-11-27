@@ -63,3 +63,7 @@ Create once in YouTube Studio → Content → Playlists → New playlist, then t
 - **Description:** `Every Neon Hypothesis "what if" story in one place: you're the main character, the science is real, and every video ends with a twist. Start anywhere.`
 - **Visibility:** Public
 - Later (3+ videos each): **What If: Time & Space**, **What If: Your Body**, **What If: Superpowers vs Physics**.
+
+## Subtitles
+`subtitles.srt` (exact script wording, timed with whisperX; regenerate with `python3 tools/make_srt.py`).
+Upload: **Video elements → Add subtitles → Upload file → With timing**, or later in **Subtitles → English → Add → Upload file → With timing**.
