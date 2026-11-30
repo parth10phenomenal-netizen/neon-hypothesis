@@ -1,5 +1,6 @@
-import React from "react";
 import { AbsoluteFill } from "remotion";
+import React from "react";
+
 import { C, El, FONT, GlowDefs, stroke } from "./neon";
 import { Stick } from "./stick";
 import { ICONS } from "./icons";
@@ -80,4 +81,21 @@ export const ThumbNS: React.FC = () => (
     <g transform="translate(1110 330) scale(0.5)">{ICONS.zzz(C.y)}</g>
     {stick("lying", 330, 560, 1.15, "shock")}
   </Frame>
+);
+
+// D: video 2 alt — real bedroom photo (neon-traced), "2:47" clock, "NEVER SLEEP?" headline
+import { Img, staticFile } from "remotion";
+export const ThumbNS2: React.FC = () => (
+  <AbsoluteFill style={{ background: C.bg }}>
+    <Img src={staticFile("photos/v02-1-duo.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", opacity: 0.85 }} />
+    <Img src={staticFile("photos/v02-1-edges.png")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", opacity: 0.9, filter: `drop-shadow(0 0 4px ${C.c})` }} />
+    <svg viewBox="0 0 1280 720" width="100%" height="100%" style={{ position: "absolute" }}>
+      <GlowDefs w={1280} h={720} />
+      <g filter="url(#glow)">
+        <Word x={640} y={560} text="NEVER SLEEP?" color={C.m} size={120} />
+        <rect x={420} y={60} width={440} height={130} rx={28} {...stroke(C.y, 10)} />
+        <Word x={640} y={125} text="2:47 AM" color={C.y} size={96} />
+      </g>
+    </svg>
+  </AbsoluteFill>
 );
