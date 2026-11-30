@@ -3,7 +3,8 @@ Usage: python3 tools/make_srt.py [out.srt]"""
 import json, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/subtitles.srt"
-TL = json.load(open(f"{ROOT}/src/video/timeline.json"))
+TL_PATH = os.environ.get("TIMELINE", f"{ROOT}/src/video/timeline.json")
+TL = json.load(open(TL_PATH))
 MAXC, LINE = 84, 42  # max chars per cue (2 lines of ~42)
 
 def ts(t):

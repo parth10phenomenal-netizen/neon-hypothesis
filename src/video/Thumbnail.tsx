@@ -70,3 +70,14 @@ export const ThumbB: React.FC = () => (
     <Word x={860} y={95} text="LIGHT FROZE" color={C.m} size={104} />
   </Frame>
 );
+
+// C: video 2 — "0 SLEEP" with the lying-down stickman and a Zzz
+export const ThumbNS: React.FC = () => (
+  <Frame>
+    <Word x={300} y={100} text="0" color={C.y} size={170} />
+    <Word x={300} y={250} text="SLEEP" color={C.m} size={108} />
+    <g transform="translate(860 440) scale(1.1)">{ICONS.moon(C.c)}</g>
+    <g transform="translate(1110 330) scale(0.5)">{ICONS.zzz(C.y)}</g>
+    {stick("lying", 330, 560, 1.15, "shock")}
+  </Frame>
+);
